@@ -5,15 +5,16 @@ Kör ne demek: değerlendiren, öğrenciyi üretirken kullanılan bilgileri GÖR
               altin_kanitlar (bizim doğru cevabımız), uzman_etiketi.
 Eklenenler: transkriptte ders adı ve AKTS (kod tek başına anlamsız), not ölçeği, ana rollerin ilan özeti.
 
-Kullanım: python ogrenci/etiketleme_paketi_uret.py [girdi.json] [cikti.json]
-Varsayılan: ogrenci/altin_tohum.json -> ogrenci/etiketleme_paketi.json
+Kullanım (proje kökünden): python -m kariyer.etiketleme [girdi.json] [cikti.json]
+Varsayılan: veri/ogrenci/altin_tohum.json -> veri/ogrenci/etiketleme_paketi.json
+Prompt: belgeler/etiketleme_promptu.txt
 """
 import json
 import sys
 from collections import Counter
 from pathlib import Path
 
-KOK = Path(__file__).resolve().parent.parent
+from kariyer import ALTIN_TOHUM, DERSLER, ETIKET_PAKETI, ILANLAR, oku
 GIZLENEN = {"gizli_degiskenler", "arketip_karisimi", "ozel_tipler", "ozet", "hedef_roller", "altin_kanitlar",
             "uzman_etiketi", "tur", "kurgusal"}
 ROL_ADI = {"ai": "Yapay zekâ (AI) mühendisi", "backend": "Backend geliştirici", "it_destek": "IT destek uzmanı"}
@@ -42,8 +43,8 @@ def pazar_ozeti(ilanlar):
 
 
 def main(girdi, cikti):
-    dersler = {d["kod"]: d for d in json.load(open(KOK / "mufredat" / "aku_bilmuh_dersler.json", encoding="utf-8"))["dersler"]}
-    ilanlar = json.load(open(KOK / "ilanlar.json", encoding="utf-8"))["ilanlar"]
+    dersler = {d["kod"]: d for d in oku(DERSLER)["dersler"]}
+    ilanlar = oku(ILANLAR)["ilanlar"]
     veri = json.load(open(girdi, encoding="utf-8"))
 
     ogrenciler = []
@@ -84,6 +85,6 @@ def main(girdi, cikti):
 
 
 if __name__ == "__main__":
-    g = sys.argv[1] if len(sys.argv) > 1 else str(KOK / "ogrenci" / "altin_tohum.json")
-    c = sys.argv[2] if len(sys.argv) > 2 else str(KOK / "ogrenci" / "etiketleme_paketi.json")
+    g = sys.argv[1] if len(sys.argv) > 1 else str(ALTIN_TOHUM)
+    c = sys.argv[2] if len(sys.argv) > 2 else str(ETIKET_PAKETI)
     sys.exit(main(g, c))

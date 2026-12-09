@@ -5,14 +5,12 @@
 # Ham ilan metinleri ve kişisel belgeler (kullanıcının elle kopyaladığı tam ilan metinleri, CV notları)
 ilanlar_txt/
 
-# Resmi müfredat PDF'i (JSON hâli var; mufredat_cek.py ile herkese açık Bilgi Paketi'nden yeniden üretilebilir)
-mufredat_son.pdf
+# Resmi müfredat PDF'i (JSON hâli var; araclar/mufredat_cek.py ile herkese açık Bilgi Paketi'nden yeniden üretilebilir)
+veri/mufredat/*.pdf
 
-# Kurgusal / sentetik öğrenci verisi ve ondan türeyen her şey (şimdilik paylaşılmıyor)
-ogrenci/altin_tohum.json
-ogrenci/altin_tohum_kaynak.py
-ogrenci/etiketleme_paketi.json
-ogrenci/yargic_etiketleri/
+# Kurgusal / sentetik öğrenci verisi ve ondan türeyen her şey (şimdilik paylaşılmıyor):
+# altın tohum öğrenciler, kör etiketleme paketi, LLM yargıç etiketleri, motor çıktıları
+veri/ogrenci/
 cikti/
 
 # Yapay zekâ asistanı çalışma notları (kişisel tercihler içerir)

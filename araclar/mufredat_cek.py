@@ -1,12 +1,12 @@
 """AKÜ Bilgisayar Mühendisliği ders bilgilerini herkese açık Bologna Bilgi Paketi'nden çeker.
 
 Kaynak: https://obs.aku.edu.tr/oibs/bologna/ (giriş/şifre GEREKMEZ, OBS öğrenci paneli değildir).
-Çıktı: mufredat/aku_bilmuh_dersler.json
+Çıktı: veri/mufredat/aku_bilmuh_dersler.json
 
 Kişisel veri tutmamak için dersi veren / koordinatör / yardımcı adları KAYDEDİLMEZ.
 Sunucuyu yormamak için istekler arasında bekler.
 
-Kullanım: python mufredat_cek.py
+Kullanım (proje kökünden): python araclar/mufredat_cek.py
 """
 import json
 import re
@@ -20,7 +20,7 @@ from pathlib import Path
 TABAN = "https://obs.aku.edu.tr/oibs/bologna/"
 PROGRAM_ID = "422330"  # Mühendislik Fakültesi / Bilgisayar Mühendisliği
 BEKLEME_SN = 0.7
-CIKTI = Path(__file__).parent / "mufredat" / "aku_bilmuh_dersler.json"
+CIKTI = Path(__file__).resolve().parent.parent / "veri" / "mufredat" / "aku_bilmuh_dersler.json"
 
 
 def getir(yol):

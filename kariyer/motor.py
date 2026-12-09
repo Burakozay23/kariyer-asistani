@@ -19,15 +19,18 @@ Kanıt kaynakları:
   - Ders kanıtları OTOMATİK: transkript + mufredat/ders_beceri_eslesme.json
   - Diğerleri şimdilik altın kanıtlardan (= "kanıt çıkarıcı kusursuz olsaydı"). Faz 6'da yerel LLM çıkarıcı gelecek.
 
-Kullanım: python motor_v1.py [ogrenci/altin_tohum.json]
-Çıktı: cikti/motor_v1_sonuc.json (makine için), cikti/motor_v1_rapor.txt (insan için)
+Kullanım (proje kökünden): python -m kariyer.motor [öğrenci_dosyası.json]   (varsayılan: veri/ogrenci/altin_tohum.json)
+Çıktı: cikti/motor_sonuc.json (makine için), cikti/motor_rapor.txt (insan için)
+Sürüm geçmişi (v0 vb.) git geçmişinde tutulur.
 """
 import json
 import sys
 from collections import defaultdict
 from pathlib import Path
 
-KOK = Path(__file__).parent
+from kariyer import ALTIN_TOHUM, CIKTI, ESLEME, ILANLAR, oku
+
+MOTOR_SURUMU = "v1"
 
 # ======================= AYARLAR (hepsi VARSAYIM, Faz 8'de kalibre edilecek) =======================
 ANA_ROLLER = ("ai", "backend", "it_destek")
@@ -61,10 +64,6 @@ PUAN_ESIKLERI = [(0.10, 0), (0.25, 1), (0.40, 2), (0.55, 3)]
 PUAN_ANLAMI = {0: "neredeyse hiç iz yok", 1: "sadece ders düzeyinde", 2: "eksikleri belirgin",
                3: "başvurabilir", 4: "güçlü aday"}
 # ==================================================================================================
-
-
-def yukle(ad):
-    return json.load(open(KOK / ad, encoding="utf-8"))
 
 
 # ---------------------------------------------------------------- 1. KANIT TOPLAMA
@@ -238,7 +237,7 @@ def rol_degerlendir(liste, sev, ayirt):
 
 # ---------------------------------------------------------------- 5. RAPOR
 def rapor_yaz(sonuclar, ayirt, yol):
-    s = ["MOTOR v1 RAPORU (kural tabanlı baseline; ayarlar varsayım, kalibre edilmedi)",
+    s = [f"MOTOR {MOTOR_SURUMU} RAPORU (kural tabanlı baseline; ayarlar varsayım, kalibre edilmedi)",
          "=" * 78,
          "Okuma kılavuzu:",
          "  karşılama  = en uygun 3 ilanın isteklerinin ağırlıklı karşılanma oranı (kapı uygulanmış)",
@@ -271,8 +270,8 @@ def rapor_yaz(sonuclar, ayirt, yol):
 
 
 def main(ogrenci_yolu):
-    ilanlar = yukle("ilanlar.json")["ilanlar"]
-    eslesme = {d["kod"]: d["eslesmeler"] for d in yukle("mufredat/ders_beceri_eslesme.json")["dersler"]}
+    ilanlar = oku(ILANLAR)["ilanlar"]
+    eslesme = {d["kod"]: d["eslesmeler"] for d in oku(ESLEME)["dersler"]}
     ogrenciler = json.load(open(ogrenci_yolu, encoding="utf-8"))["ogrenciler"]
     roller = rol_ilanlari(ilanlar)
     ayirt = ayirt_edici_beceriler(roller)
@@ -287,19 +286,19 @@ def main(ogrenci_yolu):
             "beceri_seviyeleri": dict(sorted(sev.items(), key=lambda x: -x[1]["seviye"])),
             "roller": {rol: rol_degerlendir(roller[rol], sev, ayirt[rol]) for rol in ANA_ROLLER},
         })
-    (KOK / "cikti").mkdir(exist_ok=True)
-    (KOK / "cikti" / "motor_v1_sonuc.json").write_text(json.dumps(
-        {"motor": "v1", "ayarlar_varsayimdir": True, "ayirt_edici": {r: sorted(v) for r, v in ayirt.items()},
+    CIKTI.mkdir(exist_ok=True)
+    (CIKTI / "motor_sonuc.json").write_text(json.dumps(
+        {"motor": MOTOR_SURUMU, "ayarlar_varsayimdir": True, "ayirt_edici": {r: sorted(v) for r, v in ayirt.items()},
          "ogrenciler": sonuclar}, ensure_ascii=False, indent=1), encoding="utf-8")
-    rapor_yaz(sonuclar, ayirt, KOK / "cikti" / "motor_v1_rapor.txt")
+    rapor_yaz(sonuclar, ayirt, CIKTI / "motor_rapor.txt")
     print(f"{'öğrenci':8s} {'rol':10s} karşılama çekirdek stack kapı puan  ilk 3 eksik")
     for s in sonuclar:
         for rol, r in s["roller"].items():
             print(f"{s['ogrenci_id']:8s} {rol:10s} {r['karsilama']:8.2f} {r['cekirdek_karsilama']:8.2f} "
                   f"{r['stack_karsilama']:5.2f} {r['kapi_ortalama']:4.2f} {r['puan']:4d}  "
                   + ", ".join(e["beceri"] for e in r["kritik_eksikler"][:3]))
-    print("yazıldı: cikti/motor_v1_sonuc.json, cikti/motor_v1_rapor.txt")
+    print("yazıldı: cikti/motor_sonuc.json, cikti/motor_rapor.txt")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else str(KOK / "ogrenci" / "altin_tohum.json"))
+    main(sys.argv[1] if len(sys.argv) > 1 else str(ALTIN_TOHUM))

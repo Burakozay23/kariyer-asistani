@@ -35,7 +35,7 @@ GİZLİ DEĞİŞKENLER (z puanı: 0 = ortalama, +1 = ortalamanın bir adım üst
 
 BELGELER
   transkript       [{ders_kodu, alindigi_yariyil, not}]. Not: AA BA BB CB CC DC DD FD FF, DZ (devamsız), G (staj geçti).
-                   Kalınan ders tekrar alınırsa ikinci satır yazılır. Ders kodları mufredat/aku_bilmuh_dersler.json'dan.
+                   Kalınan ders tekrar alınırsa ikinci satır yazılır. Ders kodları veri/mufredat/aku_bilmuh_dersler.json'dan.
   github           durum (var/yok/ozel) + repo özellikleri: commit sayısı, KENDİ commit sayısı, aktif hafta,
                    README kalitesi, test/CI/Dockerfile var mı, takım reposu mu (o zaman kendi_katkisi),
                    ai_uretim_izi (yok/olasi/belirgin), commit mesaj kalitesi.
@@ -71,6 +71,5 @@ VARSAYIMLAR (ölçülmedi, kontrol edilmeli)
     Bu değişken fiilen "dil bağımsız pratik kodlama" anlamında kullanılıyor. Adının değişmesi önerildi (karar bekliyor).
 
 DOSYALAR
-  ogrenci/altin_tohum_kaynak.py   kaynak (düzenleme burada yapılır)
-  ogrenci/altin_tohum.json        üretilen dosya
-  dogrula_ogrenci.py              doğrulayıcı: python dogrula_ogrenci.py ogrenci/altin_tohum.json (hata 0 olmalı)
+  veri/ogrenci/altin_tohum.json   altın tohum öğrenciler (kaynak dosya, elle düzenlenir; GitHub'a gönderilmez)
+  doğrulayıcı                     python -m kariyer.dogrulama ogrenci [dosya]   (hata 0 olmalı)

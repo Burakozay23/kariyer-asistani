@@ -85,9 +85,9 @@ Verilen kararlar (ayrıntısı CLAUDE.md'de):
 
 Tamamlananlar:
 - [x] İlan şeması v2.3 (beceri, katman, kategori, öncelik, beklenen seviye, alternatif grubu, taraf)
-- [x] 42 ilan (ai 10, backend 10, it_destek 8, fullstack 6, mobil 5, frontend 2, karma 1), 181 beceri → `ilanlar.json`
-- [x] Doğrulama betiği → `dogrula.py`
-- [x] Kullanıcı için etiket sözlüğü → `siniflandirma_sozlugu.txt`
+- [x] 42 ilan (ai 10, backend 10, it_destek 8, fullstack 6, mobil 5, frontend 2, karma 1), 181 beceri → `veri/ilanlar.json`
+- [x] Doğrulama → `python -m kariyer.dogrulama ilanlar`
+- [x] Kullanıcı için etiket sözlüğü → `belgeler/siniflandirma_sozlugu.txt` (üretici: `araclar/sozluk_uret.py`)
 - [x] Seviye kuralları kesinleşti (0-2 yıl junior, strong/güçlü = ileri)
 
 Kalanlar:
@@ -104,9 +104,9 @@ Kalanlar:
 **Amaç:** Transkriptteki bir dersin hangi ilan becerisine kanıt sayılacağını bilmek.
 **Neden:** "Veritabanı dersinden AA" bilgisinin "SQL becerisi var" anlamına gelmesi için bir köprü gerekir.
 
-- [x] AKÜ Bilgisayar Mühendisliği müfredatı (82 ders, 421 kazanım), herkese açık Bilgi Paketi'nden → `mufredat/aku_bilmuh_dersler.json`, `mufredat_cek.py`
-- [x] Ders → beceri eşlemesi (48 ders, 120 satır; seviye, dayanak, güven) → `ders_beceri_eslesme.py`
-- [x] Müfredat boşluk analizi: Git, Docker, CI/CD, Linux, ITIL gibi beceriler zorunlu derslerde yok → `mufredat/ders_beceri_tablosu.txt`
+- [x] AKÜ Bilgisayar Mühendisliği müfredatı (82 ders, 421 kazanım), herkese açık Bilgi Paketi'nden → `veri/mufredat/aku_bilmuh_dersler.json`, `araclar/mufredat_cek.py`
+- [x] Ders → beceri eşlemesi (48 ders, 120 satır; seviye, dayanak, güven) → `veri/mufredat/ders_beceri_eslesme.json` (kaynak veri), doğrulama `python -m kariyer.dogrulama eslesme`
+- [x] Müfredat boşluk analizi: Git, Docker, CI/CD, Linux, ITIL gibi beceriler zorunlu derslerde yok → `belgeler/ders_beceri_tablosu.txt`
 - [x] Bilgi Paketi'ndeki 9 bozuk ders sayfası işaretlendi
 - [ ] (İsteğe bağlı) Kullanıcının eşlemeyi gözden geçirmesi
 
@@ -117,11 +117,11 @@ Kalanlar:
 **Amaç:** Bir öğrencinin sistemde nasıl temsil edileceğini belirlemek ve elle yazılmış örneklerle şemayı test etmek.
 **Neden:** Sentetik veri üretmeden önce bir cetvel lazım. Altın tohumlar "gerçekçi öğrenci neye benzer" sorusunun cevabı.
 
-- [x] Öğrenci şeması ogrenci-0.1: gizli değişkenler → belgeler → altın kanıtlar → `ogrenci/sema_aciklama.txt`
-- [x] 5 kurgusal altın tohum öğrenci → `ogrenci/altin_tohum_kaynak.py`, `ogrenci/altin_tohum.json`
-- [x] Öğrenci doğrulayıcı (ön koşul, dönem, kanıt referansı kontrolleri) → `dogrula_ogrenci.py`
-- [x] Kör etiketleme paketi ve prompt (gizli bilgiler çıkarılmış) → `ogrenci/etiketleme_paketi.json`, `ogrenci/etiketleme_promptu.txt`
-- [x] 2 LLM yargıç etiketi: Gemini ve GPT-6 (aralarında kappa 0,94) → `ogrenci/yargic_etiketleri/`
+- [x] Öğrenci şeması ogrenci-0.1: gizli değişkenler → belgeler → altın kanıtlar → `belgeler/sema_aciklama.txt`
+- [x] 5 kurgusal altın tohum öğrenci → `veri/ogrenci/altin_tohum.json` (depoda yok)
+- [x] Öğrenci doğrulayıcı (ön koşul, dönem, kanıt referansı kontrolleri) → `python -m kariyer.dogrulama ogrenci`
+- [x] Kör etiketleme paketi ve prompt (gizli bilgiler çıkarılmış) → `python -m kariyer.etiketleme`, `belgeler/etiketleme_promptu.txt`
+- [x] 2 LLM yargıç etiketi: Gemini ve GPT-6 (aralarında kappa 0,94) → `veri/ogrenci/yargic_etiketleri/` (depoda yok)
 - [x] Kullanıcı kararı: referans etiket = iki yargıcın puanı (kullanıcı kendi puanını vermeyecek)
 
 Bilinen eksikler (Faz 4 v1'de kapanacak):
@@ -142,15 +142,15 @@ Tamamlananlar (v0):
 - [x] Ders kanıtları otomatik üretiliyor (transkript + ders→beceri eşlemesi)
 - [x] Kanıt birleştirme: beceri başına en güçlü kanıt (kaynak ağırlığı: GitHub/iş > staj > proje > ders > CV beyanı)
 - [x] İlan karşılama oranı: "X veya Y" grupları, must/nice, staj/junior ağırlığı
-- [x] 0-4 puan + en çok puan kaybettiren eksikler, çekirdek/stack ayrı → `motor_v0.py`
-- [x] Yargıçlarla karşılaştırma: 15 kararın 10'u yakın, kappa ≈ 0,69 → `karsilastir.py`
+- [x] 0-4 puan + en çok puan kaybettiren eksikler, çekirdek/stack ayrı (v0, git geçmişinde)
+- [x] Yargıçlarla karşılaştırma: 15 kararın 10'u yakın, kappa ≈ 0,69 → `python -m kariyer.degerlendirme motor`
 
 Bulunan sorunlar:
 1. En hazır öğrencileri 1-2 puan düşük veriyor (sıralama doğru, seviye düşük).
 2. Çekirdek beceriler roller arasında taşıyor: Java geliştiricisi AI'de puan alıyor (yargıçlar 0 diyor).
 3. Altın kanıt boşlukları yanlış "eksik" üretiyor.
 
-v1 (2026-12-09) → `motor_v1.py`, `cikti/motor_v1_rapor.txt`:
+v1 (2026-12-09) → `kariyer/motor.py`, çıktı `cikti/motor_rapor.txt`:
 - [x] Altın kanıt boşlukları bir kuralla dolduruldu: stajdaki her teknoloji/görev ve her anlamlı repo için kanıt yazılır. Kör paket değişmedi, yani yargıç etiketleri hâlâ geçerli.
 - [x] İlan bazlı değerlendirme: rol puanı = öğrenciye **en uygun 3 ilanın** ortalaması (öğrenci her ilana değil, kendi stack'ine uyanlara başvurur)
 - [x] Ayırt edici beceri kapısı: rolü o rol yapan beceriler (ilan sıklığından **hesaplanır**) yoksa ortak beceriler puanı taşıyamaz
@@ -186,7 +186,7 @@ Plan:
 - [ ] Özel tipler: GitHub'sız, özel repolu, vibe coder, takım projesi, araştırmacı, çalışan öğrenci
 - [ ] Gürültü ve eksiklik (zayıf öğrencinin GitHub'ını saklama olasılığı daha yüksek)
 - [ ] **Orta seviye öğrencileri bilinçli doldurmak** (Faz 3 bulgusu)
-- [ ] Doğrulama: dağılım grafikleri, korelasyonlar, `dogrula_ogrenci.py` ile 0 hata
+- [ ] Doğrulama: dağılım grafikleri, korelasyonlar, `python -m kariyer.dogrulama ogrenci` ile 0 hata
 - [ ] Üreteç hazırlık etiketi KOYMAZ
 
 **Bitti sayılır:** 100-200 öğrenci, doğrulayıcıdan geçer, dağılımlar makul, altın tohumlara benzer gerçekçilikte.
@@ -274,3 +274,5 @@ Fikirler:
 | 2026-12-08 | Faz 1-3 büyük ölçüde yapıldı: 42 ilan, IT destek ana rol oldu, müfredat çekildi, ders→beceri eşlemesi, öğrenci şeması, 5 altın tohum |
 | 2026-12-09 | 2 LLM yargıç etiketi (Gemini, GPT-6); referans etiket kararı; motor v0 + karşılaştırma; bu faz planı oluşturuldu |
 | 2026-12-09 | Motor v1: ilan bazlı değerlendirme, ayırt edici beceri kapısı, çoklu kaynak bonusu, junior tavanı, okunur rapor; altın kanıt boşlukları kuralla dolduruldu |
+| 2026-12-09 | Özel GitHub deposu açıldı (README + ilk commit); kurgusal öğrenci verisi, yargıç etiketleri, çıktılar ve ham ilan metinleri depoya konmadı |
+| 2026-12-09 | Proje yeniden düzenlendi: `veri/`, `kariyer/` (motor, dogrulama, etiketleme, degerlendirme), `araclar/`, `belgeler/`. 9 betik 4 modüle indi, motor_v0 silindi (git geçmişinde). Bütün çıktıların düzenleme öncesiyle birebir aynı olduğu doğrulandı |

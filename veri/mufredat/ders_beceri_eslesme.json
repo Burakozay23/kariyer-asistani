@@ -1,5 +1,5 @@
 {
- "aciklama": "Ders -> ilan becerisi eşlemesi. seviye = dersin kapsamı (öğrencinin seviyesi değil). Üretici: ders_beceri_eslesme.py",
+ "aciklama": "Ders -> ilan becerisi eşlemesi (KAYNAK DOSYA, elle düzenlenir; Claude ders kazanımlarını okuyarak yazdı). seviye = dersin kapsamı (öğrencinin seviyesi değil), dayanak: K=kazanım H=hafta, güven: yuksek/orta/dusuk. Doğrulama ve tablo: python -m kariyer.dogrulama eslesme",
  "dersler": [
   {
    "kod": "AİİT101",

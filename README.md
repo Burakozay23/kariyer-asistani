@@ -110,63 +110,69 @@ Benzetme: **terzi provası.** Önce ölçü alınır (kanıtlar), sonra kalıpla
 4. **Karşılaştırma.** Her ilan için karşılama oranı hesaplanır. Rolü ayırt eden becerilerin karşılanma oranı %30'un altındaysa bir **kapı** puanı kısar: Git ve SQL bilmek bir Java geliştiricisini AI mühendisi yapmaz. Rol puanı, öğrenciye **en uygun 3 ilanın** ortalamasıdır.
 5. **Puan ve eksikler.** Karşılama oranından 0-4 hazırlık puanı çıkar; eşikler önceden sabitlenmiştir. En çok puan kaybettiren beceriler "şu anki / beklenen seviye" bilgisiyle listelenir.
 
-Tüm ayar sayıları `motor_v1.py` dosyasının başında toplanmıştır. Hepsi **varsayımdır** ve Faz 8'de kalibre edilecek.
+Tüm ayar sayıları `kariyer/motor.py` dosyasının başında toplanmıştır. Hepsi **varsayımdır** ve Faz 8'de kalibre edilecek.
 
 ## Proje yapısı
 
 ```
 kariyer-asistani/
-├── README.md                    bu dosya
-├── FAZLAR.md                    faz faz yol haritası ve ilerleme günlüğü
+├── README.md                     bu dosya
+├── FAZLAR.md                     faz faz yol haritası ve ilerleme günlüğü
 │
-├── ilanlar.json                 iş ilanı veri seti (şema v2.3, 42 ilan)
-├── dogrula.py                   ilan şeması doğrulayıcı + beceri sıklığı
-├── siniflandirma_sozlugu.txt    alan/etiket adlarının anlamı, 181 becerinin örnek cümleleri
+├── veri/                         SADECE VERİ (kod yok)
+│   ├── ilanlar.json              iş ilanı veri seti (şema v2.3, 42 ilan, 181 beceri)
+│   └── mufredat/
+│       ├── aku_bilmuh_dersler.json     82 ders: amaç, içerik, öğrenme çıktıları, haftalık konular
+│       └── ders_beceri_eslesme.json    ders → beceri eşlemesi (dayanak + güven), elle düzenlenen kaynak veri
 │
-├── mufredat_cek.py              Bologna Bilgi Paketi'nden ders bilgilerini çeker (sadece standart kütüphane)
-├── ders_beceri_eslesme.py       ders → beceri eşlemesi (dayanak + güven) ve müfredat boşluk analizi
-├── mufredat/
-│   ├── aku_bilmuh_dersler.json  82 ders: amaç, içerik, öğrenme çıktıları, haftalık konular
-│   ├── ders_beceri_eslesme.json eşleme (makine için)
-│   └── ders_beceri_tablosu.txt  eşleme + "piyasa istiyor, müfredatta yok" tablosu (insan için)
+├── kariyer/                      PROJENİN KODU (Python paketi)
+│   ├── motor.py                  karşılaştırma motoru: kanıt → beceri seviyesi → ilan karşılama → puan + eksikler
+│   ├── dogrulama.py              ilan, ders→beceri eşlemesi ve öğrenci dosyası doğrulayıcıları
+│   ├── etiketleme.py             kör etiketleme paketi (gizli bilgileri çıkarır, sızıntı kontrolü yapar)
+│   └── degerlendirme.py          LLM yargıç dosyası kontrolü + motoru yargıçlarla karşılaştırma (kappa, Spearman)
 │
-├── ogrenci/
-│   ├── sema_aciklama.txt        öğrenci şeması (ogrenci-0.1) açıklaması
-│   ├── etiketleme_paketi_uret.py kör etiketleme paketi üretici (gizli bilgileri çıkarır, sızıntı kontrolü yapar)
-│   └── etiketleme_promptu.txt   LLM yargıçlar için hazır prompt
-├── dogrula_ogrenci.py           öğrenci dosyası doğrulayıcı (ön koşul, dönem, kanıt referansları…)
-├── yargic_kontrol.py            LLM yargıç etiket dosyası kontrolü
+├── araclar/                      TEK SEFERLİK / ARA SIRA ÇALIŞAN ARAÇLAR
+│   ├── mufredat_cek.py           müfredatı herkese açık Bologna Bilgi Paketi'nden çeker
+│   └── sozluk_uret.py            belgeler/siniflandirma_sozlugu.txt'yi ilan verisinden üretir
 │
-├── motor_v0.py                  karşılaştırma motoru, ilk sürüm (tarihçe)
-├── motor_v1.py                  karşılaştırma motoru, güncel sürüm
-└── karsilastir.py               motoru yargıç puanlarıyla karşılaştırır (kappa, Spearman, eksik örtüşmesi)
+└── belgeler/                     İNSANIN OKUYACAĞI DOSYALAR
+    ├── siniflandirma_sozlugu.txt alan/etiket adlarının anlamı, 181 becerinin örnek cümleleri
+    ├── ders_beceri_tablosu.txt   eşleme + "piyasa istiyor, müfredatta yok" tablosu
+    ├── sema_aciklama.txt         öğrenci şeması (ogrenci-0.1)
+    └── etiketleme_promptu.txt    LLM yargıçlar için hazır prompt
 ```
+
+Sürüm geçmişi (ör. motorun ilk sürümü v0) dosya adlarıyla değil, **git geçmişiyle** tutulur.
 
 ## Çalıştırma
 
-Gereksinim: **Python 3.12+**. Şu ana kadarki bütün betikler yalnızca standart kütüphaneyi kullanıyor.
+Gereksinim: **Python 3.12+**. Şu ana kadarki bütün kod yalnızca standart kütüphaneyi kullanıyor. Komutlar proje kökünden çalıştırılır.
 
 ```bash
-python dogrula.py ilanlar.json            # ilan veri setini doğrula (hata sayısı 0 olmalı)
-python ders_beceri_eslesme.py             # ders→beceri eşlemesini doğrula ve tabloları üret
-python mufredat_cek.py                    # (isteğe bağlı) müfredatı Bilgi Paketi'nden yeniden çek, ~6-8 dk
+python -m kariyer.dogrulama hepsi          # ilan + eşleme (+ varsa öğrenci) doğrulaması; TOPLAM HATA 0 olmalı
+python -m kariyer.dogrulama ilanlar        # sadece ilan veri seti: şema, beceri sıklığı, rol/alt dal dağılımı
+python -m kariyer.dogrulama eslesme        # ders→beceri eşlemesi + belgeler/ders_beceri_tablosu.txt
+python araclar/sozluk_uret.py              # ilanlar değişince sözlüğü yeniden üret
+python araclar/mufredat_cek.py             # (isteğe bağlı) müfredatı yeniden çek, ~6-8 dk
 ```
 
-Motor ve değerlendirme betikleri bir **öğrenci dosyası** bekler (`ogrenci/altin_tohum.json`). Kurgusal öğrenci verisi bu depoda **paylaşılmadığı** için ([aşağıya bakın](#veri-ve-gizlilik)), bu betikler şemaya (`ogrenci/sema_aciklama.txt`) uyan kendi öğrenci dosyanızla çalıştırılmalıdır:
+Motor, etiketleme ve değerlendirme bir **öğrenci dosyası** bekler (varsayılan `veri/ogrenci/altin_tohum.json`). Kurgusal öğrenci verisi bu depoda **paylaşılmadığı** için ([aşağıya bakın](#veri-ve-gizlilik)), şemaya (`belgeler/sema_aciklama.txt`) uyan kendi öğrenci dosyanızla çalıştırın:
 
 ```bash
-python dogrula_ogrenci.py <ogrenci_dosyasi.json>
-python motor_v1.py <ogrenci_dosyasi.json>     # -> cikti/motor_v1_sonuc.json, cikti/motor_v1_rapor.txt
+python -m kariyer.dogrulama ogrenci <ogrenci_dosyasi.json>
+python -m kariyer.motor <ogrenci_dosyasi.json>          # -> cikti/motor_sonuc.json, cikti/motor_rapor.txt
+python -m kariyer.etiketleme <ogrenci_dosyasi.json>     # -> kör etiketleme paketi
+python -m kariyer.degerlendirme motor                    # motor vs veri/ogrenci/yargic_etiketleri/*.json
 ```
 
 ## Veri ve gizlilik
 
 | Veri | Depoda mı? | Neden |
 |---|---|---|
-| İlan veri seti (`ilanlar.json`) | ✅ | Gereksinimler yapılandırılmış hâlde; ilan metninden sadece kısa alıntılar var |
+| İlan veri seti (`veri/ilanlar.json`) | ✅ | Gereksinimler yapılandırılmış hâlde; ilan metninden sadece kısa alıntılar var |
 | Ham ilan metinleri | ❌ | Elle kopyalanmış tam ilan metinleri; telif ve kaynak gizliliği |
 | Müfredat JSON'u | ✅ | Herkese açık Bilgi Paketi'nden; **öğretim elemanı adları bilerek alınmadı** |
-| Resmi müfredat PDF'i | ❌ | Gerek yok; JSON hâli `mufredat_cek.py` ile yeniden üretilebilir |
+| Resmi müfredat PDF'i | ❌ | Gerek yok; JSON hâli `araclar/mufredat_cek.py` ile yeniden üretilebilir |
 | Kurgusal / sentetik öğrenci verisi, yargıç etiketleri, motor çıktıları | ❌ | Şimdilik paylaşılmıyor |
 | Gerçek öğrenci verisi | ❌ | Hiç kullanılmadı. Kullanıldığında yalnızca yerelde işlenecek |
 

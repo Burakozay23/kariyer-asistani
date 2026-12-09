@@ -1,9 +1,9 @@
 === KULLANIM (bu bölümü modele YAPIŞTIRMA) ===
 1. Yeni, boş bir sohbet aç (önceki konuşma bağlamı olmasın).
 2. Aşağıdaki "PROMPT BAŞLANGICI" ile "PROMPT SONU" arasını yapıştır.
-3. ogrenci/etiketleme_paketi.json dosyasını ek olarak yükle (yüklenemiyorsa içeriğini promptun sonuna yapıştır).
-4. Modelin cevabını (sadece JSON) şu adla kaydet: ogrenci/yargic_etiketleri/<model_adi>_<tarih>.json
-   Örnek: ogrenci/yargic_etiketleri/gpt5_2026-12-09.json
+3. veri/ogrenci/etiketleme_paketi.json dosyasını (üretmek için: python -m kariyer.etiketleme) ek olarak yükle (yüklenemiyorsa içeriğini promptun sonuna yapıştır).
+4. Modelin cevabını (sadece JSON) şu adla kaydet: veri/ogrenci/yargic_etiketleri/<model_adi>_<tarih>.json
+   Örnek: veri/ogrenci/yargic_etiketleri/gpt5_2026-12-09.json
 5. Mümkünse aynı işi farklı bir model ailesiyle de yaptır (en az 2 farklı aile). Claude dışı bir model seç,
    çünkü öğrencileri Claude yazdı.
 
