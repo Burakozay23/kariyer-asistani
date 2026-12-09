@@ -1,0 +1,1665 @@
+{
+ "aciklama": "Ders -> ilan becerisi eşlemesi. seviye = dersin kapsamı (öğrencinin seviyesi değil). Üretici: ders_beceri_eslesme.py",
+ "dersler": [
+  {
+   "kod": "AİİT101",
+   "ad": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ I",
+   "yariyil": 1,
+   "tur": "Zorunlu",
+   "akts": "2",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "genel zorunlu"
+  },
+  {
+   "kod": "BM105",
+   "ad": "FİZİK I",
+   "yariyil": 1,
+   "tur": "Zorunlu",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "matematik/fen temeli"
+  },
+  {
+   "kod": "BM107",
+   "ad": "MATEMATİK I",
+   "yariyil": 1,
+   "tur": "Zorunlu",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "matematik/fen temeli"
+  },
+  {
+   "kod": "BM109",
+   "ad": "İŞ SAĞLIĞI VE GÜVENLİĞİ I",
+   "yariyil": 1,
+   "tur": "Zorunlu",
+   "akts": "2",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "İSG"
+  },
+  {
+   "kod": "BM111",
+   "ad": "BİLGİSAYAR PROGRAMLAMA I",
+   "yariyil": 1,
+   "tur": "Zorunlu",
+   "akts": "6",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "programlama_temelleri",
+     "seviye": "orta",
+     "dayanak": "K2,K3,K4,H1-H15",
+     "guven": "yuksek",
+     "not": "C dili ile"
+    },
+    {
+     "beceri": "cpp",
+     "seviye": "temel",
+     "dayanak": "icerik",
+     "guven": "orta",
+     "not": "ders C dili; C++ farkları anlatılıyor"
+    },
+    {
+     "beceri": "performans_analizi_hata_ayiklama",
+     "seviye": "temel",
+     "dayanak": "K4",
+     "guven": "orta",
+     "not": "kod hatalarını düzeltme"
+    }
+   ]
+  },
+  {
+   "kod": "BM113",
+   "ad": "BİLGİSAYAR MÜHENDİSLİĞİNE GİRİŞ",
+   "yariyil": 1,
+   "tur": "Zorunlu",
+   "akts": "3",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "ag_temelleri",
+     "seviye": "temel",
+     "dayanak": "K1,K3,H11,H12",
+     "guven": "orta",
+     "not": null
+    },
+    {
+     "beceri": "donanim_yazilim_sorun_giderme",
+     "seviye": "temel",
+     "dayanak": "K1,H3",
+     "guven": "dusuk",
+     "not": "donanım bileşenlerini tanıma, sorun giderme yok"
+    },
+    {
+     "beceri": "bulut_platformu",
+     "seviye": "temel",
+     "dayanak": "H7,H14",
+     "guven": "dusuk",
+     "not": "bulut depolama/hizmetler tanıtımı"
+    }
+   ]
+  },
+  {
+   "kod": "TUR101",
+   "ad": "TÜRK DİLİ I",
+   "yariyil": 1,
+   "tur": "Zorunlu",
+   "akts": "2",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "iletisim_takim",
+     "seviye": "temel",
+     "dayanak": "K5",
+     "guven": "dusuk",
+     "not": "topluluk önünde konuşma"
+    }
+   ]
+  },
+  {
+   "kod": "YAD101",
+   "ad": "YABANCI DİL I (İNGİLİZCE I)",
+   "yariyil": 1,
+   "tur": "Seçmeli",
+   "akts": "3",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "seviye": "temel",
+     "dayanak": "K1-K5",
+     "guven": "orta",
+     "not": "genel İngilizce, başlangıç düzeyi"
+    }
+   ]
+  },
+  {
+   "kod": "BES101",
+   "ad": "BEDEN EĞİTİMİ (SEÇ)",
+   "yariyil": 1,
+   "tur": "Seçmeli",
+   "akts": "2",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "seçmeli, alan dışı"
+  },
+  {
+   "kod": "GRS101",
+   "ad": "GİRİŞİMCİLİK (SEÇ)",
+   "yariyil": 1,
+   "tur": "Seçmeli",
+   "akts": "2",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "seçmeli, alan dışı"
+  },
+  {
+   "kod": "GS101",
+   "ad": "GÜZEL SANATLAR (SEÇ)",
+   "yariyil": 1,
+   "tur": "Seçmeli",
+   "akts": "2",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "seçmeli, alan dışı"
+  },
+  {
+   "kod": "KP101",
+   "ad": "KARİYER PLANLAMA",
+   "yariyil": 1,
+   "tur": "Seçmeli",
+   "akts": "2",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "seçmeli, kariyer planlama (beceri değil)"
+  },
+  {
+   "kod": "SD101",
+   "ad": "ŞEHİR VE ÜNİVERSİTE YAŞAMINA UYUM (SEÇ)",
+   "yariyil": 1,
+   "tur": "Seçmeli",
+   "akts": "2",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "seçmeli, alan dışı"
+  },
+  {
+   "kod": "SD113",
+   "ad": "ETKİLİ İLETİŞİM (SEÇ)",
+   "yariyil": 1,
+   "tur": "Seçmeli",
+   "akts": "2",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "iletisim_takim",
+     "seviye": "temel",
+     "dayanak": "K1-K8",
+     "guven": "yuksek",
+     "not": "seçmeli"
+    }
+   ]
+  },
+  {
+   "kod": "SD115",
+   "ad": "MESLEKİ TÜRKÇE",
+   "yariyil": 1,
+   "tur": "Seçmeli",
+   "akts": "2",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "iletisim_takim",
+     "seviye": "temel",
+     "dayanak": "K4",
+     "guven": "dusuk",
+     "not": "seçmeli, mesleki terim"
+    }
+   ]
+  },
+  {
+   "kod": "AİİT102",
+   "ad": "ATATÜRK İLKELERİ VE İNKILAP TARİHİ II",
+   "yariyil": 2,
+   "tur": "Zorunlu",
+   "akts": "2",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "genel zorunlu"
+  },
+  {
+   "kod": "BM106",
+   "ad": "FİZİK II",
+   "yariyil": 2,
+   "tur": "Zorunlu",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "matematik/fen temeli"
+  },
+  {
+   "kod": "BM108",
+   "ad": "MATEMATİK II",
+   "yariyil": 2,
+   "tur": "Zorunlu",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "matematik/fen temeli"
+  },
+  {
+   "kod": "BM110",
+   "ad": "İŞ SAĞLIĞI VE GÜVENLİĞİ II",
+   "yariyil": 2,
+   "tur": "Zorunlu",
+   "akts": "2",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "İSG"
+  },
+  {
+   "kod": "BM114",
+   "ad": "BİLGİSAYAR PROGRAMLAMA II",
+   "yariyil": 2,
+   "tur": "Zorunlu",
+   "akts": "6",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "csharp",
+     "seviye": "orta",
+     "dayanak": "K1,K2,K3,H1-H12",
+     "guven": "yuksek",
+     "not": "WinForms"
+    },
+    {
+     "beceri": "dotnet",
+     "seviye": "temel",
+     "dayanak": "H1,H14",
+     "guven": "orta",
+     "not": "Visual Studio, ADO.NET"
+    },
+    {
+     "beceri": "oop_solid_patterns",
+     "seviye": "temel",
+     "dayanak": "K2,H7,H10",
+     "guven": "orta",
+     "not": "class, interface"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "seviye": "temel",
+     "dayanak": "H13",
+     "guven": "orta",
+     "not": "C# içinden SQL"
+    }
+   ]
+  },
+  {
+   "kod": "BM116",
+   "ad": "LİNEER CEBİR",
+   "yariyil": 2,
+   "tur": "Zorunlu",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "matematik temeli (ML için dolaylı)"
+  },
+  {
+   "kod": "TUR102",
+   "ad": "TÜRK DİLİ II",
+   "yariyil": 2,
+   "tur": "Zorunlu",
+   "akts": "2",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "iletisim_takim",
+     "seviye": "temel",
+     "dayanak": "K5",
+     "guven": "dusuk",
+     "not": "topluluk önünde konuşma"
+    },
+    {
+     "beceri": "dokumantasyon_yazma",
+     "seviye": "temel",
+     "dayanak": "K6,H14",
+     "guven": "dusuk",
+     "not": "bilimsel yazı"
+    }
+   ]
+  },
+  {
+   "kod": "YAD102",
+   "ad": "YABANCI DİL II (İNGİLİZCE II)",
+   "yariyil": 2,
+   "tur": "Seçmeli",
+   "akts": "3",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "seviye": "temel",
+     "dayanak": "K1-K4",
+     "guven": "orta",
+     "not": "genel İngilizce, temel düzey"
+    }
+   ]
+  },
+  {
+   "kod": "BM213",
+   "ad": "AYRIK MATEMATİK",
+   "yariyil": 3,
+   "tur": "Zorunlu",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "veri_yapilari_algoritmalar",
+     "seviye": "temel",
+     "dayanak": "H10,H12",
+     "guven": "dusuk",
+     "not": "algoritma ve çizgeye giriş"
+    }
+   ]
+  },
+  {
+   "kod": "BM215",
+   "ad": "NESNE YÖNELİMLİ PROGRAMLAMA",
+   "yariyil": 3,
+   "tur": "Zorunlu",
+   "akts": "6",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "oop_solid_patterns",
+     "seviye": "orta",
+     "dayanak": "K1,K2,K4,H12-H14",
+     "guven": "yuksek",
+     "not": "kalıtım, polimorfizm, arayüz"
+    },
+    {
+     "beceri": "csharp",
+     "seviye": "orta",
+     "dayanak": "H6-H11",
+     "guven": "yuksek",
+     "not": null
+    },
+    {
+     "beceri": "cpp",
+     "seviye": "temel",
+     "dayanak": "K2,H1-H5",
+     "guven": "orta",
+     "not": "operatör aşırı yükleme, C++ ile başlıyor"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "seviye": "temel",
+     "dayanak": "icerik",
+     "guven": "dusuk",
+     "not": "görsel veritabanı araçları, SQL"
+    }
+   ]
+  },
+  {
+   "kod": "BM217",
+   "ad": "VERİ YAPILARI VE ALGORİTMALAR",
+   "yariyil": 3,
+   "tur": "Zorunlu",
+   "akts": "6",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "veri_yapilari_algoritmalar",
+     "seviye": "orta",
+     "dayanak": "K1-K6,H1-H15",
+     "guven": "yuksek",
+     "not": null
+    },
+    {
+     "beceri": "bellek_performans_akli",
+     "seviye": "temel",
+     "dayanak": "K3,K6",
+     "guven": "orta",
+     "not": "zaman/alan karmaşıklığı, bellek temsili"
+    }
+   ]
+  },
+  {
+   "kod": "BM219",
+   "ad": "SAYISAL MANTIK TASARIMI",
+   "yariyil": 3,
+   "tur": "Zorunlu",
+   "akts": "6",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "fpga_donanim_hizlandirma",
+     "seviye": "temel",
+     "dayanak": "K6",
+     "guven": "dusuk",
+     "not": "FPGA/deney seti üzerinde devre kurma"
+    }
+   ]
+  },
+  {
+   "kod": "BM221",
+   "ad": "MESLEKİ YABANCI DİL",
+   "yariyil": 3,
+   "tur": "Zorunlu",
+   "akts": "3",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "seviye": "temel",
+     "dayanak": "K2,K3,K4",
+     "guven": "yuksek",
+     "not": "teknik metin okuma/çeviri"
+    }
+   ]
+  },
+  {
+   "kod": "ALN901",
+   "ad": "ALANDIŞI (SEÇ) I",
+   "yariyil": 3,
+   "tur": "Seçmeli",
+   "akts": "2",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "alan dışı seçmeli (uzaktan algılama)"
+  },
+  {
+   "kod": "BM206",
+   "ad": "OLASILIK VE İSTATİSTİK",
+   "yariyil": 4,
+   "tur": "Zorunlu",
+   "akts": "4",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "istatistik_temelleri",
+     "seviye": "orta",
+     "dayanak": "K2-K8,H2-H15",
+     "guven": "yuksek",
+     "not": "betimsel, dağılımlar, hipotez testi, regresyon"
+    }
+   ]
+  },
+  {
+   "kod": "BM208",
+   "ad": "DİFERANSİYEL DENKLEMLER",
+   "yariyil": 4,
+   "tur": "Zorunlu",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "matematik temeli"
+  },
+  {
+   "kod": "BM214",
+   "ad": "VERİTABANI YÖNETİMİ",
+   "yariyil": 4,
+   "tur": "Zorunlu",
+   "akts": "6",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "sql_iliskisel_db",
+     "seviye": "orta",
+     "dayanak": "K2,K3,K5,H2-H12",
+     "guven": "yuksek",
+     "not": "ER, normalizasyon, JOIN, alt sorgu; MSSQL"
+    },
+    {
+     "beceri": "veritabani_programlama_sp",
+     "seviye": "orta",
+     "dayanak": "K6,H13-H15",
+     "guven": "yuksek",
+     "not": "T-SQL, saklı yordam, tetikleyici"
+    },
+    {
+     "beceri": "ofis_araclari",
+     "seviye": "temel",
+     "dayanak": "icerik",
+     "guven": "orta",
+     "not": "ödevler ofis programları gerektiriyor"
+    }
+   ]
+  },
+  {
+   "kod": "BM216",
+   "ad": "ELEKTRONİK DEVRELER",
+   "yariyil": 4,
+   "tur": "Zorunlu",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "elektronik"
+  },
+  {
+   "kod": "BM218",
+   "ad": "WEB PROGRAMLAMA",
+   "yariyil": 4,
+   "tur": "Zorunlu",
+   "akts": "6",
+   "uyari": "haftalık konular Veri Yapıları dersinin kopyası; eşleme kazanım ve içerikten yapıldı",
+   "eslesmeler": [
+    {
+     "beceri": "html_css_scss",
+     "seviye": "temel",
+     "dayanak": "K1",
+     "guven": "yuksek",
+     "not": null
+    },
+    {
+     "beceri": "javascript_es6",
+     "seviye": "temel",
+     "dayanak": "K1,K3",
+     "guven": "orta",
+     "not": null
+    },
+    {
+     "beceri": "web_tarayici_temelleri",
+     "seviye": "temel",
+     "dayanak": "K2",
+     "guven": "orta",
+     "not": "istemci/sunucu mantığı"
+    }
+   ]
+  },
+  {
+   "kod": "200",
+   "ad": "STAJ I",
+   "yariyil": 4,
+   "tur": "Zorunlu",
+   "akts": "4",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "staj: beceri değil, deneyim kanıtı"
+  },
+  {
+   "kod": "ALN902",
+   "ad": "ALANDIŞI (SEÇ) II",
+   "yariyil": 4,
+   "tur": "Seçmeli",
+   "akts": "2",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "alan dışı seçmeli (uzaktan algılama)"
+  },
+  {
+   "kod": "BM309",
+   "ad": "BİLGİSAYAR AĞLARI",
+   "yariyil": 5,
+   "tur": "Zorunlu",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "ag_temelleri",
+     "seviye": "orta",
+     "dayanak": "K1-K5,H2-H14",
+     "guven": "yuksek",
+     "not": "LAN, switch/router yapılandırma, IP"
+    }
+   ]
+  },
+  {
+   "kod": "BM311",
+   "ad": "SAYISAL ANALİZ",
+   "yariyil": 5,
+   "tur": "Zorunlu",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "matematik temeli (sayısal yöntemler)"
+  },
+  {
+   "kod": "BM313",
+   "ad": "İŞLETİM SİSTEMLERİ",
+   "yariyil": 5,
+   "tur": "Zorunlu",
+   "akts": "4",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "isletim_sistemi_kavramlari",
+     "seviye": "orta",
+     "dayanak": "K1,K2,K3,K5",
+     "guven": "yuksek",
+     "not": null
+    },
+    {
+     "beceri": "eszamanlilik_senkronizasyon",
+     "seviye": "orta",
+     "dayanak": "K4,H9-H11",
+     "guven": "yuksek",
+     "not": "kilit, semafor, kilitlenme"
+    },
+    {
+     "beceri": "sanallastirma",
+     "seviye": "temel",
+     "dayanak": "H15",
+     "guven": "orta",
+     "not": "sanal makineler"
+    },
+    {
+     "beceri": "docker",
+     "seviye": "temel",
+     "dayanak": "H15",
+     "guven": "dusuk",
+     "not": "konteyner kavramı, Docker adı geçmiyor"
+    }
+   ]
+  },
+  {
+   "kod": "BM315",
+   "ad": "MİKROİŞLEMCİLER VE GÖMÜLÜ SİSTEMLER",
+   "yariyil": 5,
+   "tur": "Zorunlu",
+   "akts": "4",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "gömülü sistem (ilanlarda karşılığı yok)"
+  },
+  {
+   "kod": "SD301",
+   "ad": "BİLİMSEL PROGRAMLAMA",
+   "yariyil": 5,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "MATLAB (ilanlarda karşılığı yok)"
+  },
+  {
+   "kod": "SD303",
+   "ad": "SİNYALLER VE SİSTEMLER",
+   "yariyil": 5,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "sinyal_isleme_ai",
+     "seviye": "temel",
+     "dayanak": "K1-K3",
+     "guven": "dusuk",
+     "not": "biyomedikal sinyal, AI yok; seçmeli"
+    }
+   ]
+  },
+  {
+   "kod": "SD307",
+   "ad": "İSTATİKSEL PROGRAMLAMA",
+   "yariyil": 5,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "python",
+     "seviye": "orta",
+     "dayanak": "H1,K1",
+     "guven": "yuksek",
+     "not": "seçmeli"
+    },
+    {
+     "beceri": "python_veri_ml_kutuphaneleri",
+     "seviye": "orta",
+     "dayanak": "K1,H2-H3",
+     "guven": "yuksek",
+     "not": "NumPy, pandas"
+    },
+    {
+     "beceri": "python_veri_araclari",
+     "seviye": "orta",
+     "dayanak": "K1,K2,H4-H5",
+     "guven": "yuksek",
+     "not": "veri temizleme/dönüştürme"
+    },
+    {
+     "beceri": "veri_gorsellestirme_dashboard",
+     "seviye": "temel",
+     "dayanak": "K3,H6,H7",
+     "guven": "orta",
+     "not": "Matplotlib, Seaborn"
+    },
+    {
+     "beceri": "istatistik_temelleri",
+     "seviye": "orta",
+     "dayanak": "K3,K4,K5",
+     "guven": "yuksek",
+     "not": null
+    }
+   ]
+  },
+  {
+   "kod": "SD313",
+   "ad": "BULUT BİLİŞİM",
+   "yariyil": 5,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "bulut_platformu",
+     "seviye": "temel",
+     "dayanak": "K1,K2",
+     "guven": "yuksek",
+     "not": "IaaS/PaaS/SaaS; seçmeli"
+    },
+    {
+     "beceri": "sanallastirma",
+     "seviye": "temel",
+     "dayanak": "K3,H7,H9",
+     "guven": "orta",
+     "not": null
+    }
+   ]
+  },
+  {
+   "kod": "SD315",
+   "ad": "NESNELERİN İNTERNETİ",
+   "yariyil": 5,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": "içerik metni Java dersine ait; kazanımlar ve haftalar IoT",
+   "eslesmeler": [
+    {
+     "beceri": "api_entegrasyon",
+     "seviye": "temel",
+     "dayanak": "K4,H10,H11",
+     "guven": "dusuk",
+     "not": "REST, MQTT gibi IoT protokolleri; seçmeli"
+    }
+   ]
+  },
+  {
+   "kod": "SD317",
+   "ad": "GÜNCEL PROGRAMLAMA DİLLERİ",
+   "yariyil": 5,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "java",
+     "seviye": "orta",
+     "dayanak": "K1-K8",
+     "guven": "yuksek",
+     "not": "seçmeli"
+    },
+    {
+     "beceri": "oop_solid_patterns",
+     "seviye": "temel",
+     "dayanak": "K5",
+     "guven": "orta",
+     "not": null
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "seviye": "temel",
+     "dayanak": "K7,H12",
+     "guven": "orta",
+     "not": "JDBC"
+    },
+    {
+     "beceri": "eszamanlilik_senkronizasyon",
+     "seviye": "temel",
+     "dayanak": "K8,H13",
+     "guven": "orta",
+     "not": "thread, senkronizasyon"
+    }
+   ]
+  },
+  {
+   "kod": "SD319",
+   "ad": "BİLGİSAYAR GRAFİKLERİ",
+   "yariyil": 5,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "OpenGL (ilanlarda karşılığı yok)"
+  },
+  {
+   "kod": "SD321",
+   "ad": "WEB SERVİSLERİ",
+   "yariyil": 5,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "dotnet",
+     "seviye": "temel",
+     "dayanak": "K1",
+     "guven": "yuksek",
+     "not": "seçmeli"
+    },
+    {
+     "beceri": "aspnet_core",
+     "seviye": "temel",
+     "dayanak": "K2-K6",
+     "guven": "orta",
+     "not": "ASP.NET (Web Forms); Core olduğu yazmıyor"
+    },
+    {
+     "beceri": "soap_xml_entegrasyon",
+     "seviye": "temel",
+     "dayanak": "H13,H14",
+     "guven": "orta",
+     "not": "XML ve web servisleri"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "seviye": "temel",
+     "dayanak": "H11,H12",
+     "guven": "dusuk",
+     "not": null
+    }
+   ]
+  },
+  {
+   "kod": "SD323",
+   "ad": "NESNE YÖNELİMLİ TASARIM DESENLERİ",
+   "yariyil": 5,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "oop_solid_patterns",
+     "seviye": "orta",
+     "dayanak": "K1-K4,H3-H14",
+     "guven": "yuksek",
+     "not": "tasarım desenleri; seçmeli"
+    },
+    {
+     "beceri": "java_build_araclari",
+     "seviye": "temel",
+     "dayanak": "H2",
+     "guven": "orta",
+     "not": "Maven"
+    },
+    {
+     "beceri": "git",
+     "seviye": "temel",
+     "dayanak": "H2",
+     "guven": "dusuk",
+     "not": "Subversion işleniyor, Git değil"
+    },
+    {
+     "beceri": "katmanli_temiz_mimari",
+     "seviye": "temel",
+     "dayanak": "H3",
+     "guven": "dusuk",
+     "not": "MVC"
+    }
+   ]
+  },
+  {
+   "kod": "BM304",
+   "ad": "OTOMATA TEORİSİ",
+   "yariyil": 6,
+   "tur": "Zorunlu",
+   "akts": "4",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "kuramsal bilgisayar bilimi"
+  },
+  {
+   "kod": "BM308",
+   "ad": "YAZILIM MÜHENDİSLİĞİ",
+   "yariyil": 6,
+   "tur": "Zorunlu",
+   "akts": "4",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "yazilim_yasam_dongusu",
+     "seviye": "orta",
+     "dayanak": "K1,H3,H4",
+     "guven": "yuksek",
+     "not": null
+    },
+    {
+     "beceri": "is_analizi_gereksinim",
+     "seviye": "temel",
+     "dayanak": "H5",
+     "guven": "orta",
+     "not": "yazılım isterleri"
+    },
+    {
+     "beceri": "otomatik_test",
+     "seviye": "temel",
+     "dayanak": "H11",
+     "guven": "orta",
+     "not": "yazılım testi teorisi"
+    },
+    {
+     "beceri": "proje_yonetimi_temel",
+     "seviye": "temel",
+     "dayanak": "K3,H12",
+     "guven": "orta",
+     "not": null
+    },
+    {
+     "beceri": "agile_scrum",
+     "seviye": "temel",
+     "dayanak": "H3,H4",
+     "guven": "dusuk",
+     "not": "süreç modelleri; Scrum adı geçmiyor"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "seviye": "temel",
+     "dayanak": "K4",
+     "guven": "orta",
+     "not": null
+    }
+   ]
+  },
+  {
+   "kod": "BM310",
+   "ad": "BİLGİSAYAR MİMARİSİ",
+   "yariyil": 6,
+   "tur": "Zorunlu",
+   "akts": "4",
+   "uyari": "içerik ve haftalık konular sinyal işleme (başka ders); kazanımlar bilgisayar mimarisi",
+   "eslesmeler": [
+    {
+     "beceri": "bellek_performans_akli",
+     "seviye": "temel",
+     "dayanak": "K2,K4",
+     "guven": "orta",
+     "not": "önbellek, pipeline"
+    }
+   ]
+  },
+  {
+   "kod": "BM312",
+   "ad": "BİLGİSAYAR MÜHENDİSLİĞİ TASARIMI",
+   "yariyil": 6,
+   "tur": "Zorunlu",
+   "akts": "6",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "yazilim_yasam_dongusu",
+     "seviye": "temel",
+     "dayanak": "K2",
+     "guven": "orta",
+     "not": "proje dersi"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "seviye": "temel",
+     "dayanak": "K1",
+     "guven": "orta",
+     "not": null
+    }
+   ]
+  },
+  {
+   "kod": "300",
+   "ad": "STAJ II",
+   "yariyil": 6,
+   "tur": "Zorunlu",
+   "akts": "4",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "staj: beceri değil, deneyim kanıtı"
+  },
+  {
+   "kod": "SD302",
+   "ad": "SİMÜLASYON VE MODELLEME",
+   "yariyil": 6,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "istatistik_temelleri",
+     "seviye": "temel",
+     "dayanak": "K2,H5",
+     "guven": "orta",
+     "not": "seçmeli"
+    }
+   ]
+  },
+  {
+   "kod": "SD304",
+   "ad": "İLERİ ALGORİTMALAR",
+   "yariyil": 6,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "veri_yapilari_algoritmalar",
+     "seviye": "orta",
+     "dayanak": "K1-K7",
+     "guven": "yuksek",
+     "not": "seçmeli"
+    },
+    {
+     "beceri": "bellek_performans_akli",
+     "seviye": "temel",
+     "dayanak": "K8",
+     "guven": "orta",
+     "not": "cache-optimizasyon"
+    }
+   ]
+  },
+  {
+   "kod": "SD306",
+   "ad": "YAPAY ZEKA",
+   "yariyil": 6,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "ml_temelleri",
+     "seviye": "orta",
+     "dayanak": "K2,H3,H10-H14",
+     "guven": "yuksek",
+     "not": "seçmeli"
+    },
+    {
+     "beceri": "python",
+     "seviye": "temel",
+     "dayanak": "H8",
+     "guven": "orta",
+     "not": null
+    },
+    {
+     "beceri": "python_veri_ml_kutuphaneleri",
+     "seviye": "temel",
+     "dayanak": "K2,H8",
+     "guven": "orta",
+     "not": "YZ kütüphaneleri"
+    },
+    {
+     "beceri": "derin_ogrenme_temelleri",
+     "seviye": "temel",
+     "dayanak": "H4,H16",
+     "guven": "orta",
+     "not": null
+    }
+   ]
+  },
+  {
+   "kod": "SD310",
+   "ad": "SİSTEM PROGRAMLAMA",
+   "yariyil": 6,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "isletim_sistemi_kavramlari",
+     "seviye": "temel",
+     "dayanak": "H7,H11",
+     "guven": "dusuk",
+     "not": "seçmeli"
+    }
+   ]
+  },
+  {
+   "kod": "SD312",
+   "ad": "OPTİMİZASYON",
+   "yariyil": 6,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "optimizasyon (ilanlarda karşılığı yok)"
+  },
+  {
+   "kod": "SD316",
+   "ad": "OYUN PROGRAMLAMA",
+   "yariyil": 6,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "csharp",
+     "seviye": "orta",
+     "dayanak": "K1,H2",
+     "guven": "yuksek",
+     "not": "Unity; seçmeli"
+    },
+    {
+     "beceri": "git",
+     "seviye": "temel",
+     "dayanak": "K4,H11",
+     "guven": "yuksek",
+     "not": "Git/GitHub ile takım çalışması"
+    },
+    {
+     "beceri": "yazilim_yasam_dongusu",
+     "seviye": "temel",
+     "dayanak": "K2",
+     "guven": "orta",
+     "not": null
+    },
+    {
+     "beceri": "iletisim_takim",
+     "seviye": "temel",
+     "dayanak": "K4",
+     "guven": "orta",
+     "not": null
+    }
+   ]
+  },
+  {
+   "kod": "SD318",
+   "ad": "PARALEL HESAPLAMA",
+   "yariyil": 6,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": "ders adı Paralel Hesaplama ama içerik/kazanım/haftalar web servisleri",
+   "eslesmeler": [
+    {
+     "beceri": "soap_xml_entegrasyon",
+     "seviye": "temel",
+     "dayanak": "H3,H4,H5",
+     "guven": "orta",
+     "not": "ders adı paralel hesaplama, içerik web servisleri"
+    },
+    {
+     "beceri": "rest_api_tasarim",
+     "seviye": "temel",
+     "dayanak": "H14",
+     "guven": "orta",
+     "not": "REST tabanlı mimari"
+    },
+    {
+     "beceri": "mikroservis",
+     "seviye": "temel",
+     "dayanak": "H9",
+     "guven": "dusuk",
+     "not": "SOA"
+    }
+   ]
+  },
+  {
+   "kod": "SD320",
+   "ad": "SAYISAL GÖRÜNTÜ İŞLEME",
+   "yariyil": 6,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "görüntü işleme, MATLAB (ilanlarda karşılığı yok)"
+  },
+  {
+   "kod": "SD322",
+   "ad": "İLERİ BİLGİSAYAR AĞLARI",
+   "yariyil": 6,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "ag_temelleri",
+     "seviye": "orta",
+     "dayanak": "K1-K5,H1-H13",
+     "guven": "yuksek",
+     "not": "OSPF, ACL, VPN, QoS; seçmeli"
+    },
+    {
+     "beceri": "sanallastirma",
+     "seviye": "temel",
+     "dayanak": "K5,H13",
+     "guven": "orta",
+     "not": "ağ sanallaştırma"
+    },
+    {
+     "beceri": "script_otomasyon",
+     "seviye": "temel",
+     "dayanak": "K6,H14",
+     "guven": "orta",
+     "not": "ağ otomasyonu"
+    },
+    {
+     "beceri": "rest_api_entegrasyon",
+     "seviye": "temel",
+     "dayanak": "K6",
+     "guven": "dusuk",
+     "not": "RESTful API ile ağ otomasyonu"
+    }
+   ]
+  },
+  {
+   "kod": "BM403",
+   "ad": "MOBİL UYGULAMA GELİŞTİRME",
+   "yariyil": 7,
+   "tur": "Zorunlu",
+   "akts": "4",
+   "uyari": "K1, K3, K4 programlama dersi kazanımlarına benziyor; haftalık konular mobil",
+   "eslesmeler": [
+    {
+     "beceri": "react",
+     "seviye": "temel",
+     "dayanak": "K2",
+     "guven": "orta",
+     "not": "React (Native olduğu yazmıyor)"
+    },
+    {
+     "beceri": "rest_api_entegrasyon",
+     "seviye": "temel",
+     "dayanak": "H8",
+     "guven": "orta",
+     "not": "API, HTTP, JSON"
+    },
+    {
+     "beceri": "oop_tasarim_kaliplari_mobil_mimari",
+     "seviye": "temel",
+     "dayanak": "H2,H3,H13",
+     "guven": "orta",
+     "not": "MVC/MVP/MVVM"
+    },
+    {
+     "beceri": "firebase",
+     "seviye": "temel",
+     "dayanak": "H10,H11",
+     "guven": "dusuk",
+     "not": "bulut/gerçek zamanlı veritabanı; Firebase adı geçmiyor"
+    }
+   ]
+  },
+  {
+   "kod": "BM405",
+   "ad": "BİLGİSAYAR MÜHENDİSLİĞİ UYGULAMASI",
+   "yariyil": 7,
+   "tur": "Zorunlu",
+   "akts": "6",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "yazilim_yasam_dongusu",
+     "seviye": "orta",
+     "dayanak": "K2,K3,K4",
+     "guven": "orta",
+     "not": "bitirme projesi"
+    },
+    {
+     "beceri": "dokumantasyon_yazma",
+     "seviye": "orta",
+     "dayanak": "H12-H14",
+     "guven": "yuksek",
+     "not": "tez yazımı"
+    },
+    {
+     "beceri": "akademik_arastirma_takibi",
+     "seviye": "temel",
+     "dayanak": "K1,K6",
+     "guven": "orta",
+     "not": "literatür taraması"
+    },
+    {
+     "beceri": "proje_yonetimi_temel",
+     "seviye": "temel",
+     "dayanak": "K5",
+     "guven": "orta",
+     "not": null
+    }
+   ]
+  },
+  {
+   "kod": "SD403",
+   "ad": "RFID BİLGİSAYAR UYGULAMALARI",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "RFID"
+  },
+  {
+   "kod": "SD405",
+   "ad": "GÖMÜLÜ SİSTEM PROGRAMLAMA",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "gömülü sistem"
+  },
+  {
+   "kod": "SD407",
+   "ad": "YAPAY SİNİR AĞLARI",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "derin_ogrenme_temelleri",
+     "seviye": "orta",
+     "dayanak": "K1-K5",
+     "guven": "yuksek",
+     "not": "seçmeli; elle hesap ağırlıklı"
+    },
+    {
+     "beceri": "ml_temelleri",
+     "seviye": "temel",
+     "dayanak": "K5",
+     "guven": "orta",
+     "not": "veri bölme, kayıp, metrik"
+    }
+   ]
+  },
+  {
+   "kod": "SD411",
+   "ad": "KABLOSUZ ALGILAYICI AĞLAR",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "ag_temelleri",
+     "seviye": "temel",
+     "dayanak": "H1,H10",
+     "guven": "dusuk",
+     "not": "kablosuz duyarga ağları; seçmeli"
+    }
+   ]
+  },
+  {
+   "kod": "SD413",
+   "ad": "AĞ PROGRAMLAMA",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "ag_temelleri",
+     "seviye": "orta",
+     "dayanak": "K1-K8",
+     "guven": "yuksek",
+     "not": "OSI, TCP/IP; seçmeli"
+    },
+    {
+     "beceri": "ag_programlama_tcp_udp",
+     "seviye": "temel",
+     "dayanak": "K4",
+     "guven": "dusuk",
+     "not": "taşıma katmanı teorisi; soket programlama yazmıyor"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "seviye": "temel",
+     "dayanak": "K9",
+     "guven": "dusuk",
+     "not": "ekip projesi"
+    }
+   ]
+  },
+  {
+   "kod": "SD415",
+   "ad": "VERİ MADENCİLİĞİ",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "ml_temelleri",
+     "seviye": "orta",
+     "dayanak": "K1,K4",
+     "guven": "yuksek",
+     "not": "sınıflama, kümeleme; seçmeli"
+    },
+    {
+     "beceri": "veri_analizi_icgoru",
+     "seviye": "temel",
+     "dayanak": "K3",
+     "guven": "orta",
+     "not": null
+    }
+   ]
+  },
+  {
+   "kod": "SD419",
+   "ad": "DONANIM TASARIM DİLLERİ",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "fpga_donanim_hizlandirma",
+     "seviye": "temel",
+     "dayanak": "H12-H14",
+     "guven": "orta",
+     "not": "VHDL, Spartan FPGA; seçmeli"
+    }
+   ]
+  },
+  {
+   "kod": "SD421",
+   "ad": "BLOKZİNCİR UYGULAMALARI",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": "içerik ve haftalar bulanık mantık; kazanımlar blokzincir",
+   "eslesmeler": [],
+   "eslesmesiz_neden": "blokzincir (ilanlarda karşılığı yok)"
+  },
+  {
+   "kod": "SD423",
+   "ad": "BİLGİ ERİŞİM SİSTEMLERİ",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": "içerik/kazanım/haftalar görüntü işleme; ders adı bilgi erişim",
+   "eslesmeler": [],
+   "eslesmesiz_neden": "sayfa içeriği görüntü işleme kopyası, güvenilir eşleme yapılamadı"
+  },
+  {
+   "kod": "SD425",
+   "ad": "GERÇEK ZAMANLI SİSTEMLER",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": "ders adı Gerçek Zamanlı Sistemler ama içerik sayısal filtre",
+   "eslesmeler": [
+    {
+     "beceri": "sinyal_isleme_ai",
+     "seviye": "temel",
+     "dayanak": "K1-K4",
+     "guven": "dusuk",
+     "not": "ders adı gerçek zamanlı sistemler, içerik sayısal filtre; seçmeli"
+    }
+   ]
+  },
+  {
+   "kod": "SD427",
+   "ad": "BİYOİNFORMATİK",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "biyoinformatik"
+  },
+  {
+   "kod": "SD429",
+   "ad": "KRİPTOLOJİ",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "veri_gizliligi_guvenlik",
+     "seviye": "temel",
+     "dayanak": "K1,K2",
+     "guven": "orta",
+     "not": "kriptografi; seçmeli"
+    },
+    {
+     "beceri": "auth_guvenlik",
+     "seviye": "temel",
+     "dayanak": "H13,H14",
+     "guven": "dusuk",
+     "not": "imza, sertifika, SSL"
+    }
+   ]
+  },
+  {
+   "kod": "SD431",
+   "ad": "DERİN ÖĞRENME",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "derin_ogrenme_temelleri",
+     "seviye": "orta",
+     "dayanak": "K1-K4",
+     "guven": "yuksek",
+     "not": "CNN, RNN, LSTM; seçmeli"
+    },
+    {
+     "beceri": "ml_temelleri",
+     "seviye": "temel",
+     "dayanak": "H2",
+     "guven": "orta",
+     "not": null
+    },
+    {
+     "beceri": "model_egitimi_fine_tuning",
+     "seviye": "temel",
+     "dayanak": "K3,H10",
+     "guven": "orta",
+     "not": "transfer öğrenme"
+    }
+   ]
+  },
+  {
+   "kod": "SD433",
+   "ad": "DOĞAL DİL İŞLEME",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "derin_ogrenme_temelleri",
+     "seviye": "temel",
+     "dayanak": "K3,H7-H12",
+     "guven": "orta",
+     "not": "RNN, Transformer; seçmeli"
+    },
+    {
+     "beceri": "model_egitimi_fine_tuning",
+     "seviye": "temel",
+     "dayanak": "K4,H13",
+     "guven": "yuksek",
+     "not": "ön eğitim, ince ayar"
+    },
+    {
+     "beceri": "derin_ogrenme_framework",
+     "seviye": "temel",
+     "dayanak": "K2,icerik",
+     "guven": "orta",
+     "not": "Transformers kütüphanesi"
+    },
+    {
+     "beceri": "python_veri_ml_kutuphaneleri",
+     "seviye": "temel",
+     "dayanak": "K2,icerik",
+     "guven": "orta",
+     "not": "NLTK, spaCy"
+    },
+    {
+     "beceri": "prompt_muhendisligi_llm_degerlendirme",
+     "seviye": "temel",
+     "dayanak": "H6,H15",
+     "guven": "orta",
+     "not": "metrikler, zero/few-shot"
+    },
+    {
+     "beceri": "ml_temelleri",
+     "seviye": "temel",
+     "dayanak": "H5",
+     "guven": "orta",
+     "not": "metin sınıflandırma"
+    }
+   ]
+  },
+  {
+   "kod": "SD435",
+   "ad": "ROBOTİK",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": "kazanımlar Kablosuz Algılayıcı Ağlar dersinin kopyası; haftalar robotik",
+   "eslesmeler": [],
+   "eslesmesiz_neden": "robotik (kazanımlar başka dersin kopyası)"
+  },
+  {
+   "kod": "SD437",
+   "ad": "SİBER GÜVENLİK",
+   "yariyil": 7,
+   "tur": "Seçmeli",
+   "akts": "5",
+   "uyari": null,
+   "eslesmeler": [
+    {
+     "beceri": "veri_gizliligi_guvenlik",
+     "seviye": "temel",
+     "dayanak": "K1,K4",
+     "guven": "yuksek",
+     "not": "CIA, mevzuat; seçmeli"
+    },
+    {
+     "beceri": "kimlik_erisim_yonetimi",
+     "seviye": "temel",
+     "dayanak": "H9",
+     "guven": "orta",
+     "not": "erişim kontrol mekanizmaları"
+    },
+    {
+     "beceri": "guvenli_kodlama_owasp",
+     "seviye": "temel",
+     "dayanak": "H11",
+     "guven": "dusuk",
+     "not": "zafiyet yönetimi"
+    },
+    {
+     "beceri": "izleme_gozlemlenebilirlik",
+     "seviye": "temel",
+     "dayanak": "H12",
+     "guven": "dusuk",
+     "not": "güvenlik izleme"
+    }
+   ]
+  },
+  {
+   "kod": "BM402",
+   "ad": "İŞLETMEDE MESLEKİ EĞİTİM",
+   "yariyil": 8,
+   "tur": "Zorunlu",
+   "akts": "30",
+   "uyari": null,
+   "eslesmeler": [],
+   "eslesmesiz_neden": "işletmede mesleki eğitim: beceri değil, deneyim kanıtı"
+  }
+ ]
+}

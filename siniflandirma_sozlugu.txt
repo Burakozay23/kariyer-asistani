@@ -1,0 +1,525 @@
+﻿SINIFLANDIRMA SÖZLÜĞÜ - ilanlar.json
+====================================
+Bu dosya ilanlar.json içindeki alan adlarının ve etiketlerin ne anlama geldiğini anlatır.
+Beceri listesi ve sayılar dosyadan otomatik üretildi (üretim anı: 42 ilan, 181 benzersiz beceri).
+Yeniden üretmek için: Claude'a "sözlüğü güncelle" demen yeterli.
+
+Kısa benzetme: ilanlar.json bir kütüphane kataloğu gibi. Her ilan bir kitap; "rol" rafı,
+"alt_dal" raftaki bölmeyi, "gereksinimler" ise kitabın içindekiler listesini gösterir.
+
+
+1) İLAN KİMLİĞİ (ilan_id)
+-------------------------
+Ön ek rolü söyler, sayı sıra numarasıdır:
+  ai_     yapay zekâ ilanı                 (ANA ROL)
+  be_     backend ilanı                    (ANA ROL)
+  it_     IT destek ilanı                  (ANA ROL, 2026-12-08'de frontend'in yerini aldı)
+  fs_     fullstack (hem ön yüz hem arka yüz). Ayrı toplanır, backend'i besler
+  fe_     frontend ilanı                   (YEDEK: veri durur, raporun odağı değil)
+  mo_     mobil ilanı                      (YEDEK)
+  karma_  rolü belirsiz, karışık ilan      (sıklık hesabına katılmaz)
+
+
+2) ALT DAL (alt_dal) - rolün içindeki uzmanlık kolu
+---------------------------------------------------
+AI
+  llm_rag_mlops                 LLM + RAG (belge arayıp cevaplayan sistemler) + modeli canlıya alma/işletme
+  llm_agent_otomasyon           LLM ajanları ve iş akışı otomasyonu (n8n, ajan, entegrasyon)
+  lowcode_ai_otomasyon          Az kodlu Microsoft araçlarıyla AI (Copilot Studio, Power Platform)
+  klasik_ml_veri_bilimi         Klasik makine öğrenmesi, istatistik, veri bilimi (scikit-learn vb.)
+  derin_ogrenme_sinyal_isleme   Derin öğrenme ile ses/video/sensör sinyali işleme
+BACKEND
+  python_django_fastapi         Python web çatıları (Django, FastAPI, Flask)
+  java_spring_boot              Java + Spring Boot
+  csharp_dotnet                 C# + .NET / ASP.NET Core
+  cpp_sistem_dusuk_gecikme      C++ ile düşük gecikmeli sistem programlama (finans vb.)
+  backend_test_otomasyon        Backend geliştirme + test otomasyonu framework'ü yazma
+IT DESTEK
+  son_kullanici_destek          Helpdesk / L1: çalışanların bilgisayar, hesap, yazılım sorunları
+  altyapi_sistem                Sunucu, ağ, veri merkezi, sistem yönetimi
+  m365_kimlik_yonetimi          Microsoft 365, Active Directory / Entra ID, kullanıcı hesapları
+  uygulama_musteri_destegi      Bir yazılım ürününün müşterilerine teknik destek
+FULLSTACK (adlar = kullanılan teknoloji ikilisi)
+  dotnet_react, java_react, node_angular_react, ts_react_python_veri,
+  dotnet_python_react_azure, java_spring_js_ai
+FRONTEND (yedek): angular, react
+MOBİL (yedek):    android_native, ios_native
+
+
+3) İLAN SEVİYESİ (seviye) ve deneyim_yili
+-----------------------------------------
+  intern   stajyer / öğrenci
+  junior   0-2 yıl, yeni mezun
+  mid      3-4 yıl
+  senior   5+ yıl
+deneyim_yili: ilanın istediği yıl. Aralık verilmişse alt sınır yazılır ve seviye ona göre
+belirlenir ("2-3 yıl" -> 2 -> junior).
+null = ilan yıl yazmıyor (o zaman seviye tahmindir, notlar'da "TAHMİN" yazar).
+
+
+4) DİĞER İLAN ALANLARI
+----------------------
+dil               ilanın dili: tr / en
+calisma_modeli    ofis / hibrit / uzaktan / belirtilmemis
+sektor            ilanın sektörü (bankacilik, saglik, oyun, sigorta...). Metin söylemiyorsa belirtilmemis
+sirket_tipi       şirket türü (kurumsal, startup, banka_teknoloji, klinik...). Yoksa belirtilmemis
+istenen_kanit     ilanın beceriyi nasıl kanıtlamanı beklediği:
+                    profesyonel_deneyim  iş deneyimi
+                    proje                okul/kişisel proje
+                    github_repo          GitHub'da görülebilir kod
+                    demo                 çalışan demo / canlıya alınmış uygulama
+                    yazi                 blog/teknik yazı
+                    cv                   özgeçmiş
+                    belirtilmemis        ilan söylemiyor
+bilgi_yogunlugu   ilan ne kadar somut?
+                    yuksek  teknoloji adları net
+                    orta    kısmen net
+                    dusuk   neredeyse hiç teknoloji adı yok -> SIKLIK HESABINA KATILMAZ
+                  (Neden: "iletişimi güçlü" diyen boş ilan, piyasanın ne istediğini bozmasın.)
+ham_metin_turu    birebir_kullanici = senin yapıştırdığın metinden aynen alıntı
+                  ozet              = web'den okunan ilanın kısa özeti (kaynak_url ile doğrulanır)
+kaynak_url        ilanın linki (varsa)
+notlar            çeviride verilen kararlar, tahminler, beceri yapılmayan şartlar
+                  (eğitim, şehir, haftalık gün, askerlik). Sondaki [kaynak: ... N. ilan] notu,
+                  ilanın ilanlar_txt/ilanlar_txt.txt içindeki sırasını gösterir.
+
+
+5) GEREKSİNİM ALANLARI (her ilanın "gereksinimler" listesindeki her satır)
+--------------------------------------------------------------------------
+beceri            becerinin standart adı (küçük harf, alt çizgili). Aynı beceri her ilanda
+                  aynı adla yazılır ki sayılabilsin. Liste aşağıda (bölüm 6).
+katman            cekirdek = o rol ailesinde neredeyse herkesin bilmesi gereken temel
+                             (git, SQL, test, iletişim...)
+                  stack    = belli bir teknolojiye özgü (Spring, React, Copilot Studio...)
+                  Benzetme: çekirdek ehliyet, stack ise hangi marka arabayı kullandığın.
+                  Rol içinde göreceli: "bulut" AI'da çekirdek, IT destekte stack olabilir.
+kategori          dil           programlama ya da konuşma dili
+                  framework     uygulama çatısı (Spring Boot, React)
+                  kutuphane     kod kütüphanesi (PyTorch, ORM)
+                  arac          araç (Git, Docker, ServiceNow)
+                  kavram        bilgi/konu (REST, ağ temelleri, ITIL)
+                  mimari        sistem tasarım yaklaşımı (mikroservis, katmanlı mimari)
+                  platform      çalışılan ortam (bulut, Linux, Microsoft 365)
+                  alan_bilgisi  sektör bilgisi (sigorta, bankacılık, sinyal işleme)
+                  yumusak       sosyal/kişisel beceri (iletişim, problem çözme)
+oncelik           ilanın KENDİ dili:  must = şart koşulmuş, nice = "tercihen/artı/plus"
+                  (Not: piyasanın ortak must/nice kararı ileride ilan sıklığından ayrıca hesaplanacak.)
+beklenen_seviye   temel          bilgi sahibi / aşina / familiar / basic
+                  orta           deneyimli / solid / proficient / experience
+                  ileri          hakim / derin / expert / strong / güçlü
+                                 ("strong willingness to learn" seviye sayılmaz, öğrenme isteğidir)
+                  belirtilmemis  ilan seviye söylemiyor
+ham_metin         ilandaki ilgili cümle (birebir alıntı)
+taraf             SADECE fullstack ilanlarda: on_yuz / arka_yuz / ortak
+alternatif_grubu  ilan "X veya Y'den en az biri" dediğinde aynı gruptaki satırlar aynı etiketi taşır.
+                  Benzetme: menüde "çorba veya salata" -> ikisi birden zorunlu değil.
+                  Sıklık hesabında bir grup TEK gereksinim sayılır.
+                    dil_1          programlama dili alternatifleri
+                    yabanci_dil_1  yabancı dil alternatifleri (İngilizce veya Çince)
+                    fw_1           framework alternatifleri
+                    platform_1     platform alternatifleri
+                    it_1           IT teknoloji listesi ("bir veya birkaçına ilgi")
+                    ai_2den2       beş maddeden en az ikisi
+
+
+6) BECERİ LİSTESİ
+-----------------
+Biçim: beceri_adi  [hangi rollerde]  (kaç ilanda)
+       örnek ilan cümlesi
+Kategoriye göre gruplu. Örnek cümle ilandan aynen alındı, anlamı oradan okunur.
+
+
+--- DİLLER (10) ---
+python  [ai, backend, fullstack]  (12)
+    "Solid Python."
+java  [backend, fullstack, mobil]  (10)
+    "Strong experience with Java 17"
+javascript_es6  [ai, backend, frontend, fullstack]  (9)
+    "Proficiency in TypeScript/JavaScript"
+csharp  [ai, backend, fullstack]  (5)
+    "C# / .NET."
+typescript  [frontend, fullstack]  (5)
+    "TypeScript yeterliliği"
+html_css_scss  [backend, frontend, fullstack]  (4)
+    "Semantik HTML ve CSS yeterliliği"
+kotlin  [mobil]  (3)
+    "Basic knowledge of Kotlin (or Java)"
+cpp  [ai, backend]  (2)
+    "Phyton, C++ programlama bilgisine sahip olmak"
+swift  [mobil]  (2)
+    "Strong Swift and SwiftUI skills"
+objective_c  [mobil]  (1)
+    "En az 5 yıl iOS üzerinde Objective-C, Swift ve Xcode kullanarak ticari UI uygulamaları geliştirme deneyimi"
+
+--- FRAMEWORK'LER (15) ---
+react  [backend, frontend, fullstack]  (7)
+    "React veya React Native deneyimi"
+spring_boot  [backend, fullstack]  (6)
+    "Spring Framework experience"
+dotnet  [backend, fullstack]  (4)
+    "Experience in application development using .NET (C#) and Python"
+android_sdk  [mobil]  (3)
+    "Experience in Android applications development ... the Android SDK"
+nextjs  [fullstack]  (3)
+    "Next.js preferred"
+angular  [frontend, fullstack]  (2)
+    "Angular 16 ve üzeri sürümlerle aktif proje geliştirme deneyimi bulunan"
+aspnet_core  [backend, fullstack]  (2)
+    "ASP.NET Core Web API ile uygulama geliştirmiş"
+frontend_framework_genel  [ai, fullstack]  (2)
+    "modern frontend frameworks"
+nodejs_backend  [backend, fullstack]  (2)
+    "at least 2 years ... Java, Node.js (TypeScript), or Python"
+python_web_framework  [backend]  (2)
+    "Django veya FastAPI (veya Flask) temelleri"
+spring_ileri_moduller  [backend]  (2)
+    "Spring Security, Spring Session, and Spring Data"
+angular_ileri_yapilar  [frontend]  (1)
+    "Angular Reactive Forms, Routing, Guards, Interceptors, Dependency Injection gibi temel yapılara hakim"
+jetpack_compose  [mobil]  (1)
+    "Experience with Jetpack Compose"
+llm_framework  [ai]  (1)
+    "Experience with one or more LLM or AI frameworks, such as LangChain, LlamaIndex, Semantic Kernel, AutoGen"
+swiftui  [mobil]  (1)
+    "Strong Swift and SwiftUI skills"
+
+--- KÜTÜPHANELER (7) ---
+orm_deneyimi  [backend, fullstack]  (7)
+    "and ORM tools"
+derin_ogrenme_framework  [ai, backend]  (2)
+    "Familiarity with ML libraries (e.g., PyTorch, TensorFlow)"
+python_veri_araclari  [backend, fullstack]  (2)
+    "data analysis libraries (pandas, NumPy)"
+core_data  [mobil]  (1)
+    "Core Data konusunda çalışmış olmanı"
+ngxs_state_management  [frontend]  (1)
+    "NGXS 3+ ile state management konusunda uygulamalı deneyime sahip"
+python_veri_ml_kutuphaneleri  [ai]  (1)
+    "pandas, NumPy, scikit-learn, SciPy, XGBoost, HuggingFace gibi kütüphaneler"
+rxjs_reaktif  [frontend]  (1)
+    "RxJS 7+ ve reaktif programlama yaklaşımına hakim"
+
+--- ARAÇLAR (29) ---
+git  [ai, backend, frontend, fullstack, mobil]  (25)
+    "Git temelleri"
+cicd  [ai, backend, fullstack, mobil]  (16)
+    "CI/CD"
+docker  [ai, backend, fullstack]  (14)
+    "Docker"
+otomatik_test  [ai, backend, frontend, fullstack, mobil]  (13)
+    "pytest ile test"
+ai_kodlama_asistani_kullanimi  [ai, backend, fullstack, it_destek, mobil]  (12)
+    "Vibe coding and AI-assisted development"
+kubernetes_temelleri  [ai, backend, fullstack]  (8)
+    "Kubernetes temelleri"
+onbellek_redis_elasticsearch  [backend]  (5)
+    "Redis"
+uretken_ai_araclari_kullanimi  [ai, it_destek]  (4)
+    "Generative AI, and artificial intelligence technologies"
+itsm_ticket_araci  [it_destek]  (3)
+    "Follow up on user requests through the ticketing system"
+profiling_debug_araclari  [backend, mobil]  (3)
+    "Android Studio debugging and profiling tools"
+proje_takip_araclari  [backend, fullstack]  (3)
+    "Azure DevOps Boards"
+uygulama_dagitimi_magaza  [mobil]  (3)
+    "An app published on Google Play (even a small one!)"
+api_dokumantasyon_test_araclari  [backend]  (2)
+    "OpenAPI/Swagger ile API kontrat yönetimi"
+is_akisi_otomasyon_platformu  [ai, backend]  (2)
+    "n8n, Make veya benzeri otomasyon platformları"
+izleme_gozlemlenebilirlik  [ai]  (2)
+    "monitoring, logging, observability, and production support"
+java_build_araclari  [backend]  (2)
+    "Experience with Git and Maven"
+kuyruk_onbellek_redis_celery  [backend, fullstack]  (2)
+    "Redis, Celery/görev kuyrukları"
+microsoft_copilot_studio  [ai, it_destek]  (2)
+    "Microsoft Copilot and Copilot Studio"
+nodejs_npm  [frontend]  (2)
+    "Node.js becerisi"
+ofis_araclari  [it_destek]  (2)
+    "Proficient in Microsoft Office and standard office tools"
+android_gelistirme_araclari  [mobil]  (1)
+    "Gradle, Android Studio, UI Layout, Intents, Services, Fragment usage and lifecycle"
+bpm_is_akisi_araci  [backend]  (1)
+    "BPM tools, particularly IBM BAW (Business Automation Workflow)"
+db_migration_araclari  [backend]  (1)
+    "Liquibase gibi araçlarla veritabanı migration süreçlerini yönetebilen"
+deney_takibi_model_versiyonlama  [ai]  (1)
+    "Knowledge of model versioning, experiment tracking, reproducibility, monitoring"
+iac_terraform  [fullstack]  (1)
+    "experience with Bicep or Terraform is preferred"
+iis_deployment  [backend]  (1)
+    "IIS üzerinde uygulama yayınlama (deployment) ve yapılandırma konusunda deneyimli"
+kod_kalitesi_statik_analiz  [backend]  (1)
+    "SonarQube ve benzeri statik analiz araçlarıyla kod kalitesi ve Quality Gate süreçlerine hakim"
+uipath_rpa  [ai]  (1)
+    "Microsoft Azure, Azure OpenAI, Power Platform veya UiPath platformlarından en az biri hakkında bilgi sahibi"
+xcode  [mobil]  (1)
+    "En az 5 yıl iOS üzerinde Objective-C, Swift ve Xcode kullanarak ticari UI uygulamaları geliştirme deneyimi"
+
+--- KAVRAMLAR (70) ---
+sql_iliskisel_db  [ai, backend, fullstack, it_destek]  (19)
+    "SQL."
+rest_api_tasarim  [ai, backend, fullstack, mobil]  (14)
+    "REST API temelleri"
+llm_uygulama_rag  [ai, it_destek]  (7)
+    "Retrieval-augmented generation"
+oop_solid_patterns  [backend, fullstack]  (7)
+    "SOLID prensipleri, tasarım kalıpları"
+rest_api_entegrasyon  [frontend, it_destek, mobil]  (7)
+    "following REST API calls"
+ml_temelleri  [ai, fullstack]  (6)
+    "Tahmine dayalı modelleme ve ML teknikleri temelleri"
+nosql_veritabani  [ai, backend, fullstack]  (5)
+    "Experience with SQL and NoSQL databases"
+veri_yapilari_algoritmalar  [ai, backend, fullstack, mobil]  (5)
+    "data structures, and algorithms"
+ag_temelleri  [it_destek]  (4)
+    "DNS and DHCP"
+ajan_is_akislari_otomasyon  [ai, it_destek]  (4)
+    "Conversational AI, AI Agents, Agentic Workflows"
+api_entegrasyon  [ai, fullstack]  (4)
+    "API integrations and working with third-party services"
+itil_itsm_surecleri  [it_destek]  (4)
+    "Certifications: ITIL foundation"
+donanim_yazilim_sorun_giderme  [it_destek]  (3)
+    "Basic knowledge of computer hardware"
+kimlik_erisim_yonetimi  [it_destek]  (3)
+    "Active Directory ... Entra ID"
+model_deployment_uretim  [ai]  (3)
+    "Proven experience building and deploying production AI applications"
+soap_xml_entegrasyon  [backend, fullstack]  (3)
+    "SOAP, and XML-based integrations"
+sunucu_sistem_yonetimi  [it_destek]  (3)
+    "Familiarity with ... server environments"
+uretim_sistemi_isletme  [ai, backend, fullstack]  (3)
+    "Experience in maintaining and enhancing large applications in production"
+vektor_db_embedding_arama  [ai]  (3)
+    "Semantic search and embeddings"
+veri_gizliligi_guvenlik  [ai, it_destek]  (3)
+    "Able to maintain confidentiality of sensitive information"
+veritabani_programlama_sp  [backend, fullstack]  (3)
+    "PL/SQL"
+auth_guvenlik  [backend]  (2)
+    "Kimlik doğrulama ve yetkilendirme (ASP.NET Core Identity, JWT vb.) konularında deneyimli"
+derin_ogrenme_temelleri  [ai]  (2)
+    "Makine öğrenmesi ve derin öğrenmenin temel kavramlarına hâkim"
+eszamanlilik_senkronizasyon  [backend, mobil]  (2)
+    "Experience with multithreaded programming"
+hackathon_yarisma_staj  [fullstack, it_destek]  (2)
+    "Hackathon, yarışma, kulüp çalışması, sertifika programı ya da yazılım alanında staj deneyimi"
+istatistik_temelleri  [ai, fullstack]  (2)
+    "İstatistik temelleri"
+mcp_protokolu  [ai, backend]  (2)
+    "Experience with Model Context Protocol or comparable tool-integration approaches"
+performans_analizi_hata_ayiklama  [backend]  (2)
+    "Strong problem-solving and debugging skills"
+prompt_muhendisligi_llm_degerlendirme  [ai]  (2)
+    "LLM evaluation"
+script_otomasyon  [it_destek]  (2)
+    "Having basic knowledge of PowerShell or an interest in automation"
+servis_entegrasyon_hata_yonetimi  [backend]  (2)
+    "Servis entegrasyonları, veri alışverişi ve hata yönetimi süreçlerine hâkim olmak"
+son_kullanici_destegi  [it_destek]  (2)
+    "Minimum 1 year experience on IT Service/Helpdesk L1 Support"
+tool_calling_is_akisi  [ai]  (2)
+    "AI agents and tool calling"
+ucuncu_taraf_kutuphane_api  [mobil]  (2)
+    "Experience with third-party libraries and APIs"
+veri_gorsellestirme_dashboard  [ai, fullstack]  (2)
+    "data visualization tools"
+acik_kaynak_portfoy  [fullstack]  (1)
+    "GitHub profili, portföyü veya açık kaynak katkısı bulunan"
+ag_programlama_tcp_udp  [backend]  (1)
+    "working knowledge of TCP, UDP, and sockets"
+ai_cozum_gelistirme_kod  [ai]  (1)
+    "Kod yazarak uygulama, otomasyon veya AI tabanlı çözümler geliştirebilmek"
+backend_servis_gelistirme  [ai]  (1)
+    "Strong programming skills and professional experience building backend services or APIs"
+bellek_performans_akli  [backend]  (1)
+    "reason about how data structures, allocations, copies, and memory access patterns affect performance"
+canliya_alinmis_proje  [ai]  (1)
+    "Tercihen daha önce geliştirdiği bir uygulama, otomasyon veya AI çözümünü canlı kullanıma almış olmak"
+deployment_stratejileri  [backend]  (1)
+    "Blue/Green veya Canary Deployment stratejileri"
+donanim_sunucu_kurulum  [it_destek]  (1)
+    "installation, racking, deployment, maintenance, and basic troubleshooting of servers, switches, and cabling"
+fpga_donanim_hizlandirma  [backend]  (1)
+    "knowledge of FPGA development or other hardware-accelerated systems"
+guvenli_kodlama_owasp  [backend]  (1)
+    "Güvenli kodlama (OWASP) ve performans optimizasyonu konularında bilgi sahibi"
+ileri_optimizasyon_lockfree_numa  [backend]  (1)
+    "lock-free programming, CPU affinity, NUMA, kernel bypass, or network stack optimization"
+ios_bellek_yonetimi_thread  [mobil]  (1)
+    "iOS platformunda bellek yönetimi ve çoklu thread kullanımı konularında derin bilgili olmanı"
+isletim_sistemi_kavramlari  [backend]  (1)
+    "understand processes, threads, virtual memory, I/O, and system calls"
+kurumsal_sistem_entegrasyonu  [backend]  (1)
+    "WebLogic ve .NET tabanlı kurumsal sistemlerle entegrasyon deneyimi"
+llm_guvenlik_riskleri  [ai]  (1)
+    "Understanding of LLM-specific risks, including hallucinations, prompt injection, data privacy, guardrails"
+log_analizi  [it_destek]  (1)
+    "Comfortable reading logs"
+mobil_os_surum_uyumu  [mobil]  (1)
+    "Mobil işletim sistemlerinin farklı versiyonlarının desteklediği özellikler konusunda bilgi sahibi, ve buna ..."
+model_egitimi_fine_tuning  [ai]  (1)
+    "Model eğitimi, inference ve model değerlendirme süreçlerine aşina"
+modern_gelistirme_araclari_genel  [karma_belirsiz]  (1)
+    "Hands-on experience with modern tools and technologies in mobile or backend development environments"
+multicast  [backend]  (1)
+    "Familiarity with multicast is a plus"
+multimodal_goruntu_uretimi  [ai]  (1)
+    "multimodal sistemler, Image Generation ve hibrit yapay zekâ modelleri hakkında bilgi sahibi"
+programlama_temelleri  [backend]  (1)
+    "Güçlü mühendislik ve programlama temelleri"
+responsive_tasarim  [frontend]  (1)
+    "Responsive ve farklı ekran boyutlarına uyumlu web arayüzleri geliştirmiş"
+streaming_media_framework  [mobil]  (1)
+    "Streaming ve media player framework konusunda deneyim sahibi"
+surec_iyilestirme  [it_destek]  (1)
+    "6-sigma white belt"
+test_otomasyon_framework  [backend]  (1)
+    "at least 5 years of Test Automation framework development experience"
+ucuncu_taraf_saas_entegrasyonu  [ai]  (1)
+    "Notion API ve veritabanı yapıları; WhatsApp Business API ve CRM entegrasyonları"
+veri_analizi_icgoru  [fullstack]  (1)
+    "translate data into actionable insights using analytical tools and AI technologies"
+web_tarayici_temelleri  [frontend]  (1)
+    "Web ve tarayıcı temel kavramlarını sağlam bilme"
+websocket  [mobil]  (1)
+    "experience in WebSocket is a plus"
+yazilim_kurulum_yapilandirma  [it_destek]  (1)
+    "Basic understanding of software installation, system configuration, and IT infrastructure operations"
+yazilim_yasam_dongusu  [backend]  (1)
+    "Yazılım geliştirme yaşam döngüsünün analiz, tasarım, geliştirme, test, canlıya geçiş ve bakım aşamalarında ..."
+yerel_model_calistirma  [ai]  (1)
+    "RAG, vektör veritabanı, AI ajanları ve yerel model çalıştırma"
+yuksek_olcekli_sistemler  [backend]  (1)
+    "Experience in high-scale mobile app backends"
+zaman_serisi_model_dogrulama  [backend]  (1)
+    "financial time-series analysis, model validation, or integrating research signals into production applications"
+
+--- MİMARİ (8) ---
+mikroservis  [ai, backend, fullstack]  (6)
+    "microservices architecture"
+mesajlasma_dagitik_sistemler  [backend]  (4)
+    "Kafka, RabbitMQ"
+oop_tasarim_kaliplari_mobil_mimari  [mobil]  (4)
+    "object-oriented programming"
+katmanli_temiz_mimari  [backend, fullstack]  (3)
+    "katmanlı mimari konularında bilgi sahibi"
+model_serving  [ai]  (2)
+    "Model integration and deployment"
+bff_deseni  [backend]  (1)
+    "BFF katmanına hakim"
+component_mimarisi  [frontend]  (1)
+    "Component tabanlı mimari ve yeniden kullanılabilir UI bileşenleri geliştirme konusunda deneyimli"
+mlops_pipeline  [ai]  (1)
+    "Hands-on experience designing and implementing scalable data, ML, and MLOps pipelines"
+
+--- PLATFORMLAR (10) ---
+bulut_platformu  [ai, backend, fullstack, it_destek]  (10)
+    "AWS/Azure/GCP temelleri"
+linux_gelistirme  [ai, backend, fullstack, it_destek]  (8)
+    "Linux LPIC-1"
+llm_saglayici_api  [ai, fullstack]  (5)
+    "Azure OpenAI, Claude API or similar LLM services is preferred"
+masaustu_isletim_sistemleri  [it_destek]  (2)
+    "Microsoft operating systems"
+microsoft_365_workspace_yonetimi  [it_destek]  (2)
+    "Microsoft 365 / Office 365, Microsoft Teams, Exchange Online, SharePoint and OneDrive"
+microsoft_power_platform  [ai]  (2)
+    "Power Apps and Power Automate (low-code apps and workflows)"
+firebase  [backend]  (1)
+    "Experience with Firebase ecosystem"
+ml_altyapi_servisleri  [backend]  (1)
+    "Hands-on experience with tools like Modal or Replicate"
+sanallastirma  [it_destek]  (1)
+    "VMWare vSphere Foundation certification"
+veri_platformu_databricks  [fullstack]  (1)
+    "data platforms such as Databricks is preferred"
+
+--- ALAN BİLGİSİ (10) ---
+odeme_finans_sistemleri  [backend]  (2)
+    "Ödeme sistemleri ve Payment Gateway entegrasyonları konusunda deneyimli"
+bankacilik_alan_bilgisi  [fullstack]  (1)
+    "Domain knowledge in trade finance, corporate lending, or legal collections (NPL management) is a plus"
+borsa_islem_sistemleri  [backend]  (1)
+    "familiarity with exchange connectivity, market data feeds, order management systems, or market microstructure"
+finansal_piyasa_bilgisi  [backend]  (1)
+    "Knowledge of financial markets is welcome but not required"
+mobil_bankacilik_backend  [backend]  (1)
+    "Bankacılık sektöründe geliştirilen mobil bankacılık uygulamalarının backend servislerinde deneyim sahibi olmak"
+mobil_oyun_alani  [backend]  (1)
+    "Casual mobil oyun deneyimi büyük avantaj"
+oyun_analitigi_ilgisi  [fullstack]  (1)
+    "Interest in the games and game analytics"
+sertifika_istqb  [backend]  (1)
+    "ISQTB CTAL-TAE certification is preferred"
+sigorta_alan_bilgisi  [backend]  (1)
+    "Experience in insurance projects"
+sinyal_isleme_ai  [ai]  (1)
+    "data/ses/video işleme, sensör verileri ve sinyal işleme konularındaki Yapay Zeka Modelleri"
+
+--- YUMUŞAK BECERİLER (22) ---
+iletisim_takim  [ai, backend, frontend, fullstack, it_destek, karma_belirsiz, mobil]  (24)
+    "Strong communication"
+ingilizce_teknik_iletisim  [ai, backend, fullstack, it_destek, mobil]  (23)
+    "Advanced proficiency in English"
+problem_cozme_analitik  [ai, backend, frontend, fullstack, it_destek, karma_belirsiz, mobil]  (22)
+    "think analytically"
+hizli_ogrenme_uyum  [ai, backend, fullstack, it_destek, karma_belirsiz, mobil]  (15)
+    "Proactive learning attitude"
+agile_scrum  [backend, frontend, fullstack, karma_belirsiz, mobil]  (8)
+    "Agile/Scrum süreçlerinde çalışmış"
+zaman_yonetimi  [ai, backend, it_destek, karma_belirsiz, mobil]  (6)
+    "and organizational skills"
+sorumluluk_sahiplenme  [backend, it_destek]  (4)
+    "Strong sense of responsibility and ownership"
+temiz_kod_detay_kalite  [ai, backend, fullstack]  (4)
+    "okunabilir ve düzenli kod yazmaya özen gösteren"
+dokumantasyon_yazma  [ai, mobil]  (2)
+    "yaptığı işi belgeleyebilen biri olmak"
+proje_yonetimi_temel  [ai, it_destek]  (2)
+    "IT project engagement and management, vendor management"
+akademik_arastirma_takibi  [ai]  (1)
+    "Güncel akademik çalışmaları takip eden, araştırmaya ve yeni yöntemler geliştirmeye istekli"
+bagimsiz_calisma_oz_disiplin  [it_destek]  (1)
+    "Self-discipline and ability to work independently"
+catisma_yonetimi  [it_destek]  (1)
+    "Ability to manage and resolve conflicts effectively"
+cince  [it_destek]  (1)
+    "Local language + English, or Local language + Chinese"
+detay_odaklilik  [it_destek]  (1)
+    "recognize and attend to important details with accuracy and efficiency"
+is_analizi_gereksinim  [ai]  (1)
+    "İş ihtiyaçlarını analiz ederek teknik çözümlere dönüştürebilmek"
+ispanyolca  [it_destek]  (1)
+    "Able to converse and write effectively in English and Spanish"
+olcum_odakli_problem_cozme  [backend]  (1)
+    "break problems down, form hypotheses, and verify them through measurements"
+prosedur_sop_uyumu  [it_destek]  (1)
+    "Strong execution capability and ability to follow operational standards"
+stres_altinda_calisma  [it_destek]  (1)
+    "work under stress and pressure when faced with high workloads and deadlines"
+takim_liderligi  [mobil]  (1)
+    "Görev aldığın projelerde takım liderliği yapmış olmanı"
+ux_duyarliligi  [mobil]  (1)
+    "An eye for good UX"
+
+
+7) ÇEVRİLMEYEN İLANLAR (ilanlar_txt/ilanlar_txt.txt içindeki sıra numarasıyla)
+------------------------------------------------------------------------------
+Kopya (zaten vardı): 10 (= fe_001, Angular)
+Kapsam dışı, şimdilik çevrilmedi (12):
+  oyun               2 (Unity yeni mezun), 25 (Unreal C++), 28 (Unity 2+ yıl)
+  DevOps / sistem    30, 38, 42
+  veri mühendisliği  29
+  robotik            33
+  ağ testi           34
+  gömülü sistem      37
+  karma              41 (Siemens stajı, teknoloji adı neredeyse yok)
+  RPA                44 (VBA/UiPath, AI yok)
+Txt'deki diğer ilanların hepsi ilanlar.json'da; her ilanın notlar alanında kaynak sıra no'su var.

@@ -1,0 +1,76 @@
+ÖĞRENCİ ŞEMASI (ogrenci-0.1) - ne nedir?
+=========================================
+
+Benzetme: Her öğrenci dosyası üç katlı bir bina gibi.
+  1. kat  gizli değişkenler   = öğrencinin "DNA"sı. Sistem bunu GÖRMEZ, sadece biz (ve üreteç) biliriz.
+  2. kat  belgeler            = dışarıdan görünen her şey: transkript, GitHub, projeler, staj, CV, sertifika, hoca yorumu.
+  3. kat  altın kanıtlar      = "belgelerden doğru okunmuş beceri listesi". Kanıt çıkarıcının hedef cevabı.
+  Ayrıca bir de çatı: uzman_etiketi = SENİN doldurduğun hazırlık değerlendirmesi.
+
+Neden böyle? Sentetik öğrencide "doğru cevap"ı (DNA) biliyoruz. Sistem sadece belgeleri görüp DNA'yı ne kadar
+iyi tahmin ediyor, bunu ölçebiliriz. Gerçek öğrencide bu imkânsız.
+
+
+KİMLİK
+  ogrenci_id          alt_001 (altın tohum) / sen_0001 (ileride sentetik). İsim yok, KVKK gereği.
+  tur                 altin_tohum | sentetik
+  kurgusal            true: gerçek kişi değil
+  giris_yili, sinif, tamamlanan_yariyil
+  hedef_roller        öğrencinin istediği rol(ler): ai / backend / it_destek (yedek: frontend, mobil, fullstack)
+
+ARKETİP KARIŞIMI (toplam 1)
+  teorik_akademisyen, alayli_pratikci, tutorial_avcisi, gec_uyanan, dengeli_yildiz, yanlis_yone_odaklanan
+  Örnek: {"gec_uyanan": 0.7, "alayli_pratikci": 0.3}. Katı kutu değil, karışım.
+
+ÖZEL TİPLER (etiket listesi)
+  github_yok, ozel_repo, vibe_coder (kodu AI'ya yazdıran), takim_projesi, arastirmaci, calisan_ogrenci
+
+GİZLİ DEĞİŞKENLER (z puanı: 0 = ortalama, +1 = ortalamanın bir adım üstü, -3..+3)
+  matematik_temeli       matematik/kuram gücü
+  python_pratik          pratik kodlama alışkanlığı (AD TARTIŞMALI, aşağıya bak)
+  kod_hijyeni            okunur kod, test, README, iyi commit mesajı
+  ingilizce
+  erteleme_egilimi       yüksekse: son dakika commit patlamaları, devamsızlık, dalgalı not
+  sistem_ag_yatkinligi   YENİ: ağ, donanım, sunucu merakı (IT destek rolü için eklendi)
+
+BELGELER
+  transkript       [{ders_kodu, alindigi_yariyil, not}]. Not: AA BA BB CB CC DC DD FD FF, DZ (devamsız), G (staj geçti).
+                   Kalınan ders tekrar alınırsa ikinci satır yazılır. Ders kodları mufredat/aku_bilmuh_dersler.json'dan.
+  github           durum (var/yok/ozel) + repo özellikleri: commit sayısı, KENDİ commit sayısı, aktif hafta,
+                   README kalitesi, test/CI/Dockerfile var mı, takım reposu mu (o zaman kendi_katkisi),
+                   ai_uretim_izi (yok/olasi/belirgin), commit mesaj kalitesi.
+                   Kodun kendisi değil, koddan çıkarılmış özellikler tutulur.
+  projeler         [{id, ad, tur (ders/kisisel/takim/staj/yarisma/bitirme), teknolojiler, rol, github_ref}]
+  staj             [{ders_kodu 200/300, kurum_turu, gun, gorevler, teknolojiler}]  (kurum adı yok, sadece türü)
+  cv               başlık, BEYAN edilen beceriler, deneyim
+  sertifikalar     [{id, ad, veren, tarih, dogrulanabilir}]
+  hoca_yorumlari   [{ders_kodu, metin}]
+
+ALTIN KANIT (kanıt nesnesi) - her biri tek bir beceri için tek bir kanıt
+  beceri        ilanlar.json'daki beceri adı
+  seviye        0 yok | 1 farkındalık (dersi aldı, uygulama yok) | 2 temel uygulama (ödev, tutorial)
+                3 bağımsız uygulama (kendi çalışan projesi) | 4 ileri (üretimde, gerçek kullanıcı, başkasına öğretir)
+                Kabaca ilan karşılığı: temel ~ 2, orta ~ 3, ileri ~ 4
+  kaynak_turu   ders | github | proje | staj | deneyim | hoca | sertifika | cv_beyani
+  kaynak_ref    hangi belge: transkript:BM214, github:repo-adi, proje:p1, staj:300, sertifika:s1, hoca:BM217, cv
+  alinti        belgedeki dayanak
+  guven         0-1. CV beyanı düşük (0.15-0.35), doğrulanmış kod/staj yüksek (0.7-0.85).
+  tarih         kanıtın tarihi (dijital ikiz için: eski kanıt zamanla değer kaybedebilir)
+  Bir beceri için birden çok kanıt olabilir; birleştirme işini ileride toplayıcı model yapar.
+
+UZMAN ETİKETİ (SENİN DOLDURACAĞIN KISIM)
+  rol_hazirligi  her rol için 0-4: 0 hiç hazır değil, 1 çok uzak, 2 eksikleri belirgin, 3 başvurabilir, 4 güçlü aday
+  gerekce        kısa açıklama
+  Üreteç ya da Claude bu alanı DOLDURMAZ (karar: etiketi öğrenciyi üreten koymaz).
+
+
+VARSAYIMLAR (ölçülmedi, kontrol edilmeli)
+  - Harf notu katsayıları standart 4'lük tablo kabul edildi (AA=4 ... FF=0, DZ=0).
+  - Altın tohum öğrencilerin hepsi kurgusal; GitHub sayıları, notlar, stajlar uydurma ama birbiriyle tutarlı kurgu.
+  - "python_pratik" adı: müfredatta Python sadece seçmeli derslerde var; zorunlu dersler C, C# ve Java.
+    Bu değişken fiilen "dil bağımsız pratik kodlama" anlamında kullanılıyor. Adının değişmesi önerildi (karar bekliyor).
+
+DOSYALAR
+  ogrenci/altin_tohum_kaynak.py   kaynak (düzenleme burada yapılır)
+  ogrenci/altin_tohum.json        üretilen dosya
+  dogrula_ogrenci.py              doğrulayıcı: python dogrula_ogrenci.py ogrenci/altin_tohum.json (hata 0 olmalı)

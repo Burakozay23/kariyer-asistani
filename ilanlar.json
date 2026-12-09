@@ -1,0 +1,5840 @@
+{
+ "sema_versiyonu": "2.3",
+ "seviye_kurali": "hakim/derin/expert/strong/güçlü=ileri; deneyimli/solid/proficient/experience/etkin=orta; bilgi sahibi/aşina/familiar/basics/tanıdık=temel; belirtilmemişse belirtilmemis. 'strong willingness' (öğrenme isteği) seviye sayılmaz",
+ "ilanlar": [
+  {
+   "ilan_id": "ai_001",
+   "rol": "ai",
+   "alt_dal": "llm_rag_mlops",
+   "seviye": "senior",
+   "deneyim_yili": 5,
+   "sektor": "danismanlik",
+   "sirket_tipi": "kurumsal_danismanlik",
+   "dil": "en",
+   "calisma_modeli": "hibrit",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "notlar": "Uzun vadeli hedef ilanı",
+   "gereksinimler": [
+    {
+     "beceri": "python",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong professional experience with Python and software development best practices"
+    },
+    {
+     "beceri": "ml_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Solid understanding of machine learning concepts, including model development, validation, feature engineering, evaluation"
+    },
+    {
+     "beceri": "model_deployment_uretim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Proven experience taking machine learning solutions from experimentation through deployment and production operations"
+    },
+    {
+     "beceri": "mlops_pipeline",
+     "katman": "stack",
+     "kategori": "mimari",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Hands-on experience designing and implementing scalable data, ML, and MLOps pipelines"
+    },
+    {
+     "beceri": "model_serving",
+     "katman": "stack",
+     "kategori": "mimari",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with model serving, REST APIs, microservices"
+    },
+    {
+     "beceri": "rest_api_tasarim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with model serving, REST APIs, microservices"
+    },
+    {
+     "beceri": "mikroservis",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with model serving, REST APIs, microservices"
+    },
+    {
+     "beceri": "bulut_platformu",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Practical experience with at least one major cloud platform: Azure, AWS, or GCP"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with Git, Docker, CI/CD, automated testing, and deployment automation"
+    },
+    {
+     "beceri": "docker",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with Git, Docker, CI/CD, automated testing, and deployment automation"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with Git, Docker, CI/CD, automated testing, and deployment automation"
+    },
+    {
+     "beceri": "otomatik_test",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with Git, Docker, CI/CD, automated testing, and deployment automation"
+    },
+    {
+     "beceri": "deney_takibi_model_versiyonlama",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Knowledge of model versioning, experiment tracking, reproducibility, monitoring"
+    },
+    {
+     "beceri": "izleme_gozlemlenebilirlik",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "monitoring, logging, observability, and production support"
+    },
+    {
+     "beceri": "llm_uygulama_rag",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Practical experience developing LLM-based applications, RAG solutions, or agentic AI systems"
+    },
+    {
+     "beceri": "vektor_db_embedding_arama",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with document ingestion, parsing, chunking, embeddings, vector databases, semantic search"
+    },
+    {
+     "beceri": "prompt_muhendisligi_llm_degerlendirme",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with prompt engineering, prompt templates, prompt versioning, structured outputs, and LLM evaluation"
+    },
+    {
+     "beceri": "tool_calling_is_akisi",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Knowledge of tool calling, function calling, workflow orchestration, and human-in-the-loop processes"
+    },
+    {
+     "beceri": "llm_framework",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with one or more LLM or AI frameworks, such as LangChain, LlamaIndex, Semantic Kernel, AutoGen"
+    },
+    {
+     "beceri": "llm_saglayici_api",
+     "katman": "stack",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience developing applications using LLM providers such as OpenAI, Azure OpenAI, Anthropic, Gemini, or open-source LLMs"
+    },
+    {
+     "beceri": "llm_guvenlik_riskleri",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Understanding of LLM-specific risks, including hallucinations, prompt injection, data privacy, guardrails"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Good command of English, with the ability to prepare technical documentation"
+    }
+   ],
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici"
+  },
+  {
+   "ilan_id": "ai_002",
+   "rol": "ai",
+   "alt_dal": "llm_agent_otomasyon",
+   "seviye": "junior",
+   "deneyim_yili": 0,
+   "sektor": "oyun",
+   "sirket_tipi": "oyun_studyosu",
+   "dil": "en",
+   "calisma_modeli": "ofis",
+   "istenen_kanit": [
+    "github_repo",
+    "demo",
+    "yazi"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "notlar": "Yeni mezun kabul, deneyim şartı yok; ilan açıkça 'ne yaptığına bakarız' diyor, yani kanıt GitHub/proje",
+   "gereksinimler": [
+    {
+     "beceri": "python",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Solid Python."
+    },
+    {
+     "beceri": "ai_kodlama_asistani_kullanimi",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Daily, hands-on use of AI coding assistants (e.g., Claude Code, Codex, Cursor), and the habit of checking what they produce"
+    },
+    {
+     "beceri": "llm_uygulama_rag",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Projects you've built with LLMs (e.g., agents, automations, side projects)"
+    },
+    {
+     "beceri": "ajan_is_akislari_otomasyon",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Build and improve the team's AI tooling: reusable agent workflows, integrations and automated reports"
+    },
+    {
+     "beceri": "api_entegrasyon",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Comfort working with APIs and connecting different tools"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with Git."
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Analytical and critical thinking: you question results and verify before you conclude"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Clear communication, and you enjoy collaborating across teams"
+    },
+    {
+     "beceri": "bulut_platformu",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "A cloud platform, ideally Google Cloud."
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "SQL."
+    },
+    {
+     "beceri": "csharp",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "C# / .NET."
+    }
+   ],
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici"
+  },
+  {
+   "ilan_id": "be_001",
+   "rol": "backend",
+   "alt_dal": "csharp_dotnet",
+   "seviye": "senior",
+   "deneyim_yili": 5,
+   "sektor": "bankacilik",
+   "sirket_tipi": "banka",
+   "dil": "tr",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "notlar": "Uzun vadeli hedef ilanı",
+   "gereksinimler": [
+    {
+     "beceri": "csharp",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "C# programlama dili ve .NET teknolojileriyle yazılım geliştirme konusunda deneyimli olmak"
+    },
+    {
+     "beceri": "dotnet",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "C# programlama dili ve .NET teknolojileriyle yazılım geliştirme konusunda deneyimli olmak"
+    },
+    {
+     "beceri": "mobil_bankacilik_backend",
+     "katman": "stack",
+     "kategori": "alan_bilgisi",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Bankacılık sektöründe geliştirilen mobil bankacılık uygulamalarının backend servislerinde deneyim sahibi olmak"
+    },
+    {
+     "beceri": "bff_deseni",
+     "katman": "stack",
+     "kategori": "mimari",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "BFF katmanına hakim"
+    },
+    {
+     "beceri": "rest_api_tasarim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "RESTful API tasarımı ve geliştirilmesi konusunda deneyimli olmak"
+    },
+    {
+     "beceri": "oop_solid_patterns",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Nesne yönelimli programlama, SOLID prensipleri ve yazılım tasarım kalıpları konusunda bilgi sahibi olmak"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "İlişkisel veritabanları ve SQL konusunda deneyim sahibi olmak"
+    },
+    {
+     "beceri": "servis_entegrasyon_hata_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Servis entegrasyonları, veri alışverişi ve hata yönetimi süreçlerine hâkim olmak"
+    },
+    {
+     "beceri": "auth_guvenlik",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Güvenli yazılım geliştirme, kimlik doğrulama ve yetkilendirme konularında bilgi sahibi olmak"
+    },
+    {
+     "beceri": "performans_analizi_hata_ayiklama",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Performans analizi, hata ayıklama ve sistem optimizasyonu süreçlerinde deneyimli olmak"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Git ve versiyon kontrol sistemlerini etkin şekilde kullanabilmek"
+    },
+    {
+     "beceri": "mikroservis",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "nice",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Tercihen mikroservis mimarisi, mesajlaşma sistemleri ve dağıtık sistemler konusunda deneyim sahibi olmak"
+    },
+    {
+     "beceri": "mesajlasma_dagitik_sistemler",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "nice",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Tercihen mikroservis mimarisi, mesajlaşma sistemleri ve dağıtık sistemler konusunda deneyim sahibi olmak"
+    },
+    {
+     "beceri": "docker",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Tercihen Docker, CI/CD ve otomatik test süreçleri hakkında bilgi sahibi olmak"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Tercihen Docker, CI/CD ve otomatik test süreçleri hakkında bilgi sahibi olmak"
+    },
+    {
+     "beceri": "otomatik_test",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Tercihen Docker, CI/CD ve otomatik test süreçleri hakkında bilgi sahibi olmak"
+    },
+    {
+     "beceri": "odeme_finans_sistemleri",
+     "katman": "stack",
+     "kategori": "alan_bilgisi",
+     "oncelik": "nice",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Tercihen bankacılık sistemleri, ödeme sistemleri, finansal işlemler ve bankacılık entegrasyonları konusunda deneyimli olmak"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Analitik düşünme, problem çözme ve teknik konuları değerlendirme becerilerine sahip olmak"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Takım çalışmasına yatkın, iletişim becerileri güçlü ve sorumluluk bilinci yüksek olmak"
+    }
+   ],
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici"
+  },
+  {
+   "ilan_id": "be_002",
+   "rol": "backend",
+   "alt_dal": "cpp_sistem_dusuk_gecikme",
+   "seviye": "junior",
+   "deneyim_yili": null,
+   "sektor": "finans_algoritmik_islem",
+   "sirket_tipi": "varlik_yonetimi",
+   "dil": "en",
+   "calisma_modeli": "hibrit",
+   "istenen_kanit": [
+    "cv",
+    "proje",
+    "github_repo"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "notlar": "Erken kariyer ve deneyimli kabul ediliyor; teknik anlayış 'kişisel proje, akademik iş, açık kaynak' ile gösterilebilir. Geleneksel backend değil, sistem/düşük gecikme: alt dalı ayrı tutuldu. Derslerle (İşletim Sistemleri, Ağlar) güçlü örtüşme var",
+   "gereksinimler": [
+    {
+     "beceri": "cpp",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Solid C++ foundations: ownership, object lifetimes, RAII, templates, and the Standard Library"
+    },
+    {
+     "beceri": "bellek_performans_akli",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "reason about how data structures, allocations, copies, and memory access patterns affect performance"
+    },
+    {
+     "beceri": "linux_gelistirme",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "comfortable developing on Linux"
+    },
+    {
+     "beceri": "isletim_sistemi_kavramlari",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "understand processes, threads, virtual memory, I/O, and system calls"
+    },
+    {
+     "beceri": "eszamanlilik_senkronizasyon",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "understand shared state, synchronization, and the challenges of concurrent programming"
+    },
+    {
+     "beceri": "ag_programlama_tcp_udp",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "working knowledge of TCP, UDP, and sockets"
+    },
+    {
+     "beceri": "profiling_debug_araclari",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "use debugging and profiling tools such as GDB, perf, or Valgrind"
+    },
+    {
+     "beceri": "olcum_odakli_problem_cozme",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "break problems down, form hypotheses, and verify them through measurements"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "comfortable with Git and code review"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "communicate clearly, ask thoughtful questions, and respond constructively to feedback"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "comfortable reading technical documentation in English"
+    },
+    {
+     "beceri": "multicast",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with multicast is a plus"
+    },
+    {
+     "beceri": "borsa_islem_sistemleri",
+     "katman": "stack",
+     "kategori": "alan_bilgisi",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "familiarity with exchange connectivity, market data feeds, order management systems, or market microstructure"
+    },
+    {
+     "beceri": "finansal_piyasa_bilgisi",
+     "katman": "stack",
+     "kategori": "alan_bilgisi",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Knowledge of financial markets is welcome but not required"
+    },
+    {
+     "beceri": "ileri_optimizasyon_lockfree_numa",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "orta",
+     "ham_metin": "lock-free programming, CPU affinity, NUMA, kernel bypass, or network stack optimization"
+    },
+    {
+     "beceri": "python_veri_araclari",
+     "katman": "cekirdek",
+     "kategori": "kutuphane",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "familiarity with Python, NumPy, or pandas"
+    },
+    {
+     "beceri": "zaman_serisi_model_dogrulama",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "financial time-series analysis, model validation, or integrating research signals into production applications"
+    },
+    {
+     "beceri": "fpga_donanim_hizlandirma",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "knowledge of FPGA development or other hardware-accelerated systems"
+    }
+   ],
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici"
+  },
+  {
+   "ilan_id": "fe_001",
+   "rol": "frontend",
+   "alt_dal": "angular",
+   "seviye": "mid",
+   "deneyim_yili": 4,
+   "sektor": "lojistik",
+   "sirket_tipi": "kurumsal",
+   "dil": "tr",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "notlar": "Uzun vadeli hedef ilanı",
+   "gereksinimler": [
+    {
+     "beceri": "angular",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Angular 16 ve üzeri sürümlerle aktif proje geliştirme deneyimi bulunan"
+    },
+    {
+     "beceri": "angular_ileri_yapilar",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Angular Reactive Forms, Routing, Guards, Interceptors, Dependency Injection gibi temel yapılara hakim"
+    },
+    {
+     "beceri": "typescript",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "TypeScript 5+ ve modern JavaScript (ES6+) konusunda güçlü bilgi ve deneyime sahip"
+    },
+    {
+     "beceri": "javascript_es6",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "TypeScript 5+ ve modern JavaScript (ES6+) konusunda güçlü bilgi ve deneyime sahip"
+    },
+    {
+     "beceri": "rxjs_reaktif",
+     "katman": "stack",
+     "kategori": "kutuphane",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "RxJS 7+ ve reaktif programlama yaklaşımına hakim"
+    },
+    {
+     "beceri": "ngxs_state_management",
+     "katman": "stack",
+     "kategori": "kutuphane",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "NGXS 3+ ile state management konusunda uygulamalı deneyime sahip"
+    },
+    {
+     "beceri": "html_css_scss",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "HTML5, CSS3 ve SCSS teknolojilerine hakim"
+    },
+    {
+     "beceri": "nodejs_npm",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Node.js 18+ ve npm ekosistemi konusunda bilgi sahibi"
+    },
+    {
+     "beceri": "component_mimarisi",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Component tabanlı mimari ve yeniden kullanılabilir UI bileşenleri geliştirme konusunda deneyimli"
+    },
+    {
+     "beceri": "rest_api_entegrasyon",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "REST API entegrasyonları konusunda deneyimli"
+    },
+    {
+     "beceri": "responsive_tasarim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Responsive ve farklı ekran boyutlarına uyumlu web arayüzleri geliştirmiş"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Git tabanlı versiyon kontrol süreçlerine hakim"
+    },
+    {
+     "beceri": "agile_scrum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Agile/Scrum metodolojileri hakkında bilgili"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Güçlü iletişim ve iş birliği becerilerine sahip"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Problem çözme ve analitik düşünme yetkinliği gelişmiş"
+    }
+   ],
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici"
+  },
+  {
+   "ilan_id": "mo_001",
+   "rol": "mobil",
+   "alt_dal": "ios_native",
+   "seviye": "senior",
+   "deneyim_yili": 5,
+   "sektor": "telekom",
+   "sirket_tipi": "kurumsal",
+   "dil": "tr",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "notlar": "Mobil rolü yedekte; şemayı denemek için eklendi",
+   "gereksinimler": [
+    {
+     "beceri": "swift",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "En az 5 yıl iOS üzerinde Objective-C, Swift ve Xcode kullanarak ticari UI uygulamaları geliştirme deneyimi"
+    },
+    {
+     "beceri": "objective_c",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "En az 5 yıl iOS üzerinde Objective-C, Swift ve Xcode kullanarak ticari UI uygulamaları geliştirme deneyimi"
+    },
+    {
+     "beceri": "xcode",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "En az 5 yıl iOS üzerinde Objective-C, Swift ve Xcode kullanarak ticari UI uygulamaları geliştirme deneyimi"
+    },
+    {
+     "beceri": "ios_bellek_yonetimi_thread",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "iOS platformunda bellek yönetimi ve çoklu thread kullanımı konularında derin bilgili olmanı"
+    },
+    {
+     "beceri": "uygulama_dagitimi_magaza",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Apple Store süreçleri ve kurumsal uygulama dükkanları üzerinden uygulama dağıtımı konusunda deneyimli"
+    },
+    {
+     "beceri": "streaming_media_framework",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Streaming ve media player framework konusunda deneyim sahibi"
+    },
+    {
+     "beceri": "core_data",
+     "katman": "stack",
+     "kategori": "kutuphane",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Core Data konusunda çalışmış olmanı"
+    },
+    {
+     "beceri": "mobil_os_surum_uyumu",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Mobil işletim sistemlerinin farklı versiyonlarının desteklediği özellikler konusunda bilgi sahibi, ve buna göre geliştirme yapabiliyor"
+    },
+    {
+     "beceri": "oop_tasarim_kaliplari_mobil_mimari",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Nesne tabanlı geliştirme, design patterns ve mobil cihazlar için sistem mimarileri konularını çok iyi biliyor olmanı"
+    },
+    {
+     "beceri": "rest_api_entegrasyon",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Uygulamaları sunucu servislerine bağlama konusunda deneyimli olmanı"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Git veya diğer sürüm kontrol sistemleri konusunda bilgi sahibi olmanı"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Tercihen Continuous Integration süreçlerine hakim olmanı"
+    },
+    {
+     "beceri": "takim_liderligi",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Görev aldığın projelerde takım liderliği yapmış olmanı"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Sosyal ve organizasyonel ilişkilerde başarılı; değişen öncelikleri başarıyla ele alabiliyor olmanı"
+    }
+   ],
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici"
+  },
+  {
+   "ilan_id": "karma_001",
+   "rol": "karma_belirsiz",
+   "alt_dal": null,
+   "seviye": "intern",
+   "deneyim_yili": 0,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "teknoloji_ar_ge",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "ogrenci_sarti": "3. veya 4. sınıf",
+   "istenen_kanit": [
+    "belirtilmemis"
+   ],
+   "bilgi_yogunlugu": "dusuk",
+   "notlar": "Başlık frontend ama metin mobil/frontend/backend karışık ve hiçbir teknoloji adı vermiyor. Beceri sıklığı hesabına KATMA; sadece staj seviyesi ve yumuşak beceri örneği olarak kullan",
+   "gereksinimler": [
+    {
+     "beceri": "modern_gelistirme_araclari_genel",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Hands-on experience with modern tools and technologies in mobile or backend development environments"
+    },
+    {
+     "beceri": "agile_scrum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Having experience with agile methodology is an advantage"
+    },
+    {
+     "beceri": "hizli_ogrenme_uyum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Ability to quickly learn and unlearn"
+    },
+    {
+     "beceri": "zaman_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Excellent time management skills with a proven ability to meet deadlines"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong communication"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "problem solving and critical and analytical thinking skills"
+    }
+   ],
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici"
+  },
+  {
+   "ilan_id": "be_003",
+   "rol": "backend",
+   "alt_dal": "java_spring_boot",
+   "seviye": "junior",
+   "deneyim_yili": null,
+   "sektor": "oyun",
+   "sirket_tipi": "oyun_studyosu",
+   "dil": "en",
+   "calisma_modeli": "ofis",
+   "istenen_kanit": [
+    "belirtilmemis"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": "https://jobs.lever.co/peakgames/cfaf2251-1472-4e73-b0a3-e3e88df7aa91",
+   "ham_metin_turu": "ozet",
+   "notlar": "Yeni mezun ilanı. Dil şartı 'Java, JavaScript veya C# gibi' esnek yazılmış ama Spring Boot deneyimi istendiği için fiilen Java",
+   "gereksinimler": [
+    {
+     "beceri": "java",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Java/JS/C# gibi dillerde güçlü hakimiyet ve en iyi pratikler"
+    },
+    {
+     "beceri": "spring_boot",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Java Spring Boot ile backend geliştirme deneyimi"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "İlişkisel ve ilişkisel olmayan veritabanı bilgisi"
+    },
+    {
+     "beceri": "nosql_veritabani",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "İlişkisel ve ilişkisel olmayan veritabanı bilgisi"
+    },
+    {
+     "beceri": "programlama_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Güçlü mühendislik ve programlama temelleri"
+    },
+    {
+     "beceri": "oop_solid_patterns",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Yazılım mimarisi, OOP ve tasarım kalıplarını anlama"
+    },
+    {
+     "beceri": "temiz_kod_detay_kalite",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Detaya dikkat, bakımı kolay kaliteli kod yazma bağlılığı"
+    },
+    {
+     "beceri": "onbellek_redis_elasticsearch",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Memcache, Redis, Elasticsearch aşinalığı"
+    },
+    {
+     "beceri": "docker",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Docker aşinalığı"
+    },
+    {
+     "beceri": "mobil_oyun_alani",
+     "katman": "stack",
+     "kategori": "alan_bilgisi",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Casual mobil oyun deneyimi büyük avantaj"
+    }
+   ]
+  },
+  {
+   "ilan_id": "fe_002",
+   "rol": "frontend",
+   "alt_dal": "react",
+   "seviye": "junior",
+   "deneyim_yili": 1,
+   "sektor": "hizmet_pazaryeri",
+   "sirket_tipi": "teknoloji_sirketi",
+   "dil": "en",
+   "calisma_modeli": "uzaktan",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": "https://20140308173818_zkdwmzgbhnbsuycs.applytojob.com/apply/OGQvRJui8C/Frontend-Engineer",
+   "ham_metin_turu": "ozet",
+   "notlar": "İlan 'Entry Level' ve 1-3 yıl diyor. Başlık React/React Native; metinde 'React veya React Native' geçiyor, ayrı React Native becerisi açılmadı. Metin arama sonucu alıntısından alındı, sayfa doğrudan okunamadı",
+   "gereksinimler": [
+    {
+     "beceri": "web_tarayici_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Web ve tarayıcı temel kavramlarını sağlam bilme"
+    },
+    {
+     "beceri": "html_css_scss",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Semantik HTML ve CSS yeterliliği"
+    },
+    {
+     "beceri": "javascript_es6",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Temel JavaScript kavramları yeterliliği"
+    },
+    {
+     "beceri": "typescript",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "TypeScript yeterliliği"
+    },
+    {
+     "beceri": "react",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "React veya React Native deneyimi"
+    },
+    {
+     "beceri": "rest_api_entegrasyon",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "RESTful API'lerle çalışma deneyimi"
+    },
+    {
+     "beceri": "nodejs_npm",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Node.js becerisi"
+    },
+    {
+     "beceri": "otomatik_test",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Jest, Vitest gibi araçlarla otomatik test yazmaya aşinalık"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Git veya benzeri sürüm kontrolünü rahat kullanma"
+    }
+   ]
+  },
+  {
+   "ilan_id": "be_004",
+   "rol": "backend",
+   "alt_dal": "python_django_fastapi",
+   "seviye": "junior",
+   "deneyim_yili": 0.5,
+   "sektor": "saas",
+   "sirket_tipi": "startup",
+   "dil": "en",
+   "calisma_modeli": "uzaktan",
+   "istenen_kanit": [
+    "belirtilmemis"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": "https://djinni.co/jobs/827743-junior-python-backend-developer-django-fastap/",
+   "ham_metin_turu": "ozet",
+   "notlar": "Türkiye ilanı değil (Polonya merkezli, uzaktan) ve ilan artık aktif değil; Python backend junior beceri yapısını örneklemek için alındı. Deneyimsiz adaylar da değerlendiriliyor",
+   "gereksinimler": [
+    {
+     "beceri": "python",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Sağlam Python temelleri: OOP, tip belirtimi, virtualenv/pip"
+    },
+    {
+     "beceri": "python_web_framework",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Django veya FastAPI (veya Flask) temelleri"
+    },
+    {
+     "beceri": "rest_api_tasarim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "REST API temelleri"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "SQL ve ilişkisel veritabanı (PostgreSQL)"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Git temelleri"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "İngilizce B2 ve üzeri, yazılı ve sözlü"
+    },
+    {
+     "beceri": "docker",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Docker"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "CI/CD"
+    },
+    {
+     "beceri": "otomatik_test",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "pytest ile test"
+    },
+    {
+     "beceri": "bulut_platformu",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "AWS/Azure/GCP temelleri"
+    },
+    {
+     "beceri": "kuyruk_onbellek_redis_celery",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Redis, Celery/görev kuyrukları"
+    },
+    {
+     "beceri": "kubernetes_temelleri",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Kubernetes temelleri"
+    },
+    {
+     "beceri": "orm_deneyimi",
+     "katman": "stack",
+     "kategori": "kutuphane",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "SQLAlchemy veya Django ORM"
+    }
+   ]
+  },
+  {
+   "ilan_id": "ai_003",
+   "rol": "ai",
+   "alt_dal": "klasik_ml_veri_bilimi",
+   "seviye": "junior",
+   "deneyim_yili": 3,
+   "sektor": "e_ticaret",
+   "sirket_tipi": "teknoloji_sirketi",
+   "dil": "en",
+   "calisma_modeli": "hibrit",
+   "istenen_kanit": [
+    "belirtilmemis"
+   ],
+   "bilgi_yogunlugu": "orta",
+   "kaynak_url": "https://builtin.com/job/data-scientist-machine-learning-engineer/6199709",
+   "ham_metin_turu": "ozet",
+   "notlar": "'En fazla 3 yıl deneyim' diyor, deneyim_yili üst sınır. İlan 2025'te kaldırılmış ve alıntı sonunda kesik (İngilizce satırı yarım): bilgi yoğunluğu orta, sıklık hesabında dikkatli kullan",
+   "gereksinimler": [
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "İlişkisel veritabanı deneyimi ve SQL yeterliliği"
+    },
+    {
+     "beceri": "python",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Python'da yeterlilik ve kayda değer deneyim"
+    },
+    {
+     "beceri": "ml_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Tahmine dayalı modelleme ve ML teknikleri temelleri"
+    },
+    {
+     "beceri": "istatistik_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "İstatistik temelleri"
+    },
+    {
+     "beceri": "python_veri_ml_kutuphaneleri",
+     "katman": "cekirdek",
+     "kategori": "kutuphane",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "pandas, NumPy, scikit-learn, SciPy, XGBoost, HuggingFace gibi kütüphaneler"
+    },
+    {
+     "beceri": "proje_yonetimi_temel",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Veri bilimi projelerini planlayıp teslim edecek temel proje yönetimi"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "İngilizce akıcılık (alıntı burada kesiliyor)"
+    },
+    {
+     "beceri": "model_deployment_uretim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "ML sistemlerini ve pipeline'larını oluşturup canlıya almak büyük artı"
+    }
+   ]
+  },
+  {
+   "ilan_id": "mo_002",
+   "rol": "mobil",
+   "alt_dal": "android_native",
+   "seviye": "intern",
+   "deneyim_yili": 0,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "proje",
+    "github_repo"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "3./4. sınıf öğrencisi, 6 ay boyunca haftada en az 3 gün. Kanıt olarak okul projesi, kişisel uygulama, bootcamp veya GitHub reposu isteniyor. 'AI coding agent ile proje' maddesi nice olarak da geçiyor; aynı beceri olduğu için tek satırda birleştirildi [kaynak: ilanlar_txt.txt, 1. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "kotlin",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Basic knowledge of Kotlin (or Java)",
+     "alternatif_grubu": "dil_1"
+    },
+    {
+     "beceri": "java",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Basic knowledge of Kotlin (or Java)",
+     "alternatif_grubu": "dil_1"
+    },
+    {
+     "beceri": "oop_tasarim_kaliplari_mobil_mimari",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "object-oriented programming"
+    },
+    {
+     "beceri": "android_sdk",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Some hands-on Android experience — a school project, personal app, bootcamp project or GitHub repository"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with Git basics"
+    },
+    {
+     "beceri": "ai_kodlama_asistani_kullanimi",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Interest in AI tools ... you have used AI tools and have opinions about what works"
+    },
+    {
+     "beceri": "hizli_ogrenme_uyum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Eagerness to learn, ask questions and take feedback"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Analytical thinking and problem-solving skills"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "English Communication – Essential ... Good written and spoken English"
+    },
+    {
+     "beceri": "jetpack_compose",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Experience with Jetpack Compose"
+    },
+    {
+     "beceri": "uygulama_dagitimi_magaza",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "An app published on Google Play (even a small one!)"
+    },
+    {
+     "beceri": "rest_api_entegrasyon",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Basic understanding of REST APIs and JSON"
+    },
+    {
+     "beceri": "profiling_debug_araclari",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Android Studio debugging and profiling tools"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Interest in testing, CI/CD or app performance"
+    }
+   ]
+  },
+  {
+   "ilan_id": "mo_003",
+   "rol": "mobil",
+   "alt_dal": "android_native",
+   "seviye": "mid",
+   "deneyim_yili": 4,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "En az 4 yıl mobil geliştirme deneyimi [kaynak: ilanlar_txt.txt, 14. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "android_sdk",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience in Android applications development ... the Android SDK"
+    },
+    {
+     "beceri": "java",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Admirable knowledge of Java and Kotlin"
+    },
+    {
+     "beceri": "kotlin",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Admirable knowledge of Java and Kotlin"
+    },
+    {
+     "beceri": "oop_tasarim_kaliplari_mobil_mimari",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience in MVVM/MVP patterns; Object Oriented Design & Design Patterns knowledge"
+    },
+    {
+     "beceri": "ucuncu_taraf_kutuphane_api",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with third-party libraries and APIs"
+    },
+    {
+     "beceri": "rest_api_entegrasyon",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Understanding of Web Services; RESTFUL Architecture, JSON"
+    },
+    {
+     "beceri": "dokumantasyon_yazma",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Ability to write clear and well-documented code"
+    },
+    {
+     "beceri": "rest_api_tasarim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "API Design experience is a plus"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience on code versioning tools (Git, Github)"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience on code versioning tools (Git, Github) and CI"
+    },
+    {
+     "beceri": "agile_scrum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Having experience in working in agile teams"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong analytical and problem-solving skills"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Excellent communication and collaboration abilities"
+    },
+    {
+     "beceri": "zaman_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong planning and organizational skills"
+    },
+    {
+     "beceri": "hizli_ogrenme_uyum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Adaptable, proactive, and eager to learn"
+    }
+   ]
+  },
+  {
+   "ilan_id": "mo_004",
+   "rol": "mobil",
+   "alt_dal": "ios_native",
+   "seviye": "mid",
+   "deneyim_yili": 3,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "3+ yıl tam zamanlı iOS deneyimi [kaynak: ilanlar_txt.txt, 21. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "swift",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong Swift and SwiftUI skills"
+    },
+    {
+     "beceri": "swiftui",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong Swift and SwiftUI skills"
+    },
+    {
+     "beceri": "otomatik_test",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Capability of writing unit tests"
+    },
+    {
+     "beceri": "ux_duyarliligi",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "An eye for good UX"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Really comfortable with Git"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong verbal and written communication skills, and ability to explain complex technical issues"
+    },
+    {
+     "beceri": "profiling_debug_araclari",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "performance profiling with Instruments on Xcode ... is a plus"
+    },
+    {
+     "beceri": "websocket",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "experience in WebSocket is a plus"
+    }
+   ]
+  },
+  {
+   "ilan_id": "mo_005",
+   "rol": "mobil",
+   "alt_dal": "android_native",
+   "seviye": "mid",
+   "deneyim_yili": 3,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "3+ yıl, Google Play'de geniş kullanıcıya ulaşmış uygulama deneyimi isteniyor [kaynak: ilanlar_txt.txt, 32. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "android_sdk",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "deep skills in Android Development ... Extensive knowledge of Android platform SDK"
+    },
+    {
+     "beceri": "uygulama_dagitimi_magaza",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "bringing apps to fruition and on-store in the Google Play Store"
+    },
+    {
+     "beceri": "java",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Java & Kotlin skills including being familiar with new language features"
+    },
+    {
+     "beceri": "kotlin",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Java & Kotlin skills including being familiar with new language features"
+    },
+    {
+     "beceri": "oop_tasarim_kaliplari_mobil_mimari",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "object oriented design patterns and also how to optimize code in Android"
+    },
+    {
+     "beceri": "android_gelistirme_araclari",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Gradle, Android Studio, UI Layout, Intents, Services, Fragment usage and lifecycle"
+    },
+    {
+     "beceri": "ucuncu_taraf_kutuphane_api",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "commonly applied 3rd party and open sourced libraries"
+    },
+    {
+     "beceri": "rest_api_entegrasyon",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "XML, Web Services, HTTP(S), REST API, JSON"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Expert understanding of common software engineering practices (git ...)"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "continuous integration, dependency management, monitoring, version management"
+    },
+    {
+     "beceri": "veri_yapilari_algoritmalar",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with design/analysis of algorithms and data structures"
+    },
+    {
+     "beceri": "eszamanlilik_senkronizasyon",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with multithreaded programming"
+    },
+    {
+     "beceri": "otomatik_test",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience writing unit tests and testable code"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Excellent problem solving, critical thinking"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "communication skills"
+    }
+   ]
+  },
+  {
+   "ilan_id": "ai_004",
+   "rol": "ai",
+   "alt_dal": "lowcode_ai_otomasyon",
+   "seviye": "intern",
+   "deneyim_yili": 0,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "kurumsal",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "belirtilmemis"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "3./4. sınıf stajyer, haftada en az 3 gün. Araç listesi 'deneyim VEYA öğrenmeye güçlü istek' diye yazılmış, bu yüzden seviye temel. Kod yazmaktan çok Microsoft low-code araçları ve AI benimsetme işi; klasik AI mühendisliği değil [kaynak: ilanlar_txt.txt, 6. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "microsoft_copilot_studio",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Microsoft Copilot Studio (AI agents and chatbots)"
+    },
+    {
+     "beceri": "veri_gorsellestirme_dashboard",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Power BI (data modeling, dashboards)"
+    },
+    {
+     "beceri": "microsoft_power_platform",
+     "katman": "stack",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Power Apps and Power Automate (low-code apps and workflows)"
+    },
+    {
+     "beceri": "ai_kodlama_asistani_kullanimi",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Vibe coding and AI-assisted development"
+    },
+    {
+     "beceri": "uretken_ai_araclari_kullanimi",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Generative AI tools (Microsoft 365 Copilot, ChatGPT or similar)"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Advanced English, written and spoken"
+    },
+    {
+     "beceri": "hizli_ogrenme_uyum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Curious, proactive and motivated to learn and experiment"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Problem-solving mindset and the habit of spotting where AI can simplify work"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "comfort explaining technology to non-technical colleagues"
+    }
+   ]
+  },
+  {
+   "ilan_id": "ai_005",
+   "rol": "ai",
+   "alt_dal": "llm_agent_otomasyon",
+   "seviye": "junior",
+   "deneyim_yili": 0,
+   "sektor": "saglik",
+   "sirket_tipi": "klinik",
+   "dil": "tr",
+   "calisma_modeli": "hibrit",
+   "istenen_kanit": [
+    "belirtilmemis"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "Öğrenci, yeni mezun ya da deneyimli kabul; haftada 3 gün İstanbul ofis. Klinik verisiyle çalışıldığı için KVKK vurgusu var (görev tanımında). Python/JavaScript alternatifli [kaynak: ilanlar_txt.txt, 9. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "python",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Python veya JavaScript dillerinden en az birini uygulamalı olarak kullanabilmek",
+     "alternatif_grubu": "dil_1"
+    },
+    {
+     "beceri": "javascript_es6",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Python veya JavaScript dillerinden en az birini uygulamalı olarak kullanabilmek",
+     "alternatif_grubu": "dil_1"
+    },
+    {
+     "beceri": "api_entegrasyon",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "API, webhook ve sistem entegrasyonları konusunda temel bilgi sahibi olmak"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Git/GitHub kullanımına aşina olmak"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Teknik sorunları araştırabilmek ve bağımsız çözüm geliştirebilmek"
+    },
+    {
+     "beceri": "dokumantasyon_yazma",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "yaptığı işi belgeleyebilen biri olmak"
+    },
+    {
+     "beceri": "is_akisi_otomasyon_platformu",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "n8n, Make veya benzeri otomasyon platformları"
+    },
+    {
+     "beceri": "ucuncu_taraf_saas_entegrasyonu",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Notion API ve veritabanı yapıları; WhatsApp Business API ve CRM entegrasyonları"
+    },
+    {
+     "beceri": "docker",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Docker, Linux ve sunucu yönetimi"
+    },
+    {
+     "beceri": "linux_gelistirme",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Docker, Linux ve sunucu yönetimi"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "PostgreSQL veya benzeri veritabanları"
+    },
+    {
+     "beceri": "llm_saglayici_api",
+     "katman": "stack",
+     "kategori": "platform",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "OpenAI, Gemini, Claude veya açık kaynaklı yapay zekâ modelleri"
+    },
+    {
+     "beceri": "llm_uygulama_rag",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "RAG, vektör veritabanı, AI ajanları ve yerel model çalıştırma"
+    },
+    {
+     "beceri": "vektor_db_embedding_arama",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "RAG, vektör veritabanı, AI ajanları ve yerel model çalıştırma"
+    },
+    {
+     "beceri": "yerel_model_calistirma",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "RAG, vektör veritabanı, AI ajanları ve yerel model çalıştırma"
+    }
+   ]
+  },
+  {
+   "ilan_id": "ai_006",
+   "rol": "ai",
+   "alt_dal": "llm_agent_otomasyon",
+   "seviye": "junior",
+   "deneyim_yili": 0,
+   "sektor": "bankacilik",
+   "sirket_tipi": "banka_teknoloji",
+   "dil": "en",
+   "calisma_modeli": "ofis",
+   "istenen_kanit": [
+    "belirtilmemis"
+   ],
+   "bilgi_yogunlugu": "dusuk",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "Yeni mezun / mezun olmak üzere. İlan açıkça 'her framework'ü bilmen gerekmiyor' diyor; aranan nitelikler kısmında teknoloji adı yok, teknolojiler (GenAI, RAG, ajanlar) sadece görev tanımında. Sıklık hesabına KATMA [kaynak: ilanlar_txt.txt, 12. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "llm_uygulama_rag",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "development of advanced AI products, focusing on Generative AI ... RAG"
+    },
+    {
+     "beceri": "ajan_is_akislari_otomasyon",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Conversational AI, AI Agents, Agentic Workflows"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "think analytically"
+    },
+    {
+     "beceri": "hizli_ogrenme_uyum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "learn continuously ... embrace new technologies"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "communicate confidently in English"
+    }
+   ]
+  },
+  {
+   "ilan_id": "ai_007",
+   "rol": "ai",
+   "alt_dal": "llm_rag_mlops",
+   "seviye": "junior",
+   "deneyim_yili": 2,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "tr",
+   "calisma_modeli": "ofis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "2-3 yıl AI/ML deneyimi; Ankara'da ikamet şartı. Araştırma ağırlıklı (benchmark, ablation, makale takibi). Görev tanımında fine-tuning ve Docker deployment var [kaynak: ilanlar_txt.txt, 15. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "python",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Python ile yazılım geliştirme konusunda deneyimli"
+    },
+    {
+     "beceri": "ml_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Makine öğrenmesi ve derin öğrenmenin temel kavramlarına hâkim"
+    },
+    {
+     "beceri": "derin_ogrenme_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Makine öğrenmesi ve derin öğrenmenin temel kavramlarına hâkim"
+    },
+    {
+     "beceri": "derin_ogrenme_framework",
+     "katman": "stack",
+     "kategori": "kutuphane",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "PyTorch ve Hugging Face Transformers ekosistemleriyle çalışma deneyimine sahip"
+    },
+    {
+     "beceri": "llm_uygulama_rag",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "LLM, RAG, Transformer mimarileri ... hakkında bilgi sahibi"
+    },
+    {
+     "beceri": "multimodal_goruntu_uretimi",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "multimodal sistemler, Image Generation ve hibrit yapay zekâ modelleri hakkında bilgi sahibi"
+    },
+    {
+     "beceri": "model_egitimi_fine_tuning",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Model eğitimi, inference ve model değerlendirme süreçlerine aşina"
+    },
+    {
+     "beceri": "linux_gelistirme",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Linux ortamında ve Command Line Tools ile çalışabilen"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Git ve versiyon kontrol sistemlerini etkin şekilde kullanabilen"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Teknik dokümantasyon ve akademik makaleleri takip edebilecek düzeyde İngilizce"
+    },
+    {
+     "beceri": "akademik_arastirma_takibi",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Güncel akademik çalışmaları takip eden, araştırmaya ve yeni yöntemler geliştirmeye istekli"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Analitik düşünme ve problem çözme becerileri gelişmiş"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "takım çalışmasına yatkın"
+    }
+   ]
+  },
+  {
+   "ilan_id": "ai_008",
+   "rol": "ai",
+   "alt_dal": "llm_rag_mlops",
+   "seviye": "mid",
+   "deneyim_yili": 3,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "kurumsal",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "En az 3 yıl yazılım/AI/ML mühendisliği. 'Aşağıdakilerin en az ikisinde deneyim' maddesi 5 beceriye bölündü, hepsi alternatif_grubu=ai_2'den2 (5'ten 2'si). Üretim/kurumsal entegrasyon ağırlıklı [kaynak: ilanlar_txt.txt, 19. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "backend_servis_gelistirme",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong programming skills and professional experience building backend services or APIs"
+    },
+    {
+     "beceri": "model_deployment_uretim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Proven experience building and deploying production AI applications"
+    },
+    {
+     "beceri": "model_serving",
+     "katman": "stack",
+     "kategori": "mimari",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Model integration and deployment",
+     "alternatif_grubu": "ai_2den2"
+    },
+    {
+     "beceri": "llm_uygulama_rag",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Retrieval-augmented generation",
+     "alternatif_grubu": "ai_2den2"
+    },
+    {
+     "beceri": "tool_calling_is_akisi",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "AI agents and tool calling",
+     "alternatif_grubu": "ai_2den2"
+    },
+    {
+     "beceri": "prompt_muhendisligi_llm_degerlendirme",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "LLM evaluation",
+     "alternatif_grubu": "ai_2den2"
+    },
+    {
+     "beceri": "vektor_db_embedding_arama",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Semantic search and embeddings",
+     "alternatif_grubu": "ai_2den2"
+    },
+    {
+     "beceri": "rest_api_tasarim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience designing and consuming REST APIs"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with relational databases, SQL and data modeling"
+    },
+    {
+     "beceri": "uretim_sistemi_isletme",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience operating and improving production software after its initial release"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Working knowledge of Git, automated testing, CI/CD and containerized application development"
+    },
+    {
+     "beceri": "otomatik_test",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Working knowledge of Git, automated testing, CI/CD and containerized application development"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Working knowledge of Git, automated testing, CI/CD and containerized application development"
+    },
+    {
+     "beceri": "docker",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Working knowledge of Git, automated testing, CI/CD and containerized application development"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Professional working proficiency in English"
+    },
+    {
+     "beceri": "ajan_is_akislari_otomasyon",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Experience with agent orchestration and workflow-based AI systems"
+    },
+    {
+     "beceri": "mcp_protokolu",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Experience with Model Context Protocol or comparable tool-integration approaches"
+    },
+    {
+     "beceri": "izleme_gozlemlenebilirlik",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Experience with LLM evaluation, tracing, observability and feedback mechanisms"
+    },
+    {
+     "beceri": "frontend_framework_genel",
+     "katman": "cekirdek",
+     "kategori": "framework",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Experience with React, Angular, Vue or another modern frontend framework"
+    },
+    {
+     "beceri": "kubernetes_temelleri",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Experience with Kubernetes and cloud, on-premises or hybrid deployment environments"
+    },
+    {
+     "beceri": "bulut_platformu",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Experience with Kubernetes and cloud, on-premises or hybrid deployment environments"
+    },
+    {
+     "beceri": "veri_gizliligi_guvenlik",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Knowledge of data privacy, cybersecurity and responsible AI practices"
+    }
+   ]
+  },
+  {
+   "ilan_id": "ai_009",
+   "rol": "ai",
+   "alt_dal": "llm_agent_otomasyon",
+   "seviye": "junior",
+   "deneyim_yili": 2,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "tr",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "github_repo",
+    "demo"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "'Tercihen 2-5 yıl' deyimi var, deneyim şartı kesin değil. Dil ve platform maddeleri 'en az biri' şeklinde, alternatif_grubu ile işaretlendi. Canlıya alınmış proje / GitHub / demo tercih sebebi [kaynak: ilanlar_txt.txt, 31. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "ai_cozum_gelistirme_kod",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Kod yazarak uygulama, otomasyon veya AI tabanlı çözümler geliştirebilmek"
+    },
+    {
+     "beceri": "python",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "nice",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Tercihen Python, JavaScript/TypeScript veya benzeri programlama dillerinden en az birinde deneyim",
+     "alternatif_grubu": "dil_1"
+    },
+    {
+     "beceri": "javascript_es6",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "nice",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Tercihen Python, JavaScript/TypeScript veya benzeri programlama dillerinden en az birinde deneyim",
+     "alternatif_grubu": "dil_1"
+    },
+    {
+     "beceri": "ai_kodlama_asistani_kullanimi",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "GitHub Copilot, Cursor veya benzeri AI destekli geliştirme araçlarına aşina olmak"
+    },
+    {
+     "beceri": "llm_saglayici_api",
+     "katman": "stack",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Microsoft Azure, Azure OpenAI, Power Platform veya UiPath platformlarından en az biri hakkında bilgi sahibi",
+     "alternatif_grubu": "platform_1"
+    },
+    {
+     "beceri": "microsoft_power_platform",
+     "katman": "stack",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Microsoft Azure, Azure OpenAI, Power Platform veya UiPath platformlarından en az biri hakkında bilgi sahibi",
+     "alternatif_grubu": "platform_1"
+    },
+    {
+     "beceri": "uipath_rpa",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Microsoft Azure, Azure OpenAI, Power Platform veya UiPath platformlarından en az biri hakkında bilgi sahibi",
+     "alternatif_grubu": "platform_1"
+    },
+    {
+     "beceri": "bulut_platformu",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Microsoft Azure, Azure OpenAI, Power Platform veya UiPath platformlarından en az biri hakkında bilgi sahibi",
+     "alternatif_grubu": "platform_1"
+    },
+    {
+     "beceri": "rest_api_tasarim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "REST API, SQL ve sistem entegrasyonlarının temel çalışma prensiplerine hakim olmak"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "REST API, SQL ve sistem entegrasyonlarının temel çalışma prensiplerine hakim olmak"
+    },
+    {
+     "beceri": "api_entegrasyon",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "REST API, SQL ve sistem entegrasyonlarının temel çalışma prensiplerine hakim olmak"
+    },
+    {
+     "beceri": "is_analizi_gereksinim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "İş ihtiyaçlarını analiz ederek teknik çözümlere dönüştürebilmek"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "sorunları araştırarak çözebilmek"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Farklı ekipler ve iş ortaklarıyla etkin iletişim kurabilmek"
+    },
+    {
+     "beceri": "zaman_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "birden fazla işi planlı şekilde takip ederek sonuçlandırabilmek"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Global ekiplerle çalışabilecek düzeyde yazılı ve sözlü İngilizce"
+    },
+    {
+     "beceri": "canliya_alinmis_proje",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Tercihen daha önce geliştirdiği bir uygulama, otomasyon veya AI çözümünü canlı kullanıma almış olmak"
+    }
+   ]
+  },
+  {
+   "ilan_id": "ai_010",
+   "rol": "ai",
+   "alt_dal": "derin_ogrenme_sinyal_isleme",
+   "seviye": "mid",
+   "deneyim_yili": 3,
+   "sektor": "haberlesme",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "tr",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim",
+    "proje"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "'İş/proje tecrübesi' dediği için akademik projeler de sayılabilir. Haberleşme sistemleri alanı (ses/video/sensör/sinyal). Metinde 'Phyton' yazım hatası var [kaynak: ilanlar_txt.txt, 40. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "python",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Phyton, C++ programlama bilgisine sahip olmak"
+    },
+    {
+     "beceri": "cpp",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Phyton, C++ programlama bilgisine sahip olmak"
+    },
+    {
+     "beceri": "ml_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Makine öğrenmesi, Yapay Zeka algoritmaları (Regression, Classification, Clustering, Generation vb.) ... en az 3 yıllık iş/proje tecrübesi"
+    },
+    {
+     "beceri": "derin_ogrenme_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Derin Öğrenme algoritmaları (RNN, CNN, LSTM, Transformers, GAN vb) ... en az 3 yıllık iş/proje tecrübesi"
+    },
+    {
+     "beceri": "sinyal_isleme_ai",
+     "katman": "stack",
+     "kategori": "alan_bilgisi",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "data/ses/video işleme, sensör verileri ve sinyal işleme konularındaki Yapay Zeka Modelleri"
+    },
+    {
+     "beceri": "veri_yapilari_algoritmalar",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Veri yapıları ve Algoritma ... konularında bilgi sahibi olmak"
+    },
+    {
+     "beceri": "temiz_kod_detay_kalite",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "temel yazılım prensipleri, temel test prensipleri, temiz kod yazma"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Git/GiHub/GitLab kullanımı konularında bilgi sahibi olmak"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Veritabanları (SQL, Mongo DB, Chroma DB vb) ... temel bilgi sahibi"
+    },
+    {
+     "beceri": "nosql_veritabani",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Veritabanları (SQL, Mongo DB, Chroma DB vb) ... temel bilgi sahibi"
+    },
+    {
+     "beceri": "linux_gelistirme",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Linux konularında temel bilgi sahibi olmak"
+    },
+    {
+     "beceri": "hizli_ogrenme_uyum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Teknik doküman veya standartları okuma/anlama, yeni kütüphane/framework'leri öğrenme"
+    }
+   ]
+  },
+  {
+   "ilan_id": "be_005",
+   "rol": "backend",
+   "alt_dal": "python_django_fastapi",
+   "seviye": "mid",
+   "deneyim_yili": 3,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "3+ yıl. İlan stack'i ayrıca listeliyor (GCP, AWS, Heroku, Datadog, GitHub Actions, Modal, Replicate); gereksinim olarak must/nice bölümleri esas alındı [kaynak: ilanlar_txt.txt, 13. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "python",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong proficiency in Python and backend frameworks (preferably FastAPI)"
+    },
+    {
+     "beceri": "python_web_framework",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong proficiency in Python and backend frameworks (preferably FastAPI)"
+    },
+    {
+     "beceri": "docker",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with containerization technologies (Docker, Kubernetes)"
+    },
+    {
+     "beceri": "kubernetes_temelleri",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with containerization technologies (Docker, Kubernetes)"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Solid knowledge of PostgreSQL and relational database design"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with CI/CD workflows and version control systems (Git)"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with CI/CD workflows and version control systems (Git)"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong problem-solving skills and structured thinking approach"
+    },
+    {
+     "beceri": "bulut_platformu",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Experience with cloud platforms such as GCP, AWS, or Heroku"
+    },
+    {
+     "beceri": "derin_ogrenme_framework",
+     "katman": "stack",
+     "kategori": "kutuphane",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with ML libraries (e.g., PyTorch, TensorFlow)"
+    },
+    {
+     "beceri": "firebase",
+     "katman": "stack",
+     "kategori": "platform",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Experience with Firebase ecosystem"
+    },
+    {
+     "beceri": "ml_altyapi_servisleri",
+     "katman": "stack",
+     "kategori": "platform",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Hands-on experience with tools like Modal or Replicate"
+    },
+    {
+     "beceri": "yuksek_olcekli_sistemler",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Experience in high-scale mobile app backends"
+    }
+   ]
+  },
+  {
+   "ilan_id": "be_006",
+   "rol": "backend",
+   "alt_dal": "java_spring_boot",
+   "seviye": "mid",
+   "deneyim_yili": 3,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "tr",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "3-4 yıl Java. Son dört madde fe_001 ile aynı kalıp; muhtemelen aynı şirket, ama ilan farklı [kaynak: ilanlar_txt.txt, 23. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "java",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Java programlama dili ile 3-4 yıl profesyonel yazılım geliştirme konusunda deneyimli"
+    },
+    {
+     "beceri": "spring_boot",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Spring ve Spring Boot frameworklerini kullanarak uygulama geliştirmiş"
+    },
+    {
+     "beceri": "nosql_veritabani",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "ElasticSearch, MongoDB vb. NoSQL veritabanları teknolojilerini kullanmış"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "MySQL, PostgreSQL vb. ilişkisel veritabanlarını kullanma konusunda deneyimli"
+    },
+    {
+     "beceri": "mesajlasma_dagitik_sistemler",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Kafka, RabbitMQ gibi dağıtık mesajlaşma sistemleri konusunda tecrübeli"
+    },
+    {
+     "beceri": "onbellek_redis_elasticsearch",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Redis, Memcached vb. cache yapılarını deneyimlemiş"
+    },
+    {
+     "beceri": "docker",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Docker ve Kubernetes gibi container ve orchestration araçlarını kullanabilen"
+    },
+    {
+     "beceri": "kubernetes_temelleri",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Docker ve Kubernetes gibi container ve orchestration araçlarını kullanabilen"
+    },
+    {
+     "beceri": "mikroservis",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Mikroservis mimarisi ve event sourcing konularında bilgi sahibi"
+    },
+    {
+     "beceri": "hizli_ogrenme_uyum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Yeni teknolojileri takip eden ve geliştirme ortamına entegre edebilen"
+    },
+    {
+     "beceri": "agile_scrum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Agile/Scrum metodolojileri hakkında bilgili"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Güçlü iletişim ve iş birliği becerilerine sahip"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Problem çözme ve analitik düşünme yetkinliği gelişmiş"
+    },
+    {
+     "beceri": "zaman_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Süreç yönetimi ve organizasyon becerileri güçlü"
+    }
+   ]
+  },
+  {
+   "ilan_id": "be_007",
+   "rol": "backend",
+   "alt_dal": "csharp_dotnet",
+   "seviye": "junior",
+   "deneyim_yili": 2,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "tr",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "En az 2 yıl C#/.NET. React/JS tarafı da isteniyor ama ağırlık backend [kaynak: ilanlar_txt.txt, 27. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "csharp",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "C# ve .NET ile en az 2 yıl profesyonel yazılım geliştirme deneyimi"
+    },
+    {
+     "beceri": "dotnet",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "C# ve .NET ile en az 2 yıl profesyonel yazılım geliştirme deneyimi"
+    },
+    {
+     "beceri": "aspnet_core",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "ASP.NET Core MVC, Web API ... Dependency Injection, middleware ve yapılandırma yönetimi"
+    },
+    {
+     "beceri": "orm_deneyimi",
+     "katman": "stack",
+     "kategori": "kutuphane",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Entity Framework Core ve LINQ konularında deneyimli"
+    },
+    {
+     "beceri": "auth_guvenlik",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Kimlik doğrulama ve yetkilendirme (ASP.NET Core Identity, JWT vb.) konularında deneyimli"
+    },
+    {
+     "beceri": "iis_deployment",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "IIS üzerinde uygulama yayınlama (deployment) ve yapılandırma konusunda deneyimli"
+    },
+    {
+     "beceri": "rest_api_tasarim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "RESTful API tasarımı ve web servis entegrasyonları konusunda bilgi sahibi"
+    },
+    {
+     "beceri": "api_dokumantasyon_test_araclari",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Postman, Swagger gibi API test ve dokümantasyon araçlarını kullanmış"
+    },
+    {
+     "beceri": "veritabani_programlama_sp",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "MS SQL Server'da stored procedure, function, view yazımı ve sorgu performans optimizasyonu"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "MS SQL Server'da ... sorgu performans optimizasyonu konusunda deneyimli"
+    },
+    {
+     "beceri": "react",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "React, JavaScript/TypeScript, HTML ve CSS konularında bilgi sahibi"
+    },
+    {
+     "beceri": "javascript_es6",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "React, JavaScript/TypeScript, HTML ve CSS konularında bilgi sahibi"
+    },
+    {
+     "beceri": "html_css_scss",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "React, JavaScript/TypeScript, HTML ve CSS konularında bilgi sahibi"
+    },
+    {
+     "beceri": "oop_solid_patterns",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "SOLID prensipleri, tasarım kalıpları"
+    },
+    {
+     "beceri": "katmanli_temiz_mimari",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "katmanlı mimari konularında bilgi sahibi"
+    },
+    {
+     "beceri": "otomatik_test",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Yazılım test süreçleri, hata ayıklama (debugging) ve kod iyileştirme konularında deneyimli"
+    },
+    {
+     "beceri": "guvenli_kodlama_owasp",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Güvenli kodlama (OWASP) ve performans optimizasyonu konularında bilgi sahibi"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Git ve Azure DevOps (Repos, Boards) kullanmış"
+    },
+    {
+     "beceri": "proje_takip_araclari",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Git ve Azure DevOps (Repos, Boards) kullanmış"
+    },
+    {
+     "beceri": "agile_scrum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Agile/Scrum süreçlerinde çalışmış"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Teknik dokümantasyonu okuyup anlayabilecek düzeyde İngilizce"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "iletişimi güçlü ve takım çalışmasına yatkın"
+    },
+    {
+     "beceri": "ai_kodlama_asistani_kullanimi",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Tercihen GitHub Copilot, Claude, ChatGPT gibi yapay zekâ destekli kodlama araçlarını kullanan"
+    }
+   ]
+  },
+  {
+   "ilan_id": "be_008",
+   "rol": "backend",
+   "alt_dal": "backend_test_otomasyon",
+   "seviye": "senior",
+   "deneyim_yili": 5,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "3 yıl backend + 5 yıl test otomasyonu framework geliştirme; backend ağırlıklı fullstack adaylar da kabul. Java/Node(TS)/Python alternatifli [kaynak: ilanlar_txt.txt, 35. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "test_otomasyon_framework",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "at least 5 years of Test Automation framework development experience"
+    },
+    {
+     "beceri": "java",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "at least 2 years ... Java, Node.js (TypeScript), or Python",
+     "alternatif_grubu": "dil_1"
+    },
+    {
+     "beceri": "nodejs_backend",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "at least 2 years ... Java, Node.js (TypeScript), or Python",
+     "alternatif_grubu": "dil_1"
+    },
+    {
+     "beceri": "python",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "at least 2 years ... Java, Node.js (TypeScript), or Python",
+     "alternatif_grubu": "dil_1"
+    },
+    {
+     "beceri": "is_akisi_otomasyon_platformu",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience using n8n, Windmill, or similar enterprise orchestration tools"
+    },
+    {
+     "beceri": "mcp_protokolu",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Knowledge of Model Context Protocol (MCP) and IDE context management with GenAI models"
+    },
+    {
+     "beceri": "rest_api_tasarim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Proficiency in RESTful service design"
+    },
+    {
+     "beceri": "onbellek_redis_elasticsearch",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Redis (rate-limit/cache)"
+    },
+    {
+     "beceri": "docker",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "container management with Docker and Kubernetes"
+    },
+    {
+     "beceri": "kubernetes_temelleri",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "container management with Docker and Kubernetes"
+    },
+    {
+     "beceri": "ai_kodlama_asistani_kullanimi",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "efficiently using AI coding tools like GitHub Copilot"
+    },
+    {
+     "beceri": "servis_entegrasyon_hata_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "connecting different system APIs, transforming data formats, and advanced error handling"
+    },
+    {
+     "beceri": "sertifika_istqb",
+     "katman": "cekirdek",
+     "kategori": "alan_bilgisi",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "ISQTB CTAL-TAE certification is preferred"
+    }
+   ]
+  },
+  {
+   "ilan_id": "be_009",
+   "rol": "backend",
+   "alt_dal": "java_spring_boot",
+   "seviye": "mid",
+   "deneyim_yili": 4,
+   "sektor": "sigorta",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "En az 4 yıl Java; sigorta projesi deneyimi şart; IBM BAW gibi niş BPM aracı istiyor [kaynak: ilanlar_txt.txt, 39. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "java",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "At least 4 years of hands-on Java development experience"
+    },
+    {
+     "beceri": "sigorta_alan_bilgisi",
+     "katman": "stack",
+     "kategori": "alan_bilgisi",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Experience in insurance projects"
+    },
+    {
+     "beceri": "spring_boot",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong experience with the Spring Framework, especially Spring Boot"
+    },
+    {
+     "beceri": "spring_ileri_moduller",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Spring Security, Spring Session, and Spring Data"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with Git and Maven"
+    },
+    {
+     "beceri": "java_build_araclari",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with Git and Maven"
+    },
+    {
+     "beceri": "otomatik_test",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with unit testing frameworks"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with SQL and NoSQL databases"
+    },
+    {
+     "beceri": "nosql_veritabani",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with SQL and NoSQL databases"
+    },
+    {
+     "beceri": "orm_deneyimi",
+     "katman": "stack",
+     "kategori": "kutuphane",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "JPA, Hibernate"
+    },
+    {
+     "beceri": "veritabani_programlama_sp",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "PL/SQL"
+    },
+    {
+     "beceri": "rest_api_tasarim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience in RESTful API design"
+    },
+    {
+     "beceri": "soap_xml_entegrasyon",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "SOAP, and XML-based integrations"
+    },
+    {
+     "beceri": "bpm_is_akisi_araci",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "BPM tools, particularly IBM BAW (Business Automation Workflow)"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Fluent English communication skills, both written and spoken"
+    },
+    {
+     "beceri": "performans_analizi_hata_ayiklama",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong problem-solving and debugging skills"
+    },
+    {
+     "beceri": "oop_solid_patterns",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "solid understanding of object-oriented design"
+    },
+    {
+     "beceri": "veri_yapilari_algoritmalar",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "data structures, and algorithms"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "communicate clearly with peers, Business Analysts ... work collaboratively"
+    },
+    {
+     "beceri": "sorumluluk_sahiplenme",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "take ownership of tasks, meet deadlines, anticipate risks"
+    },
+    {
+     "beceri": "mikroservis",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Experience with Microservices, Kubernetes, Spring Cloud, Kafka, RabbitMQ, Redis"
+    },
+    {
+     "beceri": "kubernetes_temelleri",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Experience with Microservices, Kubernetes"
+    },
+    {
+     "beceri": "mesajlasma_dagitik_sistemler",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Kafka, RabbitMQ"
+    },
+    {
+     "beceri": "onbellek_redis_elasticsearch",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Redis"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Working knowledge of CI/CD tools such as SonarQube and Jenkins"
+    },
+    {
+     "beceri": "bulut_platformu",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Knowledge of cloud platforms such as Azure and AWS"
+    },
+    {
+     "beceri": "javascript_es6",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Basic knowledge of JavaScript and HTML5"
+    },
+    {
+     "beceri": "agile_scrum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Agile development methodologies (Scrum, Kanban, etc.)"
+    }
+   ]
+  },
+  {
+   "ilan_id": "be_010",
+   "rol": "backend",
+   "alt_dal": "java_spring_boot",
+   "seviye": "mid",
+   "deneyim_yili": 4,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "tr",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "En az 4 yıl; modern Java (21/25), kurumsal/legacy entegrasyon ve yüksek trafikli production ağırlıklı. Ödeme sistemleri tercih sebebi [kaynak: ilanlar_txt.txt, 43. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "java",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Java ile kurumsal uygulama geliştirme konusunda ileri düzey ... modern Java özelliklerine hakim"
+    },
+    {
+     "beceri": "spring_boot",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Spring Boot ve Spring Cloud ekosisteminde mikroservis mimarileri geliştirmiş"
+    },
+    {
+     "beceri": "spring_ileri_moduller",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Spring Cloud Config ve Spring Cloud Gateway teknolojilerinde deneyimli"
+    },
+    {
+     "beceri": "mikroservis",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "mikroservis mimarileri geliştirmiş"
+    },
+    {
+     "beceri": "rest_api_tasarim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "RESTful API tasarımı, geriye dönük uyumluluk, API versiyonlama"
+    },
+    {
+     "beceri": "api_dokumantasyon_test_araclari",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "OpenAPI/Swagger ile API kontrat yönetimi"
+    },
+    {
+     "beceri": "oop_solid_patterns",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "OOP, SOLID prensipleri ve tasarım desenleri konusunda güçlü bilgi"
+    },
+    {
+     "beceri": "katmanli_temiz_mimari",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Hexagonal Architecture ve benzeri modern yazılım mimarilerinde deneyimli"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Oracle veritabanı, veri modelleme, SQL sorgu optimizasyonu ve performans analizi"
+    },
+    {
+     "beceri": "db_migration_araclari",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Liquibase gibi araçlarla veritabanı migration süreçlerini yönetebilen"
+    },
+    {
+     "beceri": "orm_deneyimi",
+     "katman": "stack",
+     "kategori": "kutuphane",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "JPA, MyBatis, ActiveJDBC veya benzeri veri erişim teknolojilerinden en az biriyle"
+    },
+    {
+     "beceri": "soap_xml_entegrasyon",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "SOAP tabanlı kurumsal ve legacy sistem entegrasyonlarında deneyimli; WSDL, Apache CXF ve WS-Security"
+    },
+    {
+     "beceri": "onbellek_redis_elasticsearch",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Redis ile önbellekleme (Caching), TTL stratejileri"
+    },
+    {
+     "beceri": "java_build_araclari",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Maven veya Gradle ile multi-module proje yapılarını yönetebilen"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Git tabanlı geliştirme süreçlerine hakim"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Jenkins, Docker, Jib, Kubernetes/OpenShift teknolojileriyle CI/CD ve deployment süreçlerinde deneyimli"
+    },
+    {
+     "beceri": "docker",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Jenkins, Docker, Jib, Kubernetes/OpenShift"
+    },
+    {
+     "beceri": "kubernetes_temelleri",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Kubernetes/OpenShift"
+    },
+    {
+     "beceri": "kod_kalitesi_statik_analiz",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "SonarQube ve benzeri statik analiz araçlarıyla kod kalitesi ve Quality Gate süreçlerine hakim"
+    },
+    {
+     "beceri": "otomatik_test",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Unit ve Integration Test süreçlerinde deneyimli; JUnit, Mockito, Testcontainers ve JaCoCo"
+    },
+    {
+     "beceri": "uretim_sistemi_isletme",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Yüksek trafikli ve kritik production sistemlerinde ... hata analizi ve performans iyileştirme"
+    },
+    {
+     "beceri": "yazilim_yasam_dongusu",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Yazılım geliştirme yaşam döngüsünün analiz, tasarım, geliştirme, test, canlıya geçiş ve bakım aşamalarında deneyimli"
+    },
+    {
+     "beceri": "mesajlasma_dagitik_sistemler",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "nice",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Kafka, RabbitMQ veya benzeri mesajlaşma teknolojilerinde deneyim"
+    },
+    {
+     "beceri": "kurumsal_sistem_entegrasyonu",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "WebLogic ve .NET tabanlı kurumsal sistemlerle entegrasyon deneyimi"
+    },
+    {
+     "beceri": "deployment_stratejileri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Blue/Green veya Canary Deployment stratejileri"
+    },
+    {
+     "beceri": "ai_kodlama_asistani_kullanimi",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Cursor, GitHub Copilot veya benzeri yapay zeka destekli yazılım geliştirme araçlarını etkin kullanabilen"
+    },
+    {
+     "beceri": "odeme_finans_sistemleri",
+     "katman": "stack",
+     "kategori": "alan_bilgisi",
+     "oncelik": "nice",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Ödeme sistemleri ve Payment Gateway entegrasyonları konusunda deneyimli"
+    }
+   ]
+  },
+  {
+   "ilan_id": "fs_001",
+   "rol": "fullstack",
+   "alt_dal": "dotnet_react",
+   "seviye": "intern",
+   "deneyim_yili": 0,
+   "sektor": "bankacilik",
+   "sirket_tipi": "banka_teknoloji",
+   "dil": "tr",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "proje",
+    "github_repo"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "4. sınıf veya yeni mezun, haftada en az 3 gün. Bankacılık/finansa ilgi şartı var (bilgi değil ilgi, beceri olarak eklenmedi). 'Okul projesi, kişisel proje veya staj' kanıtı kabul ediliyor. SQL Server/PostgreSQL/Oracle alternatifli ama hepsi sql_iliskisel_db [kaynak: ilanlar_txt.txt, 8. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "csharp",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "C# ve .NET ile okul projesi, kişisel proje veya staj kapsamında uygulama geliştirmiş",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "dotnet",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "C# ve .NET ile okul projesi, kişisel proje veya staj kapsamında uygulama geliştirmiş",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "oop_solid_patterns",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Nesne yönelimli programlama ... konularına hâkim",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "veri_yapilari_algoritmalar",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "temel veri yapıları ve algoritmalar konularına hâkim",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Temel düzeyde SQL bilgisine sahip; SQL Server, PostgreSQL veya Oracle",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "rest_api_tasarim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "RESTful API ve HTTP kavramlarına aşina",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "html_css_scss",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "HTML, CSS ve JavaScript konusunda temel bilgi sahibi",
+     "taraf": "on_yuz"
+    },
+    {
+     "beceri": "javascript_es6",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "HTML, CSS ve JavaScript konusunda temel bilgi sahibi",
+     "taraf": "on_yuz"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Git'i temel düzeyde kullanabilen",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Analitik düşünme ve problem çözme becerisi güçlü",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "temiz_kod_detay_kalite",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "okunabilir ve düzenli kod yazmaya özen gösteren",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "hizli_ogrenme_uyum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Geri bildirime açık, sorumluluk alan ve öğrenmeye istekli",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Ekip çalışmasına yatkın, iletişimi güçlü",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Teknik dokümantasyon okuyabilecek seviyede İngilizce",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "ai_kodlama_asistani_kullanimi",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Yapay zekâ destekli kodlama araçlarını etkin kullanabilen; üretilen kodu anlayıp sorgulayabilen",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "aspnet_core",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "ASP.NET Core Web API ile uygulama geliştirmiş",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "react",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "React JS ve TypeScript ile çalışmış",
+     "taraf": "on_yuz"
+    },
+    {
+     "beceri": "typescript",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "React JS ve TypeScript ile çalışmış",
+     "taraf": "on_yuz"
+    },
+    {
+     "beceri": "orm_deneyimi",
+     "katman": "stack",
+     "kategori": "kutuphane",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Entity Framework Core veya benzeri ORM araçlarını tanıyan",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "otomatik_test",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Unit test yazma konusunda deneyimi olan",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "katmanli_temiz_mimari",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "SOLID prensipleri, tasarım kalıpları ve Clean Architecture kavramlarına ilgi duyan",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "docker",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Docker ve temel Linux komutlarına aşina olan",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "linux_gelistirme",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Docker ve temel Linux komutlarına aşina olan",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "agile_scrum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Agile/Scrum, Jira ve Confluence hakkında bilgi sahibi olan",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "proje_takip_araclari",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Agile/Scrum, Jira ve Confluence hakkında bilgi sahibi olan",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "acik_kaynak_portfoy",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "GitHub profili, portföyü veya açık kaynak katkısı bulunan",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "hackathon_yarisma_staj",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Hackathon, yarışma, kulüp çalışması, sertifika programı ya da yazılım alanında staj deneyimi",
+     "taraf": "ortak"
+    }
+   ]
+  },
+  {
+   "ilan_id": "fs_002",
+   "rol": "fullstack",
+   "alt_dal": "ts_react_python_veri",
+   "seviye": "junior",
+   "deneyim_yili": 1,
+   "sektor": "oyun",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim",
+    "proje"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "1-3 yıl VEYA eşdeğer portföy kabul. Veri/analitik ağırlıklı fullstack (ETL, dashboard, KPI). Oyun analitiği ilgisi nice [kaynak: ilanlar_txt.txt, 16. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "typescript",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Proficiency in TypeScript/JavaScript",
+     "taraf": "on_yuz"
+    },
+    {
+     "beceri": "javascript_es6",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Proficiency in TypeScript/JavaScript",
+     "taraf": "on_yuz"
+    },
+    {
+     "beceri": "react",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "a modern frontend framework (React; Next.js preferred)",
+     "taraf": "on_yuz"
+    },
+    {
+     "beceri": "nextjs",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Next.js preferred",
+     "taraf": "on_yuz"
+    },
+    {
+     "beceri": "python",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Working knowledge of Python for data processing and scripting",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong SQL skills ... joins, window functions, indexing, query optimization (PostgreSQL preferred)",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "istatistik_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "descriptive statistics, aggregation, time series, data cleaning and validation",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "rest_api_tasarim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with REST APIs",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with ... Git",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "docker",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with ... Docker",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "linux_gelistirme",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with ... the Linux command line",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "veri_yapilari_algoritmalar",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "software engineering fundamentals: data structures",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "otomatik_test",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "testing, debugging, version control",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Good written English for technical documentation",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "python_veri_araclari",
+     "katman": "cekirdek",
+     "kategori": "kutuphane",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "data analysis libraries (pandas, NumPy)",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "veri_gorsellestirme_dashboard",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "data visualization tools",
+     "taraf": "on_yuz"
+    },
+    {
+     "beceri": "ml_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "temel",
+     "ham_metin": "statistics, forecasting or basic-level machine learning methods",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "kuyruk_onbellek_redis_celery",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "job queues, caching and performance optimization",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "CI/CD pipelines, monitoring, and cloud or server administration",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "oyun_analitigi_ilgisi",
+     "katman": "stack",
+     "kategori": "alan_bilgisi",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Interest in the games and game analytics",
+     "taraf": "ortak"
+    }
+   ]
+  },
+  {
+   "ilan_id": "fs_003",
+   "rol": "fullstack",
+   "alt_dal": "node_angular_react",
+   "seviye": "junior",
+   "deneyim_yili": 2,
+   "sektor": "akilli_sehir",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "En az 2 yıl. 'Node.js, NestJS, Angular, React veya Next.js'ten en az biri' alternatifli; görev tanımında backend Node/NestJS, frontend Angular/React/Next [kaynak: ilanlar_txt.txt, 18. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "nodejs_backend",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Hands-on experience with at least one of: Node.js, NestJS, Angular, React or Next.js",
+     "taraf": "arka_yuz",
+     "alternatif_grubu": "fw_1"
+    },
+    {
+     "beceri": "angular",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Hands-on experience with at least one of: Node.js, NestJS, Angular, React or Next.js",
+     "taraf": "on_yuz",
+     "alternatif_grubu": "fw_1"
+    },
+    {
+     "beceri": "react",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Hands-on experience with at least one of: Node.js, NestJS, Angular, React or Next.js",
+     "taraf": "on_yuz",
+     "alternatif_grubu": "fw_1"
+    },
+    {
+     "beceri": "nextjs",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Hands-on experience with at least one of: Node.js, NestJS, Angular, React or Next.js",
+     "taraf": "on_yuz",
+     "alternatif_grubu": "fw_1"
+    },
+    {
+     "beceri": "nosql_veritabani",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Knowledge of NoSQL databases, particularly MongoDB",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "docker",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with containerization and orchestration technologies such as Docker and Kubernetes",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "kubernetes_temelleri",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with ... Docker and Kubernetes",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with version control and CI/CD processes using Git",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "tools such as Jenkins or GitLab CI/CD",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "linux_gelistirme",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Comfortable working in a Linux environment and using basic shell commands",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "ai_kodlama_asistani_kullanimi",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Ability to use modern AI tools ... effectively and responsibly throughout the software development process",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong communication skills and willingness to share technical knowledge",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "hizli_ogrenme_uyum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Ability to adapt to shifting priorities across multiple projects",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong analytical and problem-solving skills",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "temiz_kod_detay_kalite",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Commitment to documentation, code quality, testability",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Good command of English, both written and spoken",
+     "taraf": "ortak"
+    }
+   ]
+  },
+  {
+   "ilan_id": "fs_004",
+   "rol": "fullstack",
+   "alt_dal": "dotnet_python_react_azure",
+   "seviye": "mid",
+   "deneyim_yili": 3,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "En az 3 yıl; günlük AI kodlama ajanı kullanımı must. Azure ağırlıklı [kaynak: ilanlar_txt.txt, 20. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "csharp",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience in application development using .NET (C#) and Python",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "dotnet",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience in application development using .NET (C#) and Python",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "python",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience in application development using .NET (C#) and Python",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "react",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "application development using React and Next.js (TypeScript)",
+     "taraf": "on_yuz"
+    },
+    {
+     "beceri": "nextjs",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "application development using React and Next.js (TypeScript)",
+     "taraf": "on_yuz"
+    },
+    {
+     "beceri": "typescript",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "React and Next.js (TypeScript)",
+     "taraf": "on_yuz"
+    },
+    {
+     "beceri": "ai_kodlama_asistani_kullanimi",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "daily and active use of AI coding agents such as Claude Code, OpenAI Codex or similar tools in real-world projects",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "bulut_platformu",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience with Microsoft Azure, particularly PaaS services",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "DevOps practices, including Git, CI/CD pipelines",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "CI/CD pipelines, Azure DevOps Boards and Pipelines",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "proje_takip_araclari",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Azure DevOps Boards",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "iac_terraform",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "experience with Bicep or Terraform is preferred",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "llm_saglayici_api",
+     "katman": "stack",
+     "kategori": "platform",
+     "oncelik": "nice",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Azure OpenAI, Claude API or similar LLM services is preferred",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "veri_platformu_databricks",
+     "katman": "stack",
+     "kategori": "platform",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "data platforms such as Databricks is preferred",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "agile_scrum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Experience working in Agile teams",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Advanced proficiency in English",
+     "taraf": "ortak"
+    }
+   ]
+  },
+  {
+   "ilan_id": "fs_005",
+   "rol": "fullstack",
+   "alt_dal": "java_spring_js_ai",
+   "seviye": "junior",
+   "deneyim_yili": null,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "belirtilmemis"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "Deneyim yılı yazmıyor; seviye junior olarak TAHMİN edildi (kullanıcı kontrol etmeli). 'Analitik düşünme, problem çözme, takım' iki kez geçiyor, tek satır yapıldı. AI/ML veya görüntü işleme 'veya güçlü istek' diye yazıldığı için temel [kaynak: ilanlar_txt.txt, 26. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "java",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "frontend and backend development (preferably with Java / Spring Boot, JavaScript, and modern frontend frameworks)",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "spring_boot",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "preferably with Java / Spring Boot",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "javascript_es6",
+     "katman": "cekirdek",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "JavaScript, and modern frontend frameworks",
+     "taraf": "on_yuz"
+    },
+    {
+     "beceri": "frontend_framework_genel",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "modern frontend frameworks",
+     "taraf": "on_yuz"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Fluent written and spoken English",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "ai_kodlama_asistani_kullanimi",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Practical experience with AI-assisted development tools (code generation, debugging, documentation, test creation)",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "ml_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Basic knowledge of artificial intelligence / machine learning, image processing, or strong willingness",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "veri_analizi_icgoru",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "translate data into actionable insights using analytical tools and AI technologies",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "rest_api_tasarim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Knowledge of RESTful services",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "mikroservis",
+     "katman": "cekirdek",
+     "kategori": "mimari",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "microservices architecture",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "database management systems (e.g., PostgreSQL, MSSQL)",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "orm_deneyimi",
+     "katman": "stack",
+     "kategori": "kutuphane",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "and ORM tools",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "docker",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with Docker, CI/CD processes, and basic DevOps practices",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with Docker, CI/CD processes, and basic DevOps practices",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "api_entegrasyon",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "API integrations and working with third-party services",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "git",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Proficiency in version control systems (Git)",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "llm_saglayici_api",
+     "katman": "stack",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "AI/LLM APIs (e.g., prompt design, API integration, automation scenarios)",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong analytical thinking, problem-solving skills",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "ability to work in a team",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "hizli_ogrenme_uyum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Proactive learning attitude",
+     "taraf": "ortak"
+    }
+   ]
+  },
+  {
+   "ilan_id": "fs_006",
+   "rol": "fullstack",
+   "alt_dal": "java_react",
+   "seviye": "mid",
+   "deneyim_yili": 3,
+   "sektor": "bankacilik",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "3+ yıl Java ve React; büyük kurumsal production uygulamaları. Trade finance / kredi / NPL alan bilgisi nice [kaynak: ilanlar_txt.txt, 36. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "java",
+     "katman": "stack",
+     "kategori": "dil",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong experience with Java 17",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "react",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Solid React experience in large, enterprise-scale applications",
+     "taraf": "on_yuz"
+    },
+    {
+     "beceri": "orm_deneyimi",
+     "katman": "stack",
+     "kategori": "kutuphane",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong experience with Java 17 and Hibernate/JPA",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "rest_api_tasarim",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience in RESTful & SOAP service technologies",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "soap_xml_entegrasyon",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience in RESTful & SOAP service technologies",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "oop_solid_patterns",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong knowledge of object-oriented programming",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience in relational databases",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "veritabani_programlama_sp",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "ability to write functions and procedures",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "otomatik_test",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Capable of writing unit tests",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "uretim_sistemi_isletme",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience in maintaining and enhancing large applications in production",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "spring_boot",
+     "katman": "stack",
+     "kategori": "framework",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Spring Framework experience",
+     "taraf": "arka_yuz"
+    },
+    {
+     "beceri": "cicd",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Experience in deployment / CI-CD processes",
+     "taraf": "ortak"
+    },
+    {
+     "beceri": "bankacilik_alan_bilgisi",
+     "katman": "stack",
+     "kategori": "alan_bilgisi",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Domain knowledge in trade finance, corporate lending, or legal collections (NPL management) is a plus",
+     "taraf": "ortak"
+    }
+   ]
+  },
+  {
+   "ilan_id": "it_001",
+   "rol": "it_destek",
+   "alt_dal": "altyapi_sistem",
+   "seviye": "junior",
+   "deneyim_yili": 0,
+   "sektor": "veri_merkezi",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "belirtilmemis"
+   ],
+   "bilgi_yogunlugu": "dusuk",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "Veri merkezi (IDC) 7/24 operasyon. 'Deneyim gerekmez, yapılandırılmış eğitim verilecek' diyor; aranan nitelikler kısmında teknoloji adı yok (sadece MS Office). Teknik satırlar görev tanımından alındı, seviyeleri belirtilmemis. Lisans 'tercihen'. Sıklık hesabına KATMA [kaynak: ilanlar_txt.txt, 3. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "sorumluluk_sahiplenme",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong sense of responsibility and ownership"
+    },
+    {
+     "beceri": "hizli_ogrenme_uyum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Excellent learning ability and willingness to develop technical skills"
+    },
+    {
+     "beceri": "prosedur_sop_uyumu",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong execution capability and ability to follow operational standards"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Good communication and teamwork skills"
+    },
+    {
+     "beceri": "bagimsiz_calisma_oz_disiplin",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Self-discipline and ability to work independently"
+    },
+    {
+     "beceri": "ofis_araclari",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Proficient in Microsoft Office and standard office tools"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Local language + English, or Local language + Chinese",
+     "alternatif_grubu": "yabanci_dil_1"
+    },
+    {
+     "beceri": "cince",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Local language + English, or Local language + Chinese",
+     "alternatif_grubu": "yabanci_dil_1"
+    },
+    {
+     "beceri": "itsm_ticket_araci",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Execute tasks through ticketing systems and strictly follow SOP standards"
+    },
+    {
+     "beceri": "itil_itsm_surecleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Respond to incidents, execute work orders ... according to SLA requirements"
+    },
+    {
+     "beceri": "donanim_sunucu_kurulum",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "installation, racking, deployment, maintenance, and basic troubleshooting of servers, switches, and cabling"
+    }
+   ]
+  },
+  {
+   "ilan_id": "it_002",
+   "rol": "it_destek",
+   "alt_dal": "altyapi_sistem",
+   "seviye": "junior",
+   "deneyim_yili": 0,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "belirtilmemis"
+   ],
+   "bilgi_yogunlugu": "orta",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "0–2 yıl (staj dahil); deneyim_yili alt sınır. Ön lisans veya lisans. Ağ/sunucu yönetimine ilgi bekleniyor [kaynak: ilanlar_txt.txt, 4. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "donanim_yazilim_sorun_giderme",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Basic knowledge of computer hardware, software troubleshooting"
+    },
+    {
+     "beceri": "masaustu_isletim_sistemleri",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Microsoft operating systems"
+    },
+    {
+     "beceri": "ag_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with networking fundamentals"
+    },
+    {
+     "beceri": "sunucu_sistem_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with ... server environments"
+    },
+    {
+     "beceri": "yazilim_kurulum_yapilandirma",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Basic understanding of software installation, system configuration, and IT infrastructure operations"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong analytical thinking, problem-solving"
+    },
+    {
+     "beceri": "zaman_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "and organizational skills"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Good communication skills and ability to work collaboratively within a team"
+    },
+    {
+     "beceri": "hizli_ogrenme_uyum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Willingness to learn, take initiative"
+    },
+    {
+     "beceri": "sorumluluk_sahiplenme",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Responsible, detail-oriented, and proactive approach to assigned tasks"
+    }
+   ]
+  },
+  {
+   "ilan_id": "it_003",
+   "rol": "it_destek",
+   "alt_dal": "son_kullanici_destek",
+   "seviye": "junior",
+   "deneyim_yili": null,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "belirtilmemis"
+   ],
+   "bilgi_yogunlugu": "orta",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "Aranan nitelik kısmı YOK, sadece görev alanları listesi var; satırlar oradan alındı, seviyeler belirtilmemis. Seviye ve deneyim yazmıyor: junior TAHMİN (kullanıcı kontrol etmeli) [kaynak: ilanlar_txt.txt, 5. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "itil_itsm_surecleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "ITIL processes; incident, problem, change, performance and capacity management"
+    },
+    {
+     "beceri": "son_kullanici_destegi",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "On-site, remote and VIP support ... onboarding, offboarding and IT orientation for new joiners"
+    },
+    {
+     "beceri": "donanim_yazilim_sorun_giderme",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "PC/laptop hardware, software installation, troubleshooting and license management; imaging, cabling, printers, Wi-Fi"
+    },
+    {
+     "beceri": "sunucu_sistem_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "L1 support for Windows servers, storage, backup and network"
+    },
+    {
+     "beceri": "ag_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "network; Cisco ... environments"
+    },
+    {
+     "beceri": "bulut_platformu",
+     "katman": "stack",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Cisco and AWS environments"
+    },
+    {
+     "beceri": "kimlik_erisim_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Identity management, access management and multi-factor authentication (MFA)"
+    },
+    {
+     "beceri": "proje_yonetimi_temel",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "IT project engagement and management, vendor management"
+    },
+    {
+     "beceri": "uretken_ai_araclari_kullanimi",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Apply AI to everyday IT operations ... (Microsoft 365 Copilot, ServiceNow AI, AWS AI services)"
+    }
+   ]
+  },
+  {
+   "ilan_id": "it_004",
+   "rol": "it_destek",
+   "alt_dal": "son_kullanici_destek",
+   "seviye": "junior",
+   "deneyim_yili": 1,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "profesyonel_deneyim"
+   ],
+   "bilgi_yogunlugu": "orta",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "En az 1 yıl L1 helpdesk deneyimi; 2 veya 4 yıllık bölüm. Mesai dışı eskalasyon desteği bekleniyor [kaynak: ilanlar_txt.txt, 7. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "son_kullanici_destegi",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Minimum 1 year experience on IT Service/Helpdesk L1 Support"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong analytical and problem-solving skills"
+    },
+    {
+     "beceri": "catisma_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Ability to manage and resolve conflicts effectively"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Excellent communication and interpersonal skills"
+    },
+    {
+     "beceri": "itsm_ticket_araci",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Deep experience on using ITSM tools (ServiceNow preferred)"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Good command of English, both written and spoken"
+    },
+    {
+     "beceri": "itil_itsm_surecleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Classify and prioritize incidents and service requests in line with urgency and business impact"
+    }
+   ]
+  },
+  {
+   "ilan_id": "it_005",
+   "rol": "it_destek",
+   "alt_dal": "son_kullanici_destek",
+   "seviye": "junior",
+   "deneyim_yili": null,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "belirtilmemis"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "Deneyim yılı yazmıyor, 'IT destekte kariyer yapma isteği' giriş seviyesine işaret ediyor: junior TAHMİN. Ayrı bir 'AI yetkinliği' bölümü var (AI'ı kontrol ederek kullanma, onaysız araca veri vermeme). Kimlik ve ticket satırları görev tanımından [kaynak: ilanlar_txt.txt, 11. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "donanim_yazilim_sorun_giderme",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Basic knowledge of computer hardware"
+    },
+    {
+     "beceri": "masaustu_isletim_sistemleri",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "the Windows and macOS operating systems"
+    },
+    {
+     "beceri": "ag_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Familiarity with basic networking concepts such as TCP/IP, DNS, DHCP, and Wi-Fi"
+    },
+    {
+     "beceri": "microsoft_365_workspace_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Basic knowledge of Microsoft 365 and Google Workspace, or a strong willingness to learn"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Good written and spoken English"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong communication skills"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "a solution-oriented approach"
+    },
+    {
+     "beceri": "uretken_ai_araclari_kullanimi",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Uses AI assistants to troubleshoot faster ... Checks AI suggestions before applying them"
+    },
+    {
+     "beceri": "veri_gizliligi_guvenlik",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Never shares credentials, personal data, or confidential company information with AI tools that are not approved"
+    },
+    {
+     "beceri": "script_otomasyon",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Is interested in using AI and scripting to automate repetitive IT tasks"
+    },
+    {
+     "beceri": "kimlik_erisim_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Assist with user accounts, group memberships, and basic access requests"
+    },
+    {
+     "beceri": "itsm_ticket_araci",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Follow up on user requests through the ticketing system"
+    }
+   ]
+  },
+  {
+   "ilan_id": "it_006",
+   "rol": "it_destek",
+   "alt_dal": "m365_kimlik_yonetimi",
+   "seviye": "intern",
+   "deneyim_yili": 0,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "proje"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "Öğrenci stajı, haftada en az 3 gün, tercihen 6 ay+. Teknoloji listesi 'bir veya birkaçına ilgi, tercihen proje deneyimi' diye yazılmış: hepsi alternatif_grubu=it_1, seviye temel. Ders/bitirme/kişisel proje, hackathon kanıtı tercih [kaynak: ilanlar_txt.txt, 22. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "kimlik_erisim_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Active Directory ... Entra ID",
+     "alternatif_grubu": "it_1"
+    },
+    {
+     "beceri": "ag_temelleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "DNS and DHCP",
+     "alternatif_grubu": "it_1"
+    },
+    {
+     "beceri": "microsoft_365_workspace_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Microsoft 365 / Office 365, Microsoft Teams, Exchange Online, SharePoint and OneDrive",
+     "alternatif_grubu": "it_1"
+    },
+    {
+     "beceri": "microsoft_copilot_studio",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Microsoft Copilot and Copilot Studio",
+     "alternatif_grubu": "it_1"
+    },
+    {
+     "beceri": "uretken_ai_araclari_kullanimi",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Generative AI, and artificial intelligence technologies",
+     "alternatif_grubu": "it_1"
+    },
+    {
+     "beceri": "hackathon_yarisma_staj",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "nice",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "hands-on projects ... coursework, graduation projects, personal projects, hackathons, or previous internships"
+    },
+    {
+     "beceri": "script_otomasyon",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Having basic knowledge of PowerShell or an interest in automation"
+    },
+    {
+     "beceri": "hizli_ogrenme_uyum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Enjoying research, learning about new technologies"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "and problem-solving"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "sufficient English proficiency to follow technical documentation"
+    }
+   ]
+  },
+  {
+   "ilan_id": "it_007",
+   "rol": "it_destek",
+   "alt_dal": "altyapi_sistem",
+   "seviye": "junior",
+   "deneyim_yili": 1,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "belirtilmemis",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "belirtilmemis"
+   ],
+   "bilgi_yogunlugu": "orta",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "1–3 yıl. İngilizce + İSPANYOLCA şartı var, Türkiye'ye uymayabilir. 40 lbs taşıma, temel matematik, etik gibi maddeler beceri yapılmadı. Sertifika maddesi ayrı becerilere bölündü [kaynak: ilanlar_txt.txt, 24. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "itil_itsm_surecleri",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Certifications: ITIL foundation"
+    },
+    {
+     "beceri": "surec_iyilestirme",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "6-sigma white belt"
+    },
+    {
+     "beceri": "sunucu_sistem_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "related foundational Microsoft server ... certifications"
+    },
+    {
+     "beceri": "bulut_platformu",
+     "katman": "stack",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Azure products certifications"
+    },
+    {
+     "beceri": "linux_gelistirme",
+     "katman": "stack",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Linux LPIC-1"
+    },
+    {
+     "beceri": "sanallastirma",
+     "katman": "stack",
+     "kategori": "platform",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "VMWare vSphere Foundation certification"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Able to converse and write effectively in English and Spanish"
+    },
+    {
+     "beceri": "ispanyolca",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Able to converse and write effectively in English and Spanish"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "communicate clearly ... strong multi-cultural interpersonal skills ... effective working relationships"
+    },
+    {
+     "beceri": "zaman_yonetimi",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "strong organizational and time management skills"
+    },
+    {
+     "beceri": "stres_altinda_calisma",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "work under stress and pressure when faced with high workloads and deadlines"
+    },
+    {
+     "beceri": "detay_odaklilik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "recognize and attend to important details with accuracy and efficiency"
+    },
+    {
+     "beceri": "veri_gizliligi_guvenlik",
+     "katman": "cekirdek",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Able to maintain confidentiality of sensitive information"
+    },
+    {
+     "beceri": "hizli_ogrenme_uyum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Able to quickly learn new systems and technology"
+    },
+    {
+     "beceri": "ofis_araclari",
+     "katman": "cekirdek",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "use relevant computer system applications at an intermediate level"
+    }
+   ]
+  },
+  {
+   "ilan_id": "it_008",
+   "rol": "it_destek",
+   "alt_dal": "uygulama_musteri_destegi",
+   "seviye": "junior",
+   "deneyim_yili": 0,
+   "sektor": "belirtilmemis",
+   "sirket_tipi": "yazilim_sirketi",
+   "dil": "en",
+   "calisma_modeli": "belirtilmemis",
+   "istenen_kanit": [
+    "belirtilmemis"
+   ],
+   "bilgi_yogunlugu": "yuksek",
+   "kaynak_url": null,
+   "ham_metin_turu": "birebir_kullanici",
+   "notlar": "0–3 yıl teknik/müşteri desteği, yeni mezun kabul. İç IT helpdesk değil, yazılım ürününün müşteri desteği; AI ajanlarıyla kod yazmadan iş akışı kurma bekleniyor. Mühendislik, YBS, işletme mezunu [kaynak: ilanlar_txt.txt, 17. ilan]",
+   "gereksinimler": [
+    {
+     "beceri": "ai_kodlama_asistani_kullanimi",
+     "katman": "stack",
+     "kategori": "arac",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "Works every day with AI agents such as Claude Code, Codex and similar tools"
+    },
+    {
+     "beceri": "ajan_is_akislari_otomasyon",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "orta",
+     "ham_metin": "builds workflows and automations with them without writing production code"
+    },
+    {
+     "beceri": "llm_uygulama_rag",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Understands at a working level what RAG, models and context are, and where their limits lie"
+    },
+    {
+     "beceri": "log_analizi",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "Comfortable reading logs"
+    },
+    {
+     "beceri": "sql_iliskisel_db",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "writing simple SQL queries"
+    },
+    {
+     "beceri": "rest_api_entegrasyon",
+     "katman": "stack",
+     "kategori": "kavram",
+     "oncelik": "must",
+     "beklenen_seviye": "temel",
+     "ham_metin": "following REST API calls"
+    },
+    {
+     "beceri": "sorumluluk_sahiplenme",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Checks every answer before it reaches a customer and stands behind it"
+    },
+    {
+     "beceri": "iletisim_takim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong communication skills, in writing and in person; personable and clear with customers"
+    },
+    {
+     "beceri": "problem_cozme_analitik",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "belirtilmemis",
+     "ham_metin": "Analytical and solution-oriented"
+    },
+    {
+     "beceri": "hizli_ogrenme_uyum",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Strong ability to learn and self driven"
+    },
+    {
+     "beceri": "ingilizce_teknik_iletisim",
+     "katman": "cekirdek",
+     "kategori": "yumusak",
+     "oncelik": "must",
+     "beklenen_seviye": "ileri",
+     "ham_metin": "Professional command of written and spoken English"
+    }
+   ]
+  }
+ ],
+ "ham_metin_turu_aciklama": "birebir_kullanici: kullanıcının yapıştırdığı metinden birebir. ozet: web'den okunan ilanın kısa Türkçe özeti (kaynak_url'den doğrulanabilir)",
+ "alternatif_grubu_aciklama": "Opsiyonel gereksinim alani. Ilan 'X veya Y'den en az biri' dediginde ayni gruptaki satirlar ayni etiketi tasir (or. dil_1). Siklik hesabinda grup tek gereksinim sayilmali, yoksa alternatifler sisirilir. ai_2den2: bes maddeden en az ikisi",
+ "taraf_aciklama": "Sadece fullstack ilanlarda: on_yuz / arka_yuz / ortak"
+}

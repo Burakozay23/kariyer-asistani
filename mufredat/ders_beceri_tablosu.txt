@@ -1,0 +1,281 @@
+﻿DERS -> BECERİ EŞLEME TABLOSU (AKÜ Bilgisayar Mühendisliği, 2022-2023 müfredatı)
+==============================================================================
+seviye: temel = tanıtır, orta = uygulatır. güven: yuksek/orta/dusuk. Bu dersin KAPSAMIDIR, öğrencinin seviyesi değil.
+Dayanak: K = öğrenme çıktısı no, H = hafta no.
+
+[1. yy] AİİT101 ATATÜRK İLKELERİ VE İNKILAP TARİHİ I (Zorunlu)  -> eşleşme yok: genel zorunlu
+[1. yy] BM105 FİZİK I (Zorunlu)  -> eşleşme yok: matematik/fen temeli
+[1. yy] BM107 MATEMATİK I (Zorunlu)  -> eşleşme yok: matematik/fen temeli
+[1. yy] BM109 İŞ SAĞLIĞI VE GÜVENLİĞİ I (Zorunlu)  -> eşleşme yok: İSG
+[1. yy] BM111 BİLGİSAYAR PROGRAMLAMA I (Zorunlu)
+     programlama_temelleri                  orta   güven=yuksek K2,K3,K4,H1-H15  - C dili ile
+     cpp                                    temel  güven=orta   icerik  - ders C dili; C++ farkları anlatılıyor
+     performans_analizi_hata_ayiklama       temel  güven=orta   K4  - kod hatalarını düzeltme
+[1. yy] BM113 BİLGİSAYAR MÜHENDİSLİĞİNE GİRİŞ (Zorunlu)
+     ag_temelleri                           temel  güven=orta   K1,K3,H11,H12
+     donanim_yazilim_sorun_giderme          temel  güven=dusuk  K1,H3  - donanım bileşenlerini tanıma, sorun giderme yok
+     bulut_platformu                        temel  güven=dusuk  H7,H14  - bulut depolama/hizmetler tanıtımı
+[1. yy] TUR101 TÜRK DİLİ I (Zorunlu)
+     iletisim_takim                         temel  güven=dusuk  K5  - topluluk önünde konuşma
+[1. yy] YAD101 YABANCI DİL I (İNGİLİZCE I) (Seçmeli)
+     ingilizce_teknik_iletisim              temel  güven=orta   K1-K5  - genel İngilizce, başlangıç düzeyi
+[1. yy] BES101 BEDEN EĞİTİMİ (SEÇ) (Seçmeli)  -> eşleşme yok: seçmeli, alan dışı
+[1. yy] GRS101 GİRİŞİMCİLİK (SEÇ) (Seçmeli)  -> eşleşme yok: seçmeli, alan dışı
+[1. yy] GS101 GÜZEL SANATLAR (SEÇ) (Seçmeli)  -> eşleşme yok: seçmeli, alan dışı
+[1. yy] KP101 KARİYER PLANLAMA (Seçmeli)  -> eşleşme yok: seçmeli, kariyer planlama (beceri değil)
+[1. yy] SD101 ŞEHİR VE ÜNİVERSİTE YAŞAMINA UYUM (SEÇ) (Seçmeli)  -> eşleşme yok: seçmeli, alan dışı
+[1. yy] SD113 ETKİLİ İLETİŞİM (SEÇ) (Seçmeli)
+     iletisim_takim                         temel  güven=yuksek K1-K8  - seçmeli
+[1. yy] SD115 MESLEKİ TÜRKÇE (Seçmeli)
+     iletisim_takim                         temel  güven=dusuk  K4  - seçmeli, mesleki terim
+[2. yy] AİİT102 ATATÜRK İLKELERİ VE İNKILAP TARİHİ II (Zorunlu)  -> eşleşme yok: genel zorunlu
+[2. yy] BM106 FİZİK II (Zorunlu)  -> eşleşme yok: matematik/fen temeli
+[2. yy] BM108 MATEMATİK II (Zorunlu)  -> eşleşme yok: matematik/fen temeli
+[2. yy] BM110 İŞ SAĞLIĞI VE GÜVENLİĞİ II (Zorunlu)  -> eşleşme yok: İSG
+[2. yy] BM114 BİLGİSAYAR PROGRAMLAMA II (Zorunlu)
+     csharp                                 orta   güven=yuksek K1,K2,K3,H1-H12  - WinForms
+     dotnet                                 temel  güven=orta   H1,H14  - Visual Studio, ADO.NET
+     oop_solid_patterns                     temel  güven=orta   K2,H7,H10  - class, interface
+     sql_iliskisel_db                       temel  güven=orta   H13  - C# içinden SQL
+[2. yy] BM116 LİNEER CEBİR (Zorunlu)  -> eşleşme yok: matematik temeli (ML için dolaylı)
+[2. yy] TUR102 TÜRK DİLİ II (Zorunlu)
+     iletisim_takim                         temel  güven=dusuk  K5  - topluluk önünde konuşma
+     dokumantasyon_yazma                    temel  güven=dusuk  K6,H14  - bilimsel yazı
+[2. yy] YAD102 YABANCI DİL II (İNGİLİZCE II) (Seçmeli)
+     ingilizce_teknik_iletisim              temel  güven=orta   K1-K4  - genel İngilizce, temel düzey
+[3. yy] BM213 AYRIK MATEMATİK (Zorunlu)
+     veri_yapilari_algoritmalar             temel  güven=dusuk  H10,H12  - algoritma ve çizgeye giriş
+[3. yy] BM215 NESNE YÖNELİMLİ PROGRAMLAMA (Zorunlu)
+     oop_solid_patterns                     orta   güven=yuksek K1,K2,K4,H12-H14  - kalıtım, polimorfizm, arayüz
+     csharp                                 orta   güven=yuksek H6-H11
+     cpp                                    temel  güven=orta   K2,H1-H5  - operatör aşırı yükleme, C++ ile başlıyor
+     sql_iliskisel_db                       temel  güven=dusuk  icerik  - görsel veritabanı araçları, SQL
+[3. yy] BM217 VERİ YAPILARI VE ALGORİTMALAR (Zorunlu)
+     veri_yapilari_algoritmalar             orta   güven=yuksek K1-K6,H1-H15
+     bellek_performans_akli                 temel  güven=orta   K3,K6  - zaman/alan karmaşıklığı, bellek temsili
+[3. yy] BM219 SAYISAL MANTIK TASARIMI (Zorunlu)
+     fpga_donanim_hizlandirma               temel  güven=dusuk  K6  - FPGA/deney seti üzerinde devre kurma
+[3. yy] BM221 MESLEKİ YABANCI DİL (Zorunlu)
+     ingilizce_teknik_iletisim              temel  güven=yuksek K2,K3,K4  - teknik metin okuma/çeviri
+[3. yy] ALN901 ALANDIŞI (SEÇ) I (Seçmeli)  -> eşleşme yok: alan dışı seçmeli (uzaktan algılama)
+[4. yy] BM206 OLASILIK VE İSTATİSTİK (Zorunlu)
+     istatistik_temelleri                   orta   güven=yuksek K2-K8,H2-H15  - betimsel, dağılımlar, hipotez testi, regresyon
+[4. yy] BM208 DİFERANSİYEL DENKLEMLER (Zorunlu)  -> eşleşme yok: matematik temeli
+[4. yy] BM214 VERİTABANI YÖNETİMİ (Zorunlu)
+     sql_iliskisel_db                       orta   güven=yuksek K2,K3,K5,H2-H12  - ER, normalizasyon, JOIN, alt sorgu; MSSQL
+     veritabani_programlama_sp              orta   güven=yuksek K6,H13-H15  - T-SQL, saklı yordam, tetikleyici
+     ofis_araclari                          temel  güven=orta   icerik  - ödevler ofis programları gerektiriyor
+[4. yy] BM216 ELEKTRONİK DEVRELER (Zorunlu)  -> eşleşme yok: elektronik
+[4. yy] BM218 WEB PROGRAMLAMA (Zorunlu)
+     html_css_scss                          temel  güven=yuksek K1
+     javascript_es6                         temel  güven=orta   K1,K3
+     web_tarayici_temelleri                 temel  güven=orta   K2  - istemci/sunucu mantığı
+     ! VERİ UYARISI: haftalık konular Veri Yapıları dersinin kopyası; eşleme kazanım ve içerikten yapıldı
+[4. yy] 200 STAJ I (Zorunlu)  -> eşleşme yok: staj: beceri değil, deneyim kanıtı
+[4. yy] ALN902 ALANDIŞI (SEÇ) II (Seçmeli)  -> eşleşme yok: alan dışı seçmeli (uzaktan algılama)
+[5. yy] BM309 BİLGİSAYAR AĞLARI (Zorunlu)
+     ag_temelleri                           orta   güven=yuksek K1-K5,H2-H14  - LAN, switch/router yapılandırma, IP
+[5. yy] BM311 SAYISAL ANALİZ (Zorunlu)  -> eşleşme yok: matematik temeli (sayısal yöntemler)
+[5. yy] BM313 İŞLETİM SİSTEMLERİ (Zorunlu)
+     isletim_sistemi_kavramlari             orta   güven=yuksek K1,K2,K3,K5
+     eszamanlilik_senkronizasyon            orta   güven=yuksek K4,H9-H11  - kilit, semafor, kilitlenme
+     sanallastirma                          temel  güven=orta   H15  - sanal makineler
+     docker                                 temel  güven=dusuk  H15  - konteyner kavramı, Docker adı geçmiyor
+[5. yy] BM315 MİKROİŞLEMCİLER VE GÖMÜLÜ SİSTEMLER (Zorunlu)  -> eşleşme yok: gömülü sistem (ilanlarda karşılığı yok)
+[5. yy] SD301 BİLİMSEL PROGRAMLAMA (Seçmeli)  -> eşleşme yok: MATLAB (ilanlarda karşılığı yok)
+[5. yy] SD303 SİNYALLER VE SİSTEMLER (Seçmeli)
+     sinyal_isleme_ai                       temel  güven=dusuk  K1-K3  - biyomedikal sinyal, AI yok; seçmeli
+[5. yy] SD307 İSTATİKSEL PROGRAMLAMA (Seçmeli)
+     python                                 orta   güven=yuksek H1,K1  - seçmeli
+     python_veri_ml_kutuphaneleri           orta   güven=yuksek K1,H2-H3  - NumPy, pandas
+     python_veri_araclari                   orta   güven=yuksek K1,K2,H4-H5  - veri temizleme/dönüştürme
+     veri_gorsellestirme_dashboard          temel  güven=orta   K3,H6,H7  - Matplotlib, Seaborn
+     istatistik_temelleri                   orta   güven=yuksek K3,K4,K5
+[5. yy] SD313 BULUT BİLİŞİM (Seçmeli)
+     bulut_platformu                        temel  güven=yuksek K1,K2  - IaaS/PaaS/SaaS; seçmeli
+     sanallastirma                          temel  güven=orta   K3,H7,H9
+[5. yy] SD315 NESNELERİN İNTERNETİ (Seçmeli)
+     api_entegrasyon                        temel  güven=dusuk  K4,H10,H11  - REST, MQTT gibi IoT protokolleri; seçmeli
+     ! VERİ UYARISI: içerik metni Java dersine ait; kazanımlar ve haftalar IoT
+[5. yy] SD317 GÜNCEL PROGRAMLAMA DİLLERİ (Seçmeli)
+     java                                   orta   güven=yuksek K1-K8  - seçmeli
+     oop_solid_patterns                     temel  güven=orta   K5
+     sql_iliskisel_db                       temel  güven=orta   K7,H12  - JDBC
+     eszamanlilik_senkronizasyon            temel  güven=orta   K8,H13  - thread, senkronizasyon
+[5. yy] SD319 BİLGİSAYAR GRAFİKLERİ (Seçmeli)  -> eşleşme yok: OpenGL (ilanlarda karşılığı yok)
+[5. yy] SD321 WEB SERVİSLERİ (Seçmeli)
+     dotnet                                 temel  güven=yuksek K1  - seçmeli
+     aspnet_core                            temel  güven=orta   K2-K6  - ASP.NET (Web Forms); Core olduğu yazmıyor
+     soap_xml_entegrasyon                   temel  güven=orta   H13,H14  - XML ve web servisleri
+     sql_iliskisel_db                       temel  güven=dusuk  H11,H12
+[5. yy] SD323 NESNE YÖNELİMLİ TASARIM DESENLERİ (Seçmeli)
+     oop_solid_patterns                     orta   güven=yuksek K1-K4,H3-H14  - tasarım desenleri; seçmeli
+     java_build_araclari                    temel  güven=orta   H2  - Maven
+     git                                    temel  güven=dusuk  H2  - Subversion işleniyor, Git değil
+     katmanli_temiz_mimari                  temel  güven=dusuk  H3  - MVC
+[6. yy] BM304 OTOMATA TEORİSİ (Zorunlu)  -> eşleşme yok: kuramsal bilgisayar bilimi
+[6. yy] BM308 YAZILIM MÜHENDİSLİĞİ (Zorunlu)
+     yazilim_yasam_dongusu                  orta   güven=yuksek K1,H3,H4
+     is_analizi_gereksinim                  temel  güven=orta   H5  - yazılım isterleri
+     otomatik_test                          temel  güven=orta   H11  - yazılım testi teorisi
+     proje_yonetimi_temel                   temel  güven=orta   K3,H12
+     agile_scrum                            temel  güven=dusuk  H3,H4  - süreç modelleri; Scrum adı geçmiyor
+     iletisim_takim                         temel  güven=orta   K4
+[6. yy] BM310 BİLGİSAYAR MİMARİSİ (Zorunlu)
+     bellek_performans_akli                 temel  güven=orta   K2,K4  - önbellek, pipeline
+     ! VERİ UYARISI: içerik ve haftalık konular sinyal işleme (başka ders); kazanımlar bilgisayar mimarisi
+[6. yy] BM312 BİLGİSAYAR MÜHENDİSLİĞİ TASARIMI (Zorunlu)
+     yazilim_yasam_dongusu                  temel  güven=orta   K2  - proje dersi
+     problem_cozme_analitik                 temel  güven=orta   K1
+[6. yy] 300 STAJ II (Zorunlu)  -> eşleşme yok: staj: beceri değil, deneyim kanıtı
+[6. yy] SD302 SİMÜLASYON VE MODELLEME (Seçmeli)
+     istatistik_temelleri                   temel  güven=orta   K2,H5  - seçmeli
+[6. yy] SD304 İLERİ ALGORİTMALAR (Seçmeli)
+     veri_yapilari_algoritmalar             orta   güven=yuksek K1-K7  - seçmeli
+     bellek_performans_akli                 temel  güven=orta   K8  - cache-optimizasyon
+[6. yy] SD306 YAPAY ZEKA (Seçmeli)
+     ml_temelleri                           orta   güven=yuksek K2,H3,H10-H14  - seçmeli
+     python                                 temel  güven=orta   H8
+     python_veri_ml_kutuphaneleri           temel  güven=orta   K2,H8  - YZ kütüphaneleri
+     derin_ogrenme_temelleri                temel  güven=orta   H4,H16
+[6. yy] SD310 SİSTEM PROGRAMLAMA (Seçmeli)
+     isletim_sistemi_kavramlari             temel  güven=dusuk  H7,H11  - seçmeli
+[6. yy] SD312 OPTİMİZASYON (Seçmeli)  -> eşleşme yok: optimizasyon (ilanlarda karşılığı yok)
+[6. yy] SD316 OYUN PROGRAMLAMA (Seçmeli)
+     csharp                                 orta   güven=yuksek K1,H2  - Unity; seçmeli
+     git                                    temel  güven=yuksek K4,H11  - Git/GitHub ile takım çalışması
+     yazilim_yasam_dongusu                  temel  güven=orta   K2
+     iletisim_takim                         temel  güven=orta   K4
+[6. yy] SD318 PARALEL HESAPLAMA (Seçmeli)
+     soap_xml_entegrasyon                   temel  güven=orta   H3,H4,H5  - ders adı paralel hesaplama, içerik web servisleri
+     rest_api_tasarim                       temel  güven=orta   H14  - REST tabanlı mimari
+     mikroservis                            temel  güven=dusuk  H9  - SOA
+     ! VERİ UYARISI: ders adı Paralel Hesaplama ama içerik/kazanım/haftalar web servisleri
+[6. yy] SD320 SAYISAL GÖRÜNTÜ İŞLEME (Seçmeli)  -> eşleşme yok: görüntü işleme, MATLAB (ilanlarda karşılığı yok)
+[6. yy] SD322 İLERİ BİLGİSAYAR AĞLARI (Seçmeli)
+     ag_temelleri                           orta   güven=yuksek K1-K5,H1-H13  - OSPF, ACL, VPN, QoS; seçmeli
+     sanallastirma                          temel  güven=orta   K5,H13  - ağ sanallaştırma
+     script_otomasyon                       temel  güven=orta   K6,H14  - ağ otomasyonu
+     rest_api_entegrasyon                   temel  güven=dusuk  K6  - RESTful API ile ağ otomasyonu
+[7. yy] BM403 MOBİL UYGULAMA GELİŞTİRME (Zorunlu)
+     react                                  temel  güven=orta   K2  - React (Native olduğu yazmıyor)
+     rest_api_entegrasyon                   temel  güven=orta   H8  - API, HTTP, JSON
+     oop_tasarim_kaliplari_mobil_mimari     temel  güven=orta   H2,H3,H13  - MVC/MVP/MVVM
+     firebase                               temel  güven=dusuk  H10,H11  - bulut/gerçek zamanlı veritabanı; Firebase adı geçmiyor
+     ! VERİ UYARISI: K1, K3, K4 programlama dersi kazanımlarına benziyor; haftalık konular mobil
+[7. yy] BM405 BİLGİSAYAR MÜHENDİSLİĞİ UYGULAMASI (Zorunlu)
+     yazilim_yasam_dongusu                  orta   güven=orta   K2,K3,K4  - bitirme projesi
+     dokumantasyon_yazma                    orta   güven=yuksek H12-H14  - tez yazımı
+     akademik_arastirma_takibi              temel  güven=orta   K1,K6  - literatür taraması
+     proje_yonetimi_temel                   temel  güven=orta   K5
+[7. yy] SD403 RFID BİLGİSAYAR UYGULAMALARI (Seçmeli)  -> eşleşme yok: RFID
+[7. yy] SD405 GÖMÜLÜ SİSTEM PROGRAMLAMA (Seçmeli)  -> eşleşme yok: gömülü sistem
+[7. yy] SD407 YAPAY SİNİR AĞLARI (Seçmeli)
+     derin_ogrenme_temelleri                orta   güven=yuksek K1-K5  - seçmeli; elle hesap ağırlıklı
+     ml_temelleri                           temel  güven=orta   K5  - veri bölme, kayıp, metrik
+[7. yy] SD411 KABLOSUZ ALGILAYICI AĞLAR (Seçmeli)
+     ag_temelleri                           temel  güven=dusuk  H1,H10  - kablosuz duyarga ağları; seçmeli
+[7. yy] SD413 AĞ PROGRAMLAMA (Seçmeli)
+     ag_temelleri                           orta   güven=yuksek K1-K8  - OSI, TCP/IP; seçmeli
+     ag_programlama_tcp_udp                 temel  güven=dusuk  K4  - taşıma katmanı teorisi; soket programlama yazmıyor
+     iletisim_takim                         temel  güven=dusuk  K9  - ekip projesi
+[7. yy] SD415 VERİ MADENCİLİĞİ (Seçmeli)
+     ml_temelleri                           orta   güven=yuksek K1,K4  - sınıflama, kümeleme; seçmeli
+     veri_analizi_icgoru                    temel  güven=orta   K3
+[7. yy] SD419 DONANIM TASARIM DİLLERİ (Seçmeli)
+     fpga_donanim_hizlandirma               temel  güven=orta   H12-H14  - VHDL, Spartan FPGA; seçmeli
+[7. yy] SD421 BLOKZİNCİR UYGULAMALARI (Seçmeli)  -> eşleşme yok: blokzincir (ilanlarda karşılığı yok)
+     ! VERİ UYARISI: içerik ve haftalar bulanık mantık; kazanımlar blokzincir
+[7. yy] SD423 BİLGİ ERİŞİM SİSTEMLERİ (Seçmeli)  -> eşleşme yok: sayfa içeriği görüntü işleme kopyası, güvenilir eşleme yapılamadı
+     ! VERİ UYARISI: içerik/kazanım/haftalar görüntü işleme; ders adı bilgi erişim
+[7. yy] SD425 GERÇEK ZAMANLI SİSTEMLER (Seçmeli)
+     sinyal_isleme_ai                       temel  güven=dusuk  K1-K4  - ders adı gerçek zamanlı sistemler, içerik sayısal filtre; seçmeli
+     ! VERİ UYARISI: ders adı Gerçek Zamanlı Sistemler ama içerik sayısal filtre
+[7. yy] SD427 BİYOİNFORMATİK (Seçmeli)  -> eşleşme yok: biyoinformatik
+[7. yy] SD429 KRİPTOLOJİ (Seçmeli)
+     veri_gizliligi_guvenlik                temel  güven=orta   K1,K2  - kriptografi; seçmeli
+     auth_guvenlik                          temel  güven=dusuk  H13,H14  - imza, sertifika, SSL
+[7. yy] SD431 DERİN ÖĞRENME (Seçmeli)
+     derin_ogrenme_temelleri                orta   güven=yuksek K1-K4  - CNN, RNN, LSTM; seçmeli
+     ml_temelleri                           temel  güven=orta   H2
+     model_egitimi_fine_tuning              temel  güven=orta   K3,H10  - transfer öğrenme
+[7. yy] SD433 DOĞAL DİL İŞLEME (Seçmeli)
+     derin_ogrenme_temelleri                temel  güven=orta   K3,H7-H12  - RNN, Transformer; seçmeli
+     model_egitimi_fine_tuning              temel  güven=yuksek K4,H13  - ön eğitim, ince ayar
+     derin_ogrenme_framework                temel  güven=orta   K2,icerik  - Transformers kütüphanesi
+     python_veri_ml_kutuphaneleri           temel  güven=orta   K2,icerik  - NLTK, spaCy
+     prompt_muhendisligi_llm_degerlendirme  temel  güven=orta   H6,H15  - metrikler, zero/few-shot
+     ml_temelleri                           temel  güven=orta   H5  - metin sınıflandırma
+[7. yy] SD435 ROBOTİK (Seçmeli)  -> eşleşme yok: robotik (kazanımlar başka dersin kopyası)
+     ! VERİ UYARISI: kazanımlar Kablosuz Algılayıcı Ağlar dersinin kopyası; haftalar robotik
+[7. yy] SD437 SİBER GÜVENLİK (Seçmeli)
+     veri_gizliligi_guvenlik                temel  güven=yuksek K1,K4  - CIA, mevzuat; seçmeli
+     kimlik_erisim_yonetimi                 temel  güven=orta   H9  - erişim kontrol mekanizmaları
+     guvenli_kodlama_owasp                  temel  güven=dusuk  H11  - zafiyet yönetimi
+     izleme_gozlemlenebilirlik              temel  güven=dusuk  H12  - güvenlik izleme
+[8. yy] BM402 İŞLETMEDE MESLEKİ EĞİTİM (Zorunlu)  -> eşleşme yok: işletmede mesleki eğitim: beceri değil, deneyim kanıtı
+
+
+ANA ROLLERİN 'MUST' BECERİLERİ MÜFREDATTA VAR MI?
+==============================================================================
+Sayı = bu beceriyi 'must' isteyen ilan sayısı (düşük yoğunluklu ilanlar ve 'X veya Y' alternatif satırları hariç).
+Müfredat sütunu sadece güveni orta/yüksek eşlemeleri sayar. (t)=temel, (o)=orta.
+
+--- AI (9 ilan) ---
+   6  git                                  sadece seçmeli  SD316(t)
+   5  python                               sadece seçmeli  SD307(o), SD306(t)
+   4  ml_temelleri                         sadece seçmeli  SD306(o), SD407(t), SD415(o), SD431(t), SD433(t)
+   4  sql_iliskisel_db                     ZORUNLU DERS    BM114(t), BM214(o), SD317(t)
+   3  ai_kodlama_asistani_kullanimi        YOK             
+   3  api_entegrasyon                      YOK             
+   3  llm_uygulama_rag                     YOK             
+   3  rest_api_tasarim                     sadece seçmeli  SD318(t)
+   2  cicd                                 YOK             
+   2  derin_ogrenme_temelleri              sadece seçmeli  SD306(t), SD407(o), SD431(o), SD433(t)
+   2  docker                               YOK             
+   2  linux_gelistirme                     YOK             
+   2  model_deployment_uretim              YOK             
+   2  otomatik_test                        ZORUNLU DERS    BM308(t)
+
+--- BACKEND (10 ilan) ---
+   8  sql_iliskisel_db                     ZORUNLU DERS    BM114(t), BM214(o), SD317(t)
+   7  git                                  sadece seçmeli  SD316(t)
+   6  rest_api_tasarim                     sadece seçmeli  SD318(t)
+   5  oop_solid_patterns                   ZORUNLU DERS    BM114(t), BM215(o), SD317(t), SD323(o)
+   4  docker                               YOK             
+   4  java                                 sadece seçmeli  SD317(o)
+   4  kubernetes_temelleri                 YOK             
+   4  spring_boot                          YOK             
+   3  nosql_veritabani                     YOK             
+   3  onbellek_redis_elasticsearch         YOK             
+   3  orm_deneyimi                         YOK             
+   3  otomatik_test                        ZORUNLU DERS    BM308(t)
+   2  api_dokumantasyon_test_araclari      YOK             
+   2  auth_guvenlik                        YOK             
+   2  cicd                                 YOK             
+   2  csharp                               ZORUNLU DERS    BM114(o), BM215(o), SD316(o)
+   2  dotnet                               ZORUNLU DERS    BM114(t), SD321(t)
+   2  java_build_araclari                  sadece seçmeli  SD323(t)
+   2  katmanli_temiz_mimari                YOK             
+   2  mikroservis                          YOK             
+   2  performans_analizi_hata_ayiklama     ZORUNLU DERS    BM111(t)
+   2  python                               sadece seçmeli  SD307(o), SD306(t)
+   2  python_web_framework                 YOK             
+   2  servis_entegrasyon_hata_yonetimi     YOK             
+   2  soap_xml_entegrasyon                 sadece seçmeli  SD321(t), SD318(t)
+   2  spring_ileri_moduller                YOK             
+   2  veritabani_programlama_sp            ZORUNLU DERS    BM214(o)
+
+--- IT DESTEK (7 ilan) ---
+   3  ag_temelleri                         ZORUNLU DERS    BM113(t), BM309(o), SD322(o), SD413(o)
+   3  donanim_yazilim_sorun_giderme        YOK             
+   3  itil_itsm_surecleri                  YOK             
+   3  sunucu_sistem_yonetimi               YOK             
+   2  bulut_platformu                      sadece seçmeli  SD313(t)
+   2  itsm_ticket_araci                    YOK             
+   2  kimlik_erisim_yonetimi               sadece seçmeli  SD437(t)
+   2  masaustu_isletim_sistemleri          YOK             
+   2  script_otomasyon                     sadece seçmeli  SD322(t)
+   2  son_kullanici_destegi                YOK             
+   2  uretken_ai_araclari_kullanimi        YOK             
+   2  veri_gizliligi_guvenlik              sadece seçmeli  SD429(t), SD437(t)

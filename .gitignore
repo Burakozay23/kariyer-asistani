@@ -1,0 +1,32 @@
+# ---------------------------------------------------------------
+# Bu depoya bilerek GÖNDERİLMEYEN dosyalar (README "Veri ve gizlilik" bölümüne bakın)
+# ---------------------------------------------------------------
+
+# Ham ilan metinleri ve kişisel belgeler (kullanıcının elle kopyaladığı tam ilan metinleri, CV notları)
+ilanlar_txt/
+
+# Resmi müfredat PDF'i (JSON hâli var; mufredat_cek.py ile herkese açık Bilgi Paketi'nden yeniden üretilebilir)
+mufredat_son.pdf
+
+# Kurgusal / sentetik öğrenci verisi ve ondan türeyen her şey (şimdilik paylaşılmıyor)
+ogrenci/altin_tohum.json
+ogrenci/altin_tohum_kaynak.py
+ogrenci/etiketleme_paketi.json
+ogrenci/yargic_etiketleri/
+cikti/
+
+# Yapay zekâ asistanı çalışma notları (kişisel tercihler içerir)
+CLAUDE.md
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistem / Office geçici dosyaları
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
