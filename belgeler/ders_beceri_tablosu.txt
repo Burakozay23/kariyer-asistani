@@ -156,10 +156,10 @@ Dayanak: K = öğrenme çıktısı no, H = hafta no.
      ag_temelleri                           orta   güven=yuksek K1-K5,H1-H13  - OSPF, ACL, VPN, QoS; seçmeli
      sanallastirma                          temel  güven=orta   K5,H13  - ağ sanallaştırma
      script_otomasyon                       temel  güven=orta   K6,H14  - ağ otomasyonu
-     rest_api_entegrasyon                   temel  güven=dusuk  K6  - RESTful API ile ağ otomasyonu
+     api_entegrasyon                        temel  güven=dusuk  K6  - RESTful API ile ağ otomasyonu
 [7. yy] BM403 MOBİL UYGULAMA GELİŞTİRME (Zorunlu)
      react                                  temel  güven=orta   K2  - React (Native olduğu yazmıyor)
-     rest_api_entegrasyon                   temel  güven=orta   H8  - API, HTTP, JSON
+     api_entegrasyon                        temel  güven=orta   H8  - API, HTTP, JSON
      oop_tasarim_kaliplari_mobil_mimari     temel  güven=orta   H2,H3,H13  - MVC/MVP/MVVM
      firebase                               temel  güven=dusuk  H10,H11  - bulut/gerçek zamanlı veritabanı; Firebase adı geçmiyor
      ! VERİ UYARISI: K1, K3, K4 programlama dersi kazanımlarına benziyor; haftalık konular mobil
@@ -227,7 +227,7 @@ Müfredat sütunu sadece güveni orta/yüksek eşlemeleri sayar. (t)=temel, (o)=
    4  ml_temelleri                         sadece seçmeli  SD306(o), SD407(t), SD415(o), SD431(t), SD433(t)
    4  sql_iliskisel_db                     ZORUNLU DERS    BM114(t), BM214(o), SD317(t)
    3  ai_kodlama_asistani_kullanimi        YOK             
-   3  api_entegrasyon                      YOK             
+   3  api_entegrasyon                      ZORUNLU DERS    BM403(t)
    3  llm_uygulama_rag                     YOK             
    3  rest_api_tasarim                     sadece seçmeli  SD318(t)
    2  cicd                                 YOK             
@@ -247,9 +247,9 @@ Müfredat sütunu sadece güveni orta/yüksek eşlemeleri sayar. (t)=temel, (o)=
    4  kubernetes_temelleri                 YOK             
    4  spring_boot                          YOK             
    3  nosql_veritabani                     YOK             
-   3  onbellek_redis_elasticsearch         YOK             
    3  orm_deneyimi                         YOK             
    3  otomatik_test                        ZORUNLU DERS    BM308(t)
+   3  redis_onbellek                       YOK             
    2  api_dokumantasyon_test_araclari      YOK             
    2  auth_guvenlik                        YOK             
    2  cicd                                 YOK             

@@ -1,7 +1,9 @@
 """Değerlendirme: LLM yargıç etiketlerini kontrol eder ve motoru bu etiketlerle karşılaştırır.
 
 Kullanım (proje kökünden):
-  python -m kariyer.degerlendirme yargic <yargic.json>        bir yargıç dosyasının biçimi + altın kanıtlarla kıyas
+  python -m kariyer.degerlendirme yargic <yargic.json> [öğrenci.json] [--paket paket.json]
+        bir yargıç dosyasının biçimi + altın kanıtlarla kıyas. --paket verilirse sadece o paketteki öğrenciler beklenir.
+        Örnek: yargic veri/ogrenci/yargic_etiketleri/gemini_paket01.json veri/ogrenci/sentetik.json --paket veri/ogrenci/etiketleme_paketleri/paket_01.json
   python -m kariyer.degerlendirme motor [motor_sonuc.json]    motor vs bütün yargıçlar (varsayılan: cikti/motor_sonuc.json)
 
 Referans: veri/ogrenci/yargic_etiketleri/*.json (2026-12-09 kullanıcı kararı: referans = yargıç ortalaması).
@@ -54,7 +56,7 @@ def kappa(a, b, k=5):
 
 
 # ---------------------------------------------------------------- yargıç dosyası kontrolü
-def yargic(yargic_yol, altin_yol=ALTIN_TOHUM):
+def yargic(yargic_yol, altin_yol=ALTIN_TOHUM, paket_yol=None):
     """Biçim: tüm öğrenciler ve 3 rol var mı, puan 0-4, güven geçerli mi, beceri adları ilanlarda mı.
     Kıyas (bilgi amaçlı): 'güçlü yan' denen becerinin altın kanıt seviyesi <2 mi, 'kritik eksik' denende >=2 mi."""
     y = oku(yargic_yol)
@@ -62,7 +64,8 @@ def yargic(yargic_yol, altin_yol=ALTIN_TOHUM):
     beceriler = {r["beceri"] for i in oku(ILANLAR)["ilanlar"] for r in i["gereksinimler"]}
     hatalar = []
     etiketler = {e["ogrenci_id"]: e for e in y.get("etiketler", [])}
-    for oid in altin:
+    beklenen = [o["ogrenci_id"] for o in oku(paket_yol)["ogrenciler"]] if paket_yol else list(altin)
+    for oid in beklenen:
         if oid not in etiketler:
             hatalar.append(f"{oid}: etiket yok")
     for oid, e in etiketler.items():
@@ -160,7 +163,9 @@ def motor(motor_yolu=CIKTI / "motor_sonuc.json"):
 
 def main(argv):
     if len(argv) >= 3 and argv[1] == "yargic":
-        return 1 if yargic(argv[2], argv[3] if len(argv) > 3 else ALTIN_TOHUM) else 0
+        paket = argv[argv.index("--paket") + 1] if "--paket" in argv else None
+        konum = [a for a in argv[3:] if a != "--paket" and a != paket]
+        return 1 if yargic(argv[2], konum[0] if konum else ALTIN_TOHUM, paket) else 0
     if len(argv) >= 2 and argv[1] == "motor":
         return motor(argv[2] if len(argv) > 2 else CIKTI / "motor_sonuc.json")
     print(__doc__)

@@ -1,4 +1,4 @@
-ÖĞRENCİ ŞEMASI (ogrenci-0.1) - ne nedir?
+ÖĞRENCİ ŞEMASI (ogrenci-0.2) - ne nedir?
 =========================================
 
 Benzetme: Her öğrenci dosyası üç katlı bir bina gibi.
@@ -19,7 +19,8 @@ KİMLİK
   hedef_roller        öğrencinin istediği rol(ler): ai / backend / it_destek (yedek: frontend, mobil, fullstack)
 
 ARKETİP KARIŞIMI (toplam 1)
-  teorik_akademisyen, alayli_pratikci, tutorial_avcisi, gec_uyanan, dengeli_yildiz, yanlis_yone_odaklanan
+  teorik_akademisyen, alayli_pratikci, tutorial_avcisi, gec_uyanan, dengeli_yildiz, yanlis_yone_odaklanan,
+  ortalama (2026-12-10'da eklendi: sınıfın en kalabalık "orta" grubu)
   Örnek: {"gec_uyanan": 0.7, "alayli_pratikci": 0.3}. Katı kutu değil, karışım.
 
 ÖZEL TİPLER (etiket listesi)
@@ -27,16 +28,21 @@ ARKETİP KARIŞIMI (toplam 1)
 
 GİZLİ DEĞİŞKENLER (z puanı: 0 = ortalama, +1 = ortalamanın bir adım üstü, -3..+3)
   matematik_temeli       matematik/kuram gücü
-  python_pratik          pratik kodlama alışkanlığı (AD TARTIŞMALI, aşağıya bak)
+  kodlama_pratigi        dil bağımsız, ders dışı kod yazma alışkanlığı (eski adı python_pratik, 2026-12-10'da değişti)
   kod_hijyeni            okunur kod, test, README, iyi commit mesajı
   ingilizce
   erteleme_egilimi       yüksekse: son dakika commit patlamaları, devamsızlık, dalgalı not
-  sistem_ag_yatkinligi   YENİ: ağ, donanım, sunucu merakı (IT destek rolü için eklendi)
+  sistem_ag_yatkinligi   ağ, donanım, sunucu merakı (IT destek rolü için)
+
+DİĞER GİZLİ ALANLAR (ogrenci-0.2)
+  yonelim            öğrencinin ilgisinin GERÇEKTE gittiği alan: ai / backend / it / oyun / web_on_yuz / gomulu / belirsiz.
+                     hedef_roller ise öğrencinin SÖYLEDİĞİ rol. "Yanlış Yöne Odaklanan" öğrencide ikisi farklıdır.
+  uyanis_yariyili    sadece "Geç Uyanan" ağırlığı olanlarda: bu yarıyıldan önce erteleme yüksek, notlar düşük; sonra açılır.
 
 BELGELER
   transkript       [{ders_kodu, alindigi_yariyil, not}]. Not: AA BA BB CB CC DC DD FD FF, DZ (devamsız), G (staj geçti).
                    Kalınan ders tekrar alınırsa ikinci satır yazılır. Ders kodları veri/mufredat/aku_bilmuh_dersler.json'dan.
-  github           durum (var/yok/ozel) + repo özellikleri: commit sayısı, KENDİ commit sayısı, aktif hafta,
+  github           durum (var / yok / ozel = repoları gizli) + repo özellikleri: commit sayısı, KENDİ commit sayısı, aktif hafta,
                    README kalitesi, test/CI/Dockerfile var mı, takım reposu mu (o zaman kendi_katkisi),
                    ai_uretim_izi (yok/olasi/belirgin), commit mesaj kalitesi.
                    Kodun kendisi değil, koddan çıkarılmış özellikler tutulur.
@@ -67,8 +73,7 @@ UZMAN ETİKETİ (SENİN DOLDURACAĞIN KISIM)
 VARSAYIMLAR (ölçülmedi, kontrol edilmeli)
   - Harf notu katsayıları standart 4'lük tablo kabul edildi (AA=4 ... FF=0, DZ=0).
   - Altın tohum öğrencilerin hepsi kurgusal; GitHub sayıları, notlar, stajlar uydurma ama birbiriyle tutarlı kurgu.
-  - "python_pratik" adı: müfredatta Python sadece seçmeli derslerde var; zorunlu dersler C, C# ve Java.
-    Bu değişken fiilen "dil bağımsız pratik kodlama" anlamında kullanılıyor. Adının değişmesi önerildi (karar bekliyor).
+  - Yönelim ve uyanış yarıyılı da gizli alanlardır; kör etiketleme paketine girmez.
 
 DOSYALAR
   veri/ogrenci/altin_tohum.json   altın tohum öğrenciler (kaynak dosya, elle düzenlenir; GitHub'a gönderilmez)

@@ -192,11 +192,12 @@ def tablo_yaz(dersler, kayit, ilan_listesi):
 
 
 # =============================================================== ÖĞRENCİ
-BUGUN = "2026-12-08"
+BUGUN = __import__("datetime").date.today().isoformat()
 ARKETIPLER = {"teorik_akademisyen", "alayli_pratikci", "tutorial_avcisi", "gec_uyanan", "dengeli_yildiz",
-              "yanlis_yone_odaklanan"}
+              "yanlis_yone_odaklanan", "ortalama"}
+YONELIMLER = {"ai", "backend", "it", "oyun", "web_on_yuz", "gomulu", "belirsiz"}
 OZEL_TIPLER = {"github_yok", "ozel_repo", "vibe_coder", "takim_projesi", "arastirmaci", "calisan_ogrenci"}
-GIZLI = {"matematik_temeli", "python_pratik", "kod_hijyeni", "ingilizce", "erteleme_egilimi", "sistem_ag_yatkinligi"}
+GIZLI = {"matematik_temeli", "kodlama_pratigi", "kod_hijyeni", "ingilizce", "erteleme_egilimi", "sistem_ag_yatkinligi"}
 ROLLER = {"ai", "backend", "it_destek", "frontend", "mobil", "fullstack"}
 # Varsayım: AKÜ 4'lük harf notu katsayıları (standart tablo). DZ = devamsız (0). G = staj geçti.
 KATSAYI = {"AA": 4.0, "BA": 3.5, "BB": 3.0, "CB": 2.5, "CC": 2.0, "DC": 1.5, "DD": 1.0, "FD": 0.5, "FF": 0.0, "DZ": 0.0}
@@ -236,19 +237,25 @@ def ogrenci(yol=ALTIN_TOHUM):
             H(oid, f"sinif {o['sinif']} tamamlanan_yariyil {tam} ile uyuşmuyor")
         if not set(o["hedef_roller"]) <= ROLLER:
             H(oid, f"bilinmeyen hedef rol {set(o['hedef_roller']) - ROLLER}")
-        ak = o["arketip_karisimi"]
-        if not set(ak) <= ARKETIPLER:
-            H(oid, f"bilinmeyen arketip {set(ak) - ARKETIPLER}")
-        if abs(sum(ak.values()) - 1) > 1e-6:
-            H(oid, f"arketip ağırlıkları toplamı {sum(ak.values())}")
-        if not set(o["ozel_tipler"]) <= OZEL_TIPLER:
-            H(oid, f"bilinmeyen özel tip {set(o['ozel_tipler']) - OZEL_TIPLER}")
-        gd = o["gizli_degiskenler"]
-        if set(gd) != GIZLI:
-            H(oid, f"gizli değişkenler eksik/fazla: {set(gd) ^ GIZLI}")
-        for k, v in gd.items():
-            if not -3 <= v <= 3:
-                H(oid, f"gizli değişken {k}={v} -3..3 dışında")
+        gercek = o.get("tur") == "gercek"     # Faz 9.0: gerçek öğrencide gizli değişken/arketip YOKTUR
+        if not gercek:
+            ak = o["arketip_karisimi"]
+            if not set(ak) <= ARKETIPLER:
+                H(oid, f"bilinmeyen arketip {set(ak) - ARKETIPLER}")
+            if abs(sum(ak.values()) - 1) > 1e-6:
+                H(oid, f"arketip ağırlıkları toplamı {sum(ak.values())}")
+            if not set(o["ozel_tipler"]) <= OZEL_TIPLER:
+                H(oid, f"bilinmeyen özel tip {set(o['ozel_tipler']) - OZEL_TIPLER}")
+            gd = o["gizli_degiskenler"]
+            if set(gd) != GIZLI:
+                H(oid, f"gizli değişkenler eksik/fazla: {set(gd) ^ GIZLI}")
+            for k, v in gd.items():
+                if not -3 <= v <= 3:
+                    H(oid, f"gizli değişken {k}={v} -3..3 dışında")
+            if o.get("yonelim") not in YONELIMLER:
+                H(oid, f"yonelim {o.get('yonelim')} geçersiz")
+            if o.get("uyanis_yariyili") is not None and not 2 <= o["uyanis_yariyili"] <= 8:
+                H(oid, f"uyanis_yariyili {o['uyanis_yariyili']}")
         if "uzman_etiketi" not in o:
             H(oid, "uzman_etiketi alanı yok (boş da olsa bulunmalı)")
 
@@ -271,7 +278,7 @@ def ogrenci(yol=ALTIN_TOHUM):
                 U(oid, f"{kod}: müfredat yarıyılından ({m_yy}) önce alınmış ({yy})")
             onceki = gecmis[kod]
             if onceki and onceki[-1][1] in GECER:
-                H(oid, f"{kod}: geçtiği dersi tekrar almış")
+                (U if gercek else H)(oid, f"{kod}: geçtiği dersi tekrar almış (gerçek öğrencide not yükseltme olabilir)")
             for ok in ON_KOSUL.get(kod, []):
                 if not any(n in GECER and y < yy for y, n in gecmis.get(ok, [])):
                     H(oid, f"{kod}: ön koşul {ok} daha önce geçilmemiş")
@@ -281,9 +288,21 @@ def ogrenci(yol=ALTIN_TOHUM):
                         if not any(n in GECER and y < yy for y, n in gecmis.get(k2, [])):
                             H(oid, f"{kod}: ilk 4 yarıyıl dersi {k2} daha önce geçilmemiş")
             gecmis[kod].append((yy, harf))
+        def gecti(k, once=99):
+            return any(n in GECER and y < once for y, n in gecmis.get(k, []))
         for kod, d in mufredat.items():
             if d["tur"] == "Zorunlu" and d["yariyil"] <= tam and kod not in gecmis:
-                H(oid, f"tamamlanan yarıyıldaki zorunlu ders transkriptte yok: {kod} {d['ad']}")
+                # ön koşulu sağlanmadığı için alınamamış ders hata değil, uyarıdır (gerçek hayatta olur)
+                # dersin alınabileceği son yarıyıl: tamamlanan yarıyıllardan, dersle aynı dönem türündeki (güz/bahar) en sonuncusu
+                son_firsat = max(y for y in range(1, tam + 1) if y % 2 == d["yariyil"] % 2)
+                engel = [k for k in ON_KOSUL.get(kod, []) if not gecti(k, son_firsat)]
+                if kod in TUM_ILK4:
+                    engel += [k for k, d2 in mufredat.items() if d2["yariyil"] <= 4 and d2["tur"] == "Zorunlu" and k != "200" and not gecti(k, son_firsat)]
+                if engel:
+                    U(oid, f"{kod} alınamamış (ön koşul geçilmemiş: {', '.join(engel[:3])})")
+                else:
+                    if not (gercek and kod in ("200", "300")):   # AKÜ transkriptinde staj satırı yok; staj ayrı belgeden gelir
+                        H(oid, f"tamamlanan yarıyıldaki zorunlu ders transkriptte yok: {kod} {d['ad']}")
         kalan = [k for k, g in gecmis.items() if g[-1][1] not in GECER]
         if kalan:
             U(oid, f"henüz geçilmemiş dersler: {', '.join(kalan)}")
@@ -294,8 +313,10 @@ def ogrenci(yol=ALTIN_TOHUM):
         # ---- github ----
         gh = b["github"]
         repo_adlari = set()
-        if gh["durum"] == "yok" and gh["repolar"]:
-            H(oid, "github durumu 'yok' ama repo listesi dolu")
+        if gh["durum"] not in ("var", "yok", "ozel", "bos"):
+            H(oid, f"github durumu {gh['durum']}")
+        if gh["durum"] in ("yok", "ozel") and gh["repolar"]:
+            H(oid, f"github durumu '{gh['durum']}' ama repo listesi dolu")
         for r in gh["repolar"]:
             eksik = REPO_ALAN - r.keys()
             if eksik:
@@ -323,7 +344,8 @@ def ogrenci(yol=ALTIN_TOHUM):
                 U(oid, f"proje {p['id']}: ders {p['ders_kodu']} transkriptte yok")
         for s in b["staj"]:
             if s["ders_kodu"] not in gecmis:
-                H(oid, f"staj {s['ders_kodu']} transkriptte yok")
+                # AKÜ transkriptinde staj satırı olmayabiliyor (gerçek öğrenci) -> uyarı
+                (U if gercek else H)(oid, f"staj {s['ders_kodu']} transkriptte yok")
 
         # ---- altın kanıtlar ----
         for k in o.get("altin_kanitlar", []):

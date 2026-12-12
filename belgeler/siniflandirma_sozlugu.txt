@@ -1,7 +1,7 @@
 ﻿SINIFLANDIRMA SÖZLÜĞÜ - ilanlar.json
 ====================================
 Bu dosya ilanlar.json içindeki alan adlarının ve etiketlerin ne anlama geldiğini anlatır.
-Beceri listesi ve sayılar dosyadan otomatik üretildi (üretim anı: 42 ilan, 181 benzersiz beceri).
+Beceri listesi ve sayılar dosyadan otomatik üretildi (üretim anı: 42 ilan, 179 benzersiz beceri).
 Yeniden üretmek için: Claude'a "sözlüğü güncelle" demen yeterli.
 
 Kısa benzetme: ilanlar.json bir kütüphane kataloğu gibi. Her ilan bir kitap; "rol" rafı,
@@ -199,7 +199,7 @@ python_veri_ml_kutuphaneleri  [ai]  (1)
 rxjs_reaktif  [frontend]  (1)
     "RxJS 7+ ve reaktif programlama yaklaşımına hakim"
 
---- ARAÇLAR (29) ---
+--- ARAÇLAR (28) ---
 git  [ai, backend, frontend, fullstack, mobil]  (25)
     "Git temelleri"
 cicd  [ai, backend, fullstack, mobil]  (16)
@@ -212,7 +212,7 @@ ai_kodlama_asistani_kullanimi  [ai, backend, fullstack, it_destek, mobil]  (12)
     "Vibe coding and AI-assisted development"
 kubernetes_temelleri  [ai, backend, fullstack]  (8)
     "Kubernetes temelleri"
-onbellek_redis_elasticsearch  [backend]  (5)
+redis_onbellek  [backend, fullstack]  (7)
     "Redis"
 uretken_ai_araclari_kullanimi  [ai, it_destek]  (4)
     "Generative AI, and artificial intelligence technologies"
@@ -232,8 +232,6 @@ izleme_gozlemlenebilirlik  [ai]  (2)
     "monitoring, logging, observability, and production support"
 java_build_araclari  [backend]  (2)
     "Experience with Git and Maven"
-kuyruk_onbellek_redis_celery  [backend, fullstack]  (2)
-    "Redis, Celery/görev kuyrukları"
 microsoft_copilot_studio  [ai, it_destek]  (2)
     "Microsoft Copilot and Copilot Studio"
 nodejs_npm  [frontend]  (2)
@@ -259,17 +257,17 @@ uipath_rpa  [ai]  (1)
 xcode  [mobil]  (1)
     "En az 5 yıl iOS üzerinde Objective-C, Swift ve Xcode kullanarak ticari UI uygulamaları geliştirme deneyimi"
 
---- KAVRAMLAR (70) ---
+--- KAVRAMLAR (69) ---
 sql_iliskisel_db  [ai, backend, fullstack, it_destek]  (19)
     "SQL."
 rest_api_tasarim  [ai, backend, fullstack, mobil]  (14)
     "REST API temelleri"
+api_entegrasyon  [ai, frontend, fullstack, it_destek, mobil]  (11)
+    "following REST API calls"
 llm_uygulama_rag  [ai, it_destek]  (7)
     "Retrieval-augmented generation"
 oop_solid_patterns  [backend, fullstack]  (7)
     "SOLID prensipleri, tasarım kalıpları"
-rest_api_entegrasyon  [frontend, it_destek, mobil]  (7)
-    "following REST API calls"
 ml_temelleri  [ai, fullstack]  (6)
     "Tahmine dayalı modelleme ve ML teknikleri temelleri"
 nosql_veritabani  [ai, backend, fullstack]  (5)
@@ -280,8 +278,6 @@ ag_temelleri  [it_destek]  (4)
     "DNS and DHCP"
 ajan_is_akislari_otomasyon  [ai, it_destek]  (4)
     "Conversational AI, AI Agents, Agentic Workflows"
-api_entegrasyon  [ai, fullstack]  (4)
-    "API integrations and working with third-party services"
 itil_itsm_surecleri  [it_destek]  (4)
     "Certifications: ITIL foundation"
 donanim_yazilim_sorun_giderme  [it_destek]  (3)

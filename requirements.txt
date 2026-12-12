@@ -1,0 +1,6 @@
+# ML kısmı için (Faz 7-8). Diğer bütün betikler sadece standart kütüphaneyle çalışır.
+numpy>=2.5
+scikit-learn>=1.10
+lightgbm>=4.7
+pdfplumber>=0.11
+python-docx>=1.2

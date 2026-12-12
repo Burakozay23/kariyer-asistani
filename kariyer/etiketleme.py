@@ -16,7 +16,7 @@ from pathlib import Path
 
 from kariyer import ALTIN_TOHUM, DERSLER, ETIKET_PAKETI, ILANLAR, oku
 GIZLENEN = {"gizli_degiskenler", "arketip_karisimi", "ozel_tipler", "ozet", "hedef_roller", "altin_kanitlar",
-            "uzman_etiketi", "tur", "kurgusal"}
+            "uzman_etiketi", "tur", "kurgusal", "yonelim", "uyanis_yariyili"}
 ROL_ADI = {"ai": "Yapay zekâ (AI) mühendisi", "backend": "Backend geliştirici", "it_destek": "IT destek uzmanı"}
 
 
@@ -42,13 +42,13 @@ def pazar_ozeti(ilanlar):
     return ozet
 
 
-def main(girdi, cikti):
+def main(girdi, cikti, secili=None):
     dersler = {d["kod"]: d for d in oku(DERSLER)["dersler"]}
     ilanlar = oku(ILANLAR)["ilanlar"]
     veri = json.load(open(girdi, encoding="utf-8"))
 
     ogrenciler = []
-    for o in veri["ogrenciler"]:
+    for o in (secili if secili is not None else veri["ogrenciler"]):
         k = {a: v for a, v in o.items() if a not in GIZLENEN}
         b = json.loads(json.dumps(k["belgeler"]))
         for s in b["transkript"]:
@@ -77,14 +77,27 @@ def main(girdi, cikti):
     metin = json.dumps(ogrenciler, ensure_ascii=False)
     sizinti = [f"alan:{a}" for o in ogrenciler for a in o if a in GIZLENEN]
     sizinti += [t for t in ("teorik_akademisyen", "dengeli_yildiz", "alayli_pratikci", "tutorial_avcisi", "gec_uyanan",
-                            "yanlis_yone", "matematik_temeli", "kod_hijyeni", "erteleme", "vibe_coder", "arketip",
+                            "yanlis_yone", "matematik_temeli", "kodlama_pratigi", "kod_hijyeni", "erteleme", "yonelim", "vibe_coder", "arketip",
                             "altin_kanit") if t in metin]
     print(f"{len(ogrenciler)} öğrenci -> {cikti}")
     print("SIZINTI KONTROLÜ:", "temiz" if not sizinti else f"DİKKAT, pakette geçiyor: {sizinti}")
     return 1 if sizinti else 0
 
 
+def parcala(girdi, boyut):
+    """Büyük öğrenci dosyasını yargıçlara verilecek boyutta kör paketlere böler -> veri/ogrenci/etiketleme_paketleri/."""
+    hedef = ETIKET_PAKETI.parent / "etiketleme_paketleri"
+    hedef.mkdir(exist_ok=True)
+    ogr = json.load(open(girdi, encoding="utf-8"))["ogrenciler"]
+    hata = 0
+    for i in range(0, len(ogr), boyut):
+        hata += main(girdi, hedef / f"paket_{i // boyut + 1:02d}.json", ogr[i:i + boyut])
+    return 1 if hata else 0
+
+
 if __name__ == "__main__":
+    if "--parca" in sys.argv:          # python -m kariyer.etiketleme veri/ogrenci/sentetik.json --parca 25
+        sys.exit(parcala(sys.argv[1], int(sys.argv[sys.argv.index("--parca") + 1])))
     g = sys.argv[1] if len(sys.argv) > 1 else str(ALTIN_TOHUM)
     c = sys.argv[2] if len(sys.argv) > 2 else str(ETIKET_PAKETI)
     sys.exit(main(g, c))

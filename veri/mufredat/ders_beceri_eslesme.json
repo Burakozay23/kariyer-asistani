@@ -1232,7 +1232,7 @@
      "not": "ağ otomasyonu"
     },
     {
-     "beceri": "rest_api_entegrasyon",
+     "beceri": "api_entegrasyon",
      "seviye": "temel",
      "dayanak": "K6",
      "guven": "dusuk",
@@ -1256,7 +1256,7 @@
      "not": "React (Native olduğu yazmıyor)"
     },
     {
-     "beceri": "rest_api_entegrasyon",
+     "beceri": "api_entegrasyon",
      "seviye": "temel",
      "dayanak": "H8",
      "guven": "orta",

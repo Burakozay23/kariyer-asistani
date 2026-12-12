@@ -2,9 +2,11 @@
 1. Yeni, boş bir sohbet aç (önceki konuşma bağlamı olmasın).
 2. Aşağıdaki "PROMPT BAŞLANGICI" ile "PROMPT SONU" arasını yapıştır.
 3. veri/ogrenci/etiketleme_paketi.json dosyasını (üretmek için: python -m kariyer.etiketleme) ek olarak yükle (yüklenemiyorsa içeriğini promptun sonuna yapıştır).
-4. Modelin cevabını (sadece JSON) şu adla kaydet: veri/ogrenci/yargic_etiketleri/<model_adi>_<tarih>.json
-   Örnek: veri/ogrenci/yargic_etiketleri/gpt5_2026-12-09.json
-5. Mümkünse aynı işi farklı bir model ailesiyle de yaptır (en az 2 farklı aile). Claude dışı bir model seç,
+4. Sentetik öğrenciler 25'erli paketlerde: veri/ogrenci/etiketleme_paketleri/paket_01.json ... paket_10.json (07-08: aktif öğrenme turu 1, 09-10: turu 2).
+   Her paketi AYRI ve YENİ bir sohbette ver.
+5. Modelin cevabını (sadece JSON) şu adla kaydet: veri/ogrenci/yargic_etiketleri/<model_adi>_<tarih>.json
+   Örnek: veri/ogrenci/yargic_etiketleri/gpt5_2026-12-09.json ; sentetik paketlerde: gemini_paket01.json
+6. Mümkünse aynı işi farklı bir model ailesiyle de yaptır (en az 2 farklı aile). Claude dışı bir model seç,
    çünkü öğrencileri Claude yazdı.
 
 === PROMPT BAŞLANGICI ===
@@ -15,7 +17,7 @@ yöneticisisin. Üç farklı ekip için aday değerlendiriyorsun:
 - backend: Backend geliştirici
 - it_destek: IT destek uzmanı
 
-Ekteki JSON dosyasında 5 bilgisayar mühendisliği öğrencisinin belgeleri var: transkript, GitHub özeti, projeler,
+Ekteki JSON dosyasında bilgisayar mühendisliği öğrencilerinin belgeleri var: transkript, GitHub özeti, projeler,
 stajlar, CV, sertifikalar ve hoca yorumları. Öğrenciler kurgusaldır. Dosyada ayrıca "pazar_ozeti" var: her rol
 için gerçek ilanlarda en sık zorunlu tutulan beceriler ve kaç ilanda geçtikleri. Bu senin "ilan metnin" yerine geçer.
 
@@ -62,6 +64,7 @@ SADECE aşağıdaki biçimde geçerli bir JSON döndür. Açıklama, markdown, k
   ]
 }
 
-Dosyadaki 5 öğrencinin hepsini, dosyadaki sırayla değerlendir.
+Dosyadaki öğrencilerin HEPSİNİ, dosyadaki sırayla değerlendir; hiçbirini atlama.
+oluşturduğun json dosyasının adını şu formatta oluştur [model adı(örn gemini pro,gpt-6)][oluşturlan paket adı örn 01,02,03].json
 
 === PROMPT SONU ===

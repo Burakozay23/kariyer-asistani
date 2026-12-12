@@ -20,7 +20,8 @@ Kanıt kaynakları:
   - Diğerleri şimdilik altın kanıtlardan (= "kanıt çıkarıcı kusursuz olsaydı"). Faz 6'da yerel LLM çıkarıcı gelecek.
 
 Kullanım (proje kökünden): python -m kariyer.motor [öğrenci_dosyası.json]   (varsayılan: veri/ogrenci/altin_tohum.json)
-Çıktı: cikti/motor_sonuc.json (makine için), cikti/motor_rapor.txt (insan için)
+Çıktı: cikti/<ad>_sonuc.json (makine için), cikti/<ad>_rapor.txt (insan için); <ad> varsayılan "motor".
+Örnek: python -m kariyer.motor veri/ogrenci/sentetik.json sentetik   -> cikti/sentetik_sonuc.json
 Sürüm geçmişi (v0 vb.) git geçmişinde tutulur.
 """
 import json
@@ -269,7 +270,7 @@ def rapor_yaz(sonuclar, ayirt, yol):
     Path(yol).write_text("\n".join(s), encoding="utf-8-sig")
 
 
-def main(ogrenci_yolu):
+def main(ogrenci_yolu, ad="motor", sessiz=False):
     ilanlar = oku(ILANLAR)["ilanlar"]
     eslesme = {d["kod"]: d["eslesmeler"] for d in oku(ESLEME)["dersler"]}
     ogrenciler = json.load(open(ogrenci_yolu, encoding="utf-8"))["ogrenciler"]
@@ -287,18 +288,20 @@ def main(ogrenci_yolu):
             "roller": {rol: rol_degerlendir(roller[rol], sev, ayirt[rol]) for rol in ANA_ROLLER},
         })
     CIKTI.mkdir(exist_ok=True)
-    (CIKTI / "motor_sonuc.json").write_text(json.dumps(
+    (CIKTI / f"{ad}_sonuc.json").write_text(json.dumps(
         {"motor": MOTOR_SURUMU, "ayarlar_varsayimdir": True, "ayirt_edici": {r: sorted(v) for r, v in ayirt.items()},
          "ogrenciler": sonuclar}, ensure_ascii=False, indent=1), encoding="utf-8")
-    rapor_yaz(sonuclar, ayirt, CIKTI / "motor_rapor.txt")
+    rapor_yaz(sonuclar, ayirt, CIKTI / f"{ad}_rapor.txt")
+    if sessiz:
+        return sonuclar
     print(f"{'öğrenci':8s} {'rol':10s} karşılama çekirdek stack kapı puan  ilk 3 eksik")
     for s in sonuclar:
         for rol, r in s["roller"].items():
             print(f"{s['ogrenci_id']:8s} {rol:10s} {r['karsilama']:8.2f} {r['cekirdek_karsilama']:8.2f} "
                   f"{r['stack_karsilama']:5.2f} {r['kapi_ortalama']:4.2f} {r['puan']:4d}  "
                   + ", ".join(e["beceri"] for e in r["kritik_eksikler"][:3]))
-    print("yazıldı: cikti/motor_sonuc.json, cikti/motor_rapor.txt")
+    print(f"yazıldı: cikti/{ad}_sonuc.json, cikti/{ad}_rapor.txt")
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else str(ALTIN_TOHUM))
+    main(sys.argv[1] if len(sys.argv) > 1 else str(ALTIN_TOHUM), sys.argv[2] if len(sys.argv) > 2 else "motor")

@@ -1,0 +1,708 @@
+{
+ "aciklama": "Belgelerde geçen teknoloji adı -> ilanlar.json beceri adı. Kural tabanlı çıkarıcı (kariyer/cikarici.py) kullanır. Anahtarlar küçük harf; metinde kelime sınırına göre aranır. Elle düzenlenir; bilinmeyen teknolojiler çıkarıcı çıktısında listelenir.",
+ "sozluk": {
+  "python": "python",
+  "jupyter notebook": "python",
+  "java": "java",
+  "java 17": "java",
+  "c#": "csharp",
+  "c++": "cpp",
+  "javascript": "javascript_es6",
+  "typescript": "typescript",
+  "spring boot": "spring_boot",
+  "spring": "spring_boot",
+  ".net": "dotnet",
+  "asp.net core": "aspnet_core",
+  "asp.net": "aspnet_core",
+  "fastapi": "python_web_framework",
+  "django": "python_web_framework",
+  "flask": "python_web_framework",
+  "node.js": "nodejs_backend",
+  "nodejs": "nodejs_backend",
+  "react": "react",
+  "next.js": "nextjs",
+  "html/css": "html_css_scss",
+  "html": "html_css_scss",
+  "css": "html_css_scss",
+  "tailwind": "html_css_scss",
+  "sql": "sql_iliskisel_db",
+  "mssql": "sql_iliskisel_db",
+  "t-sql": "veritabani_programlama_sp",
+  "postgresql": "sql_iliskisel_db",
+  "mysql": "sql_iliskisel_db",
+  "saklı yordam": "veritabani_programlama_sp",
+  "saklı yordamlar": "veritabani_programlama_sp",
+  "mongodb": "nosql_veritabani",
+  "jpa": "orm_deneyimi",
+  "hibernate": "orm_deneyimi",
+  "jpa/orm": "orm_deneyimi",
+  "jpa/hibernate": "orm_deneyimi",
+  "entity framework": "orm_deneyimi",
+  "rest": "rest_api_tasarim",
+  "rest api": "rest_api_tasarim",
+  "uç nokta": "rest_api_tasarim",
+  "uç noktaları": "rest_api_tasarim",
+  "soap": "soap_xml_entegrasyon",
+  "junit": "otomatik_test",
+  "pytest": "otomatik_test",
+  "birim test": "otomatik_test",
+  "docker": "docker",
+  "docker-compose": "docker",
+  "dockerfile": "docker",
+  "kubernetes": "kubernetes_temelleri",
+  "github actions": "cicd",
+  "ci/cd": "cicd",
+  "git": "git",
+  "redis": "redis_onbellek",
+  "pandas": "python_veri_ml_kutuphaneleri",
+  "numpy": "python_veri_ml_kutuphaneleri",
+  "scikit-learn": "python_veri_ml_kutuphaneleri",
+  "pandas/scikit-learn": "python_veri_ml_kutuphaneleri",
+  "pytorch": "derin_ogrenme_framework",
+  "tensorflow": "derin_ogrenme_framework",
+  "hugging face": "derin_ogrenme_framework",
+  "hugging face transformers": "derin_ogrenme_framework",
+  "makine öğrenmesi": "ml_temelleri",
+  "machine learning": "ml_temelleri",
+  "derin öğrenme": "derin_ogrenme_temelleri",
+  "rag": "llm_uygulama_rag",
+  "chroma": "vektor_db_embedding_arama",
+  "embedding": "vektor_db_embedding_arama",
+  "ollama": "yerel_model_calistirma",
+  "openai api": "llm_saglayici_api",
+  "powershell": "script_otomasyon",
+  "bash": "script_otomasyon",
+  "shell": "script_otomasyon",
+  "active directory": "kimlik_erisim_yonetimi",
+  "proxmox": "sanallastirma",
+  "vmware": "sanallastirma",
+  "windows server": "sunucu_sistem_yonetimi",
+  "ubuntu server": "sunucu_sistem_yonetimi",
+  "linux": "linux_gelistirme",
+  "ubuntu": "linux_gelistirme",
+  "raspberry pi": "linux_gelistirme",
+  "vlan": "ag_temelleri",
+  "tcp/ip": "ag_temelleri",
+  "cisco switch": "ag_temelleri",
+  "ağ (tcp/ip, vlan)": "ag_temelleri",
+  "pi-hole": "ag_temelleri",
+  "ağ temelleri": "ag_temelleri",
+  "windows 10/11": "masaustu_isletim_sistemleri",
+  "glpi": "itsm_ticket_araci",
+  "excel": "ofis_araclari",
+  "ms office": "ofis_araclari",
+  "algoritmalar": "veri_yapilari_algoritmalar",
+  "comptia a+": "donanim_yazilim_sorun_giderme",
+  "web developer bootcamp": "html_css_scss",
+  "spring boot masterclass": "spring_boot",
+  "unity": "csharp"
+ },
+ "gorev_aciklama": "Serbest metindeki (staj görevi, proje açıklaması, iş deneyimi, hoca yorumu) görev ifadeleri -> beceri. Metinde alt dize olarak aranır (Türkçe ekleri tolere etmek için). Bir ifade birden çok beceriye işaret edebilir. Seviye/güveni belge türü belirler, bu sözlük değil.",
+ "gorev_kaliplari": {
+  "kullanıcı bilgisayar": [
+   "son_kullanici_destegi",
+   "donanim_yazilim_sorun_giderme"
+  ],
+  "yazıcı sorun": [
+   "son_kullanici_destegi",
+   "donanim_yazilim_sorun_giderme"
+  ],
+  "kullanıcı desteği": [
+   "son_kullanici_destegi"
+  ],
+  "ağ kablolama": [
+   "ag_temelleri"
+  ],
+  "switch port": [
+   "ag_temelleri"
+  ],
+  "vlan": [
+   "ag_temelleri"
+  ],
+  "çağrı kayıt": [
+   "itsm_ticket_araci"
+  ],
+  "çağrı karşıla": [
+   "itsm_ticket_araci"
+  ],
+  "çağrı sistemi": [
+   "itsm_ticket_araci"
+  ],
+  "talep karşıla": [
+   "itsm_ticket_araci"
+  ],
+  "kullanıcı açma": [
+   "kimlik_erisim_yonetimi"
+  ],
+  "kullanıcı hesap": [
+   "kimlik_erisim_yonetimi"
+  ],
+  "active directory": [
+   "kimlik_erisim_yonetimi"
+  ],
+  "toplu kullanıcı": [
+   "script_otomasyon"
+  ],
+  "uç nokta": [
+   "rest_api_tasarim"
+  ],
+  "rest api": [
+   "rest_api_tasarim"
+  ],
+  "hata düzeltme": [
+   "performans_analizi_hata_ayiklama"
+  ],
+  "hata ayıklama": [
+   "performans_analizi_hata_ayiklama"
+  ],
+  "entegrasyon": [
+   "servis_entegrasyon_hata_yonetimi"
+  ],
+  "soap": [
+   "soap_xml_entegrasyon"
+  ],
+  "jwt": [
+   "auth_guvenlik"
+  ],
+  "birim test": [
+   "otomatik_test"
+  ],
+  "servis testi": [
+   "otomatik_test"
+  ],
+  "testler": [
+   "otomatik_test"
+  ],
+  "model deney": [
+   "ml_temelleri"
+  ],
+  "sınıflandırma deney": [
+   "ml_temelleri"
+  ],
+  "karar ağacı": [
+   "ml_temelleri"
+  ],
+  "lojistik regresyon": [
+   "ml_temelleri"
+  ],
+  "ince ayar": [
+   "model_egitimi_fine_tuning"
+  ],
+  "embedding": [
+   "vektor_db_embedding_arama"
+  ],
+  "retrieval": [
+   "llm_uygulama_rag"
+  ],
+  "rag": [
+   "llm_uygulama_rag"
+  ],
+  "yerel llm": [
+   "yerel_model_calistirma"
+  ],
+  "ollama": [
+   "yerel_model_calistirma"
+  ],
+  "literatür tarama": [
+   "akademik_arastirma_takibi"
+  ],
+  "poster": [
+   "akademik_arastirma_takibi"
+  ],
+  "excel": [
+   "ofis_araclari"
+  ],
+  "veri girişi": [
+   "ofis_araclari"
+  ],
+  "sql sorgu": [
+   "sql_iliskisel_db"
+  ],
+  "saklı yordam": [
+   "veritabani_programlama_sp"
+  ],
+  "wordpress": [
+   "html_css_scss"
+  ],
+  "tema düzenleme": [
+   "html_css_scss"
+  ],
+  "kurulum not": [
+   "dokumantasyon_yazma"
+  ],
+  "proxmox": [
+   "sanallastirma"
+  ],
+  "ubuntu server": [
+   "sunucu_sistem_yonetimi"
+  ],
+  "yedek": [
+   "sunucu_sistem_yonetimi"
+  ],
+  "sorun giderme": [
+   "donanim_yazilim_sorun_giderme"
+  ],
+  "kod inceleme": [
+   "temiz_kod_detay_kalite"
+  ],
+  "karmaşıklık analizi": [
+   "veri_yapilari_algoritmalar"
+  ],
+  "chatbot": [
+   "llm_uygulama_rag"
+  ],
+  "sohbet botu": [
+   "llm_uygulama_rag"
+  ],
+  "yapay zekâ tabanlı": [
+   "llm_uygulama_rag"
+  ],
+  "yapay zeka tabanlı": [
+   "llm_uygulama_rag"
+  ],
+  "llm": [
+   "llm_uygulama_rag"
+  ],
+  "büyük dil modeli": [
+   "llm_uygulama_rag"
+  ],
+  "dil modeli": [
+   "llm_uygulama_rag"
+  ],
+  "model context protocol": [
+   "mcp_protokolu",
+   "tool_calling_is_akisi"
+  ],
+  "mcp server": [
+   "mcp_protokolu",
+   "tool_calling_is_akisi"
+  ],
+  "mcp sunucu": [
+   "mcp_protokolu",
+   "tool_calling_is_akisi"
+  ],
+  "mcp tool": [
+   "mcp_protokolu",
+   "tool_calling_is_akisi"
+  ],
+  "tool call": [
+   "tool_calling_is_akisi"
+  ],
+  "function call": [
+   "tool_calling_is_akisi"
+  ],
+  "ai agent": [
+   "ajan_is_akislari_otomasyon"
+  ],
+  "yapay zekâ ajan": [
+   "ajan_is_akislari_otomasyon"
+  ],
+  "yapay zeka ajan": [
+   "ajan_is_akislari_otomasyon"
+  ],
+  "agent'": [
+   "ajan_is_akislari_otomasyon"
+  ],
+  "rag sistem": [
+   "llm_uygulama_rag"
+  ],
+  "rag yaklaşım": [
+   "llm_uygulama_rag"
+  ],
+  "rag mimari": [
+   "llm_uygulama_rag"
+  ],
+  "rag tabanlı": [
+   "llm_uygulama_rag"
+  ],
+  "vektör veritaban": [
+   "vektor_db_embedding_arama"
+  ],
+  "vektör arama": [
+   "vektor_db_embedding_arama"
+  ],
+  "semantik arama": [
+   "vektor_db_embedding_arama"
+  ],
+  "prompt": [
+   "prompt_muhendisligi_llm_degerlendirme"
+  ],
+  "fine-tun": [
+   "model_egitimi_fine_tuning"
+  ],
+  "yerel model": [
+   "yerel_model_calistirma"
+  ],
+  "model eğit": [
+   "ml_temelleri"
+  ],
+  "modeli eğit": [
+   "ml_temelleri"
+  ],
+  "sınıflandırma modeli": [
+   "ml_temelleri"
+  ],
+  "makine öğrenmesi modeli": [
+   "ml_temelleri"
+  ],
+  "doğal dil işleme": [
+   "llm_uygulama_rag"
+  ],
+  "nlp": [
+   "llm_uygulama_rag"
+  ]
+ },
+ "kutuphane_aciklama": "Bağımlılık dosyalarındaki (requirements.txt, pyproject.toml, package.json, .csproj, pom.xml) paket adı -> beceriler. Faz 9 (gerçek GitHub).",
+ "kutuphaneler": {
+  "torch": [
+   "derin_ogrenme_framework"
+  ],
+  "pytorch": [
+   "derin_ogrenme_framework"
+  ],
+  "torchvision": [
+   "derin_ogrenme_framework"
+  ],
+  "tensorflow": [
+   "derin_ogrenme_framework"
+  ],
+  "keras": [
+   "derin_ogrenme_framework"
+  ],
+  "pytorch-lightning": [
+   "derin_ogrenme_framework"
+  ],
+  "lightning": [
+   "derin_ogrenme_framework"
+  ],
+  "scikit-learn": [
+   "python_veri_ml_kutuphaneleri",
+   "ml_temelleri"
+  ],
+  "sklearn": [
+   "python_veri_ml_kutuphaneleri",
+   "ml_temelleri"
+  ],
+  "xgboost": [
+   "python_veri_ml_kutuphaneleri",
+   "ml_temelleri"
+  ],
+  "lightgbm": [
+   "python_veri_ml_kutuphaneleri",
+   "ml_temelleri"
+  ],
+  "catboost": [
+   "python_veri_ml_kutuphaneleri",
+   "ml_temelleri"
+  ],
+  "pandas": [
+   "python_veri_araclari"
+  ],
+  "numpy": [
+   "python_veri_araclari"
+  ],
+  "scipy": [
+   "python_veri_araclari"
+  ],
+  "polars": [
+   "python_veri_araclari"
+  ],
+  "matplotlib": [
+   "veri_gorsellestirme_dashboard"
+  ],
+  "seaborn": [
+   "veri_gorsellestirme_dashboard"
+  ],
+  "plotly": [
+   "veri_gorsellestirme_dashboard"
+  ],
+  "streamlit": [
+   "veri_gorsellestirme_dashboard"
+  ],
+  "dash": [
+   "veri_gorsellestirme_dashboard"
+  ],
+  "opencv-python": [
+   "multimodal_goruntu_uretimi"
+  ],
+  "opencv-python-headless": [
+   "multimodal_goruntu_uretimi"
+  ],
+  "ultralytics": [
+   "derin_ogrenme_framework"
+  ],
+  "pillow": [],
+  "transformers": [
+   "llm_framework",
+   "model_egitimi_fine_tuning"
+  ],
+  "peft": [
+   "model_egitimi_fine_tuning"
+  ],
+  "trl": [
+   "model_egitimi_fine_tuning"
+  ],
+  "datasets": [
+   "model_egitimi_fine_tuning"
+  ],
+  "accelerate": [
+   "model_egitimi_fine_tuning"
+  ],
+  "bitsandbytes": [
+   "model_egitimi_fine_tuning"
+  ],
+  "sentence-transformers": [
+   "vektor_db_embedding_arama"
+  ],
+  "langchain": [
+   "llm_framework",
+   "llm_uygulama_rag"
+  ],
+  "langchain-community": [
+   "llm_framework"
+  ],
+  "langchain-core": [
+   "llm_framework"
+  ],
+  "langchain-openai": [
+   "llm_saglayici_api"
+  ],
+  "langgraph": [
+   "ajan_is_akislari_otomasyon",
+   "llm_framework"
+  ],
+  "llama-index": [
+   "llm_framework",
+   "llm_uygulama_rag"
+  ],
+  "llama_index": [
+   "llm_framework",
+   "llm_uygulama_rag"
+  ],
+  "openai": [
+   "llm_saglayici_api"
+  ],
+  "anthropic": [
+   "llm_saglayici_api"
+  ],
+  "google-generativeai": [
+   "llm_saglayici_api"
+  ],
+  "google-genai": [
+   "llm_saglayici_api"
+  ],
+  "groq": [
+   "llm_saglayici_api"
+  ],
+  "ollama": [
+   "yerel_model_calistirma"
+  ],
+  "llama-cpp-python": [
+   "yerel_model_calistirma"
+  ],
+  "vllm": [
+   "model_serving"
+  ],
+  "chromadb": [
+   "vektor_db_embedding_arama"
+  ],
+  "faiss-cpu": [
+   "vektor_db_embedding_arama"
+  ],
+  "faiss-gpu": [
+   "vektor_db_embedding_arama"
+  ],
+  "faiss": [
+   "vektor_db_embedding_arama"
+  ],
+  "qdrant-client": [
+   "vektor_db_embedding_arama"
+  ],
+  "pinecone": [
+   "vektor_db_embedding_arama"
+  ],
+  "pinecone-client": [
+   "vektor_db_embedding_arama"
+  ],
+  "rank-bm25": [
+   "llm_uygulama_rag"
+  ],
+  "mcp": [
+   "mcp_protokolu"
+  ],
+  "fastmcp": [
+   "mcp_protokolu"
+  ],
+  "mlflow": [
+   "deney_takibi_model_versiyonlama"
+  ],
+  "wandb": [
+   "deney_takibi_model_versiyonlama"
+  ],
+  "fastapi": [
+   "python_web_framework",
+   "rest_api_tasarim"
+  ],
+  "flask": [
+   "python_web_framework"
+  ],
+  "django": [
+   "python_web_framework"
+  ],
+  "djangorestframework": [
+   "python_web_framework",
+   "rest_api_tasarim"
+  ],
+  "uvicorn": [
+   "python_web_framework"
+  ],
+  "pydantic": [],
+  "sqlalchemy": [
+   "orm_deneyimi",
+   "sql_iliskisel_db"
+  ],
+  "alembic": [
+   "db_migration_araclari"
+  ],
+  "psycopg2": [
+   "sql_iliskisel_db"
+  ],
+  "psycopg2-binary": [
+   "sql_iliskisel_db"
+  ],
+  "pymysql": [
+   "sql_iliskisel_db"
+  ],
+  "pymongo": [
+   "nosql_veritabani"
+  ],
+  "redis": [
+   "redis_onbellek"
+  ],
+  "celery": [
+   "mesajlasma_dagitik_sistemler"
+  ],
+  "requests": [
+   "api_entegrasyon"
+  ],
+  "httpx": [
+   "api_entegrasyon"
+  ],
+  "aiohttp": [
+   "api_entegrasyon"
+  ],
+  "pytest": [
+   "otomatik_test"
+  ],
+  "selenium": [
+   "test_otomasyon_framework"
+  ],
+  "playwright": [
+   "test_otomasyon_framework"
+  ],
+  "websockets": [
+   "websocket"
+  ],
+  "beautifulsoup4": [
+   "script_otomasyon"
+  ],
+  "paramiko": [
+   "script_otomasyon"
+  ],
+  "psutil": [
+   "sunucu_sistem_yonetimi"
+  ],
+  "react": [
+   "react",
+   "javascript_es6"
+  ],
+  "react-dom": [
+   "react"
+  ],
+  "next": [
+   "nextjs",
+   "react"
+  ],
+  "vue": [
+   "frontend_framework_genel"
+  ],
+  "@angular/core": [
+   "angular"
+  ],
+  "express": [
+   "nodejs_backend",
+   "rest_api_tasarim"
+  ],
+  "nestjs": [
+   "nodejs_backend"
+  ],
+  "@nestjs/core": [
+   "nodejs_backend"
+  ],
+  "typescript": [
+   "typescript"
+  ],
+  "mongoose": [
+   "nosql_veritabani"
+  ],
+  "prisma": [
+   "orm_deneyimi"
+  ],
+  "@prisma/client": [
+   "orm_deneyimi"
+  ],
+  "sequelize": [
+   "orm_deneyimi"
+  ],
+  "jest": [
+   "otomatik_test"
+  ],
+  "vitest": [
+   "otomatik_test"
+  ],
+  "tailwindcss": [
+   "html_css_scss"
+  ],
+  "axios": [
+   "api_entegrasyon"
+  ],
+  "socket.io": [
+   "websocket"
+  ],
+  "firebase": [
+   "firebase"
+  ],
+  "electron": [],
+  "microsoft.entityframeworkcore": [
+   "orm_deneyimi",
+   "dotnet"
+  ],
+  "microsoft.aspnetcore.app": [
+   "aspnet_core",
+   "dotnet"
+  ],
+  "swashbuckle.aspnetcore": [
+   "api_dokumantasyon_test_araclari"
+  ],
+  "xunit": [
+   "otomatik_test"
+  ],
+  "nunit": [
+   "otomatik_test"
+  ],
+  "spring-boot-starter-web": [
+   "spring_boot",
+   "rest_api_tasarim"
+  ],
+  "spring-boot-starter-data-jpa": [
+   "orm_deneyimi",
+   "spring_boot"
+  ],
+  "junit-jupiter": [
+   "otomatik_test"
+  ],
+  "junit": [
+   "otomatik_test"
+  ]
+ }
+}

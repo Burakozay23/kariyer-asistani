@@ -735,7 +735,7 @@
      "ham_metin": "Component tabanlı mimari ve yeniden kullanılabilir UI bileşenleri geliştirme konusunda deneyimli"
     },
     {
-     "beceri": "rest_api_entegrasyon",
+     "beceri": "api_entegrasyon",
      "katman": "cekirdek",
      "kategori": "kavram",
      "oncelik": "must",
@@ -875,7 +875,7 @@
      "ham_metin": "Nesne tabanlı geliştirme, design patterns ve mobil cihazlar için sistem mimarileri konularını çok iyi biliyor olmanı"
     },
     {
-     "beceri": "rest_api_entegrasyon",
+     "beceri": "api_entegrasyon",
      "katman": "cekirdek",
      "kategori": "kavram",
      "oncelik": "must",
@@ -1062,7 +1062,7 @@
      "ham_metin": "Detaya dikkat, bakımı kolay kaliteli kod yazma bağlılığı"
     },
     {
-     "beceri": "onbellek_redis_elasticsearch",
+     "beceri": "redis_onbellek",
      "katman": "stack",
      "kategori": "arac",
      "oncelik": "nice",
@@ -1146,7 +1146,7 @@
      "ham_metin": "React veya React Native deneyimi"
     },
     {
-     "beceri": "rest_api_entegrasyon",
+     "beceri": "api_entegrasyon",
      "katman": "cekirdek",
      "kategori": "kavram",
      "oncelik": "must",
@@ -1278,7 +1278,7 @@
      "ham_metin": "AWS/Azure/GCP temelleri"
     },
     {
-     "beceri": "kuyruk_onbellek_redis_celery",
+     "beceri": "redis_onbellek",
      "katman": "stack",
      "kategori": "arac",
      "oncelik": "nice",
@@ -1497,7 +1497,7 @@
      "ham_metin": "An app published on Google Play (even a small one!)"
     },
     {
-     "beceri": "rest_api_entegrasyon",
+     "beceri": "api_entegrasyon",
      "katman": "cekirdek",
      "kategori": "kavram",
      "oncelik": "nice",
@@ -1581,7 +1581,7 @@
      "ham_metin": "Experience with third-party libraries and APIs"
     },
     {
-     "beceri": "rest_api_entegrasyon",
+     "beceri": "api_entegrasyon",
      "katman": "cekirdek",
      "kategori": "kavram",
      "oncelik": "must",
@@ -1821,7 +1821,7 @@
      "ham_metin": "commonly applied 3rd party and open sourced libraries"
     },
     {
-     "beceri": "rest_api_entegrasyon",
+     "beceri": "api_entegrasyon",
      "katman": "cekirdek",
      "kategori": "kavram",
      "oncelik": "must",
@@ -2968,7 +2968,7 @@
      "ham_metin": "Kafka, RabbitMQ gibi dağıtık mesajlaşma sistemleri konusunda tecrübeli"
     },
     {
-     "beceri": "onbellek_redis_elasticsearch",
+     "beceri": "redis_onbellek",
      "katman": "stack",
      "kategori": "arac",
      "oncelik": "must",
@@ -3323,7 +3323,7 @@
      "ham_metin": "Proficiency in RESTful service design"
     },
     {
-     "beceri": "onbellek_redis_elasticsearch",
+     "beceri": "redis_onbellek",
      "katman": "stack",
      "kategori": "arac",
      "oncelik": "must",
@@ -3575,7 +3575,7 @@
      "ham_metin": "Kafka, RabbitMQ"
     },
     {
-     "beceri": "onbellek_redis_elasticsearch",
+     "beceri": "redis_onbellek",
      "katman": "stack",
      "kategori": "arac",
      "oncelik": "nice",
@@ -3731,7 +3731,7 @@
      "ham_metin": "SOAP tabanlı kurumsal ve legacy sistem entegrasyonlarında deneyimli; WSDL, Apache CXF ve WS-Security"
     },
     {
-     "beceri": "onbellek_redis_elasticsearch",
+     "beceri": "redis_onbellek",
      "katman": "stack",
      "kategori": "arac",
      "oncelik": "must",
@@ -4289,7 +4289,7 @@
      "taraf": "arka_yuz"
     },
     {
-     "beceri": "kuyruk_onbellek_redis_celery",
+     "beceri": "redis_onbellek",
      "katman": "stack",
      "kategori": "arac",
      "oncelik": "nice",
@@ -5784,7 +5784,7 @@
      "ham_metin": "writing simple SQL queries"
     },
     {
-     "beceri": "rest_api_entegrasyon",
+     "beceri": "api_entegrasyon",
      "katman": "stack",
      "kategori": "kavram",
      "oncelik": "must",
