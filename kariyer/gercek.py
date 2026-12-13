@@ -796,12 +796,24 @@ def gun_oku_kopyala(llm, metin, sayac):
 DEFTER_YONTEMI = "harf"
 
 
+SON_NUMARA = re.compile(r"(\d+)\D*$")
+
+
+def gun_no(f):
+    """Gün numarası: adda 'Gün 5' varsa o; yoksa adın sonundaki numara ('Staj_Defteri 5.docx')."""
+    m = GUN_DOSYA.search(f.stem) or SON_NUMARA.search(f.stem)
+    return int(m.group(1)) if m else None
+
+
 def defter_klasorleri(klasor):
     out = []
     for alt in sorted(p for p in Path(klasor).iterdir() if p.is_dir() and p.name != "okunan"):
-        gunler = [f for f in alt.iterdir() if f.suffix.lower() in (".docx", ".pdf") and GUN_DOSYA.search(f.stem)]
+        belgeler = [f for f in alt.iterdir() if f.suffix.lower() in (".docx", ".pdf") and not f.name.startswith("~$")]
+        gunler = [f for f in belgeler if GUN_DOSYA.search(f.stem)]
+        if not gunler and len(belgeler) >= 5:          # "Gün" kelimesi yok ama numaralı dosyalar: numara = gün sırası
+            gunler = [f for f in belgeler if SON_NUMARA.search(f.stem)]
         if gunler:
-            out.append((alt, sorted(gunler, key=lambda f: int(GUN_DOSYA.search(f.stem).group(1)))))
+            out.append((alt, sorted(gunler, key=gun_no)))
     return out
 
 
@@ -931,7 +943,7 @@ def defterler(klasor):
             metin, tarih = gun_metni(f)
             if not tarih:
                 tarih, tahmini = dosya_tarihi(f), True
-            liste.append((int(GUN_DOSYA.search(f.stem).group(1)), metin, tarih))
+            liste.append((gun_no(f), metin, tarih))
         out.append((alt.name, liste, tahmini))
     return out + tek_dosya_defterler(klasor)
 
@@ -945,6 +957,7 @@ def staj_oku(klasor, defter_listesi=None, cv_ekle=True):
     for _, gunler, tarih_tahmini in (defter_listesi if defter_listesi is not None else defterler(klasor)):
         gunluk = []
         for i, (gun_no, metin, tarih) in enumerate(gunler):
+            print(f"ILERLEME staj {len(stajlar) + 1} gün {i + 1}/{len(gunler)}", flush=True)
             if DEFTER_YONTEMI == "harf":
                 yap, kurum = gun_etiketle(llm, metin, i < 3, sayac)      # kurum türü sadece ilk günlerde sorulur
                 tek = list(dict.fromkeys(sozluk.tara(metin).values()))   # teknoloji adları: kural (sözlük)
@@ -1014,6 +1027,7 @@ GERCEK_DOSYA = GERCEK_DIZIN / "gercek_ogrenciler.json"
 
 def birlestir():
     """okunan/*.json -> öğrenci şeması ogrenci-0.2 (gerçek öğrencide gizli değişken, arketip, altın kanıt YOK)."""
+    GERCEK_DIZIN.mkdir(parents=True, exist_ok=True)
     ogrenciler = []
     for k in sorted(p for p in GERCEK_DIZIN.iterdir() if p.is_dir() and (p / "okunan").exists()):
         def al(ad):

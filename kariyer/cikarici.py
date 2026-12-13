@@ -16,6 +16,7 @@ LLM cevapları cikti/cikarici_onbellek.json içinde saklanır; aynı metin aynı
 """
 import hashlib
 import json
+import os
 import re
 import sys
 import time
@@ -317,6 +318,37 @@ def istem(metin, beceriler):
             f"BECERİ LİSTESİ: {', '.join(beceriler)}\n\nBELGE PARÇASI: {metin}\n\nJSON döndür: {{\"kanitlar\": [{{\"beceri\": ..., \"alinti\": ...}}]}}")
 
 
+# Beceri eşleştirme yöntemi (2026-12-13): "numara" = kural metni numaralı cümlelere böler, adaylar da numaralıdır;
+# qwen3 sadece {"cümle no": [beceri no, ...]} yazar (kısa cevap = hızlı; alıntı kuralın cümlesi olduğu için birebir doğru).
+# "kopyala" = eski yöntem (qwen3 beceri adı + alıntıyı kopyalar).
+ESLESTIRME_YONTEMI = "numara"    # 2026-12-13: yeniden eğitimle birlikte devreye girdi (sentetik + gerçek aynı yöntemle)
+ILERLEME_CB = None               # eğitim hattı için: her serbest metin okununca çağrılır
+CUMLE_AYIR = re.compile(r"(?<=[.!?;])\s+|\n+")
+
+
+def cumleler(metin, en_az_kelime=3, en_cok=40):
+    parca = [c.strip(" .;-•") for c in CUMLE_AYIR.split(metin)]
+    parca = [c for c in parca if len(c.split()) >= en_az_kelime]
+    return (parca or [metin.strip()])[:en_cok]
+
+
+def istem_numarali(cumle, beceriler):
+    c = "\n".join(f"[{i}] {x}" for i, x in enumerate(cumle, 1))
+    b = "\n".join(f"{i}. {x}" for i, x in enumerate(beceriler, 1))
+    return ("Bir bilgisayar mühendisliği öğrencisinin belgesinden NUMARALI cümleler ve NUMARALI bir beceri listesi aşağıda.\n"
+            "Her cümle için, o cümlenin öğrencinin bir beceriyi KULLANDIĞINI/UYGULADIĞINI AÇIKÇA gösterdiği becerilerin "
+            "NUMARALARINI yaz. Kurallar:\n"
+            "1. Sadece listedeki numaralar. 2. Cümle bir beceriyi açıkça göstermiyorsa boş liste []. Emin değilsen ekleme.\n"
+            "3. Bir cümle için en fazla 2 beceri. 4. Sadece adının geçmesi, öğrenilmesi ya da anlatılması kanıt değildir.\n"
+            "Cevap biçimi: {\"1\": [3], \"2\": [], ...} (anahtar = cümle numarası).\n\n"
+            f"BECERİ LİSTESİ:\n{b}\n\nCÜMLELER:\n{c}")
+
+
+def sema_numarali(n, m):
+    oge = {"type": "array", "items": {"type": "integer", "minimum": 1, "maximum": m}, "maxItems": 2}
+    return {"type": "object", "properties": {str(i): oge for i in range(1, n + 1)}, "required": [str(i) for i in range(1, n + 1)]}
+
+
 EMBED_MODEL = "qwen3-embedding:0.6b"
 ADAY_SAYISI = 8
 
@@ -389,6 +421,39 @@ class LLM:
         self.onbellek[anahtar] = liste
         return liste
 
+    def sor_numarali(self, cumle, beceriler):
+        """-> [(cümle indeksi, beceri adı), ...]"""
+        anahtar = "num|" + hashlib.sha1(f"{self.model}|{'|'.join(cumle)}|{','.join(beceriler)}".encode()).hexdigest()
+        if anahtar in self.onbellek:
+            self.sayac["onbellek"] += 1
+            ham = self.onbellek[anahtar]
+        else:
+            veri = {"model": self.model, "prompt": istem_numarali(cumle, beceriler), "format": sema_numarali(len(cumle), len(beceriler)),
+                    "stream": False, "think": False,
+                    "options": {"temperature": 0, "num_ctx": 4096, "num_predict": 12 * len(cumle) + 40}}
+            t = time.time()
+            try:
+                yanit = json.loads(urllib.request.urlopen(urllib.request.Request(
+                    OLLAMA, json.dumps(veri).encode(), {"Content-Type": "application/json"}), timeout=180).read())
+                ham = json.loads(yanit["response"])
+                self.sayac["cagri"] += 1
+            except (TimeoutError, OSError):
+                self.sayac["zaman_asimi"] += 1
+                return []
+            except (json.JSONDecodeError, KeyError):
+                self.sayac["bozuk_json"] += 1
+                ham = {}
+            finally:
+                self.sayac["sure_sn"] += round(time.time() - t)
+            self.onbellek[anahtar] = ham
+        out = []
+        for k, liste in (ham.items() if isinstance(ham, dict) else []):
+            if str(k).isdigit() and 1 <= int(k) <= len(cumle):
+                for no in liste if isinstance(liste, list) else []:
+                    if isinstance(no, int) and 1 <= no <= len(beceriler):
+                        out.append((int(k) - 1, beceriler[no - 1]))
+        return out
+
     def kaydet(self):
         yaz_json(ONBELLEK, self.onbellek)
 
@@ -396,11 +461,21 @@ class LLM:
 def llm_kanitlari(o, llm, adaylar, sz, kilit):
     kanit = []
     belge_gorulen = set()        # aynı belgede (ör. bir stajın 30 günü) aynı beceri bir kez kanıt sayılır
-    for tur, ref, tarih, metin in serbest_metinler(o):
+    metinler = serbest_metinler(o)
+    for n, (tur, ref, tarih, metin) in enumerate(metinler, 1):
+        if os.environ.get("KARIYER_ILERLEME"):
+            print(f"ILERLEME kanıt {n}/{len(metinler)}", flush=True)
+        if ILERLEME_CB:
+            ILERLEME_CB()
         sev, gv = LLM_KURAL[tur]
         gorulen = set()
         beceriler = adaylar.sec(metin, zorunlu=list(sz.gorev(metin)) + list(sz.tara(metin)))   # ön eleme
-        for k in llm.sor(metin, beceriler):
+        if ESLESTIRME_YONTEMI == "numara":
+            cumle = cumleler(metin)
+            cevap = [{"beceri": b, "alinti": cumle[i][:200]} for i, b in llm.sor_numarali(cumle, beceriler)]
+        else:
+            cevap = llm.sor(metin, beceriler)
+        for k in cevap:
             beceri, alinti = str(k.get("beceri", "")).strip(), str(k.get("alinti", "")).strip()
             if beceri not in beceriler:                       # kilit 1 (aday listesi)
                 kilit["listede_yok"] += 1

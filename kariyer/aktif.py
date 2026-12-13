@@ -91,7 +91,7 @@ def sec(k):
     tekrar = YENIDEN.get(TUR, [])
     k -= len(tekrar)
     eski = onceki_secilenler()
-    satirlar, X, y = M.veri_hazirla()
+    satirlar, X, y, _ = M.veri_hazirla(insan=False)
     gruplar = np.array([s["ogrenci_id"] for s in satirlar])
     rol = np.array([s["rol"] for s in satirlar])
     hs = M.ozellik_tablosu(CIKTI / "aktif_havuz_cikarilan_kural.json")

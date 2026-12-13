@@ -32,13 +32,72 @@ from kariyer import motor
 from kariyer.degerlendirme import kappa
 
 # Okuyucu seçimi: "kural" (varsayılan) ya da "qwen3_8b" (serbest metni yerel LLM de okur). Komut satırında --okuyucu ile.
-OKUYUCU = "kural"
+OKUYUCU = "qwen3_8b"   # varsayılan: kural + yerel qwen3 (2026-12-13; "kural" çıktıları kaldırıldı)
 
 
 def kanit_dosyasi(okuyucu=None):
     return CIKTI / f"sentetik_cikarilan_{okuyucu or OKUYUCU}.json"
 YARGIC_DIZIN = OGRENCI_DIZIN / "yargic_etiketleri"
-MODEL_DIZIN = CIKTI / "model"
+MODEL_DIZIN = CIKTI / "model"                     # yerelde eğitilen model (git dışı)
+DAGITIM_MODEL_DIZIN = CIKTI.parent / "model"      # depoyla gelen model: SADECE sentetik veriyle eğitildi (gerçek veri içermez)
+
+
+def model_dosyasi():
+    """Yerelde eğitilmiş model varsa onu, yoksa depoyla gelen dağıtım modelini kullan."""
+    yerel = MODEL_DIZIN / "karar_modeli.txt"
+    return yerel if yerel.exists() else DAGITIM_MODEL_DIZIN / "karar_modeli.txt"
+
+
+EGITIM_TABLOSU = CIKTI.parent / "veri" / "egitim_verisi.csv"
+
+
+def tablo_disa_aktar():
+    """Modelin eğitildiği tabloyu (SADECE kurgusal öğrenciler, insan etiketi YOK) CSV olarak yazar -> veri/egitim_verisi.csv.
+    Her satır: kurgusal öğrenci × rol, motorun ölçtüğü 31 sayı, LLM yargıç puanı ve eğitim ağırlığı."""
+    import csv
+    satirlar, X, y, w = veri_hazirla(insan=False)
+    assert not any(s["ogrenci_id"].startswith("gercek_") for s in satirlar)
+    with open(EGITIM_TABLOSU, "w", newline="", encoding="utf-8") as f:
+        yaz = csv.writer(f)
+        yaz.writerow(["ogrenci_id", "rol", *ADLAR, "yargic_puani", "agirlik"])
+        for s, xi, yi, wi in zip(satirlar, X, y, w):
+            yaz.writerow([s["ogrenci_id"], s["rol"], *[round(float(v), 4) for v in xi], round(float(yi), 2), wi])
+    print(f"{len(y)} satır -> veri/egitim_verisi.csv")
+
+
+def tablodan_egit():
+    """Depodaki eğitim tablosundan modeli yeniden eğitir (belge okumadan, saniyeler sürer) -> model/"""
+    import csv
+    with open(EGITIM_TABLOSU, encoding="utf-8") as f:
+        r = list(csv.DictReader(f))
+    X = np.array([[float(x[a]) for a in ADLAR] for x in r])
+    y = np.array([float(x["yargic_puani"]) for x in r])
+    w = np.array([float(x["agirlik"]) for x in r])
+    gruplar = np.array([x["ogrenci_id"] for x in r])
+    tahmin = np.zeros(len(y))
+    for e, te in GroupKFold(n_splits=KAT_SAYISI).split(X, y, gruplar):
+        tahmin[te] = yeni_model().fit(X[e], y[e], sample_weight=w[e]).predict(X[te])
+    o = olcutler(yuvarla(tahmin), yuvarla(y))
+    print(f"Tablo: {len(set(gruplar))} kurgusal öğrenci, {len(y)} satır. Çapraz doğrulama: birebir %{100 * o['birebir']:.0f}, "
+          f"±1 %{100 * o['pm1']:.0f}, kappa {o['kappa']:.2f}, ort. hata {o['mae']:.2f}")
+    m = yeni_model().fit(X, y, sample_weight=w)
+    DAGITIM_MODEL_DIZIN.mkdir(exist_ok=True)
+    m.booster_.save_model(str(DAGITIM_MODEL_DIZIN / "karar_modeli.txt"))
+    print("Model kaydedildi -> model/karar_modeli.txt")
+
+
+def dagitim_modeli():
+    """Depoya konacak modeli üretir: insan etiketleri HARİÇ (gizlilik), aynı ağırlıklarla. -> model/"""
+    satirlar, X, y, w = veri_hazirla(insan=False)
+    m = yeni_model().fit(X, y, sample_weight=w)
+    DAGITIM_MODEL_DIZIN.mkdir(exist_ok=True)
+    m.booster_.save_model(str(DAGITIM_MODEL_DIZIN / "karar_modeli.txt"))
+    (DAGITIM_MODEL_DIZIN / "ozellikler.json").write_text(json.dumps(
+        {"ozellikler": ADLAR, "monotonluk": OZELLIKLER, "egitim_satiri": len(y), "egitim_ogrenci": len({s["ogrenci_id"] for s in satirlar}),
+         "etiket": "LLM yargıç (Gemini) puanları; SADECE kurgusal (sentetik) öğrenciler", "agirlik": AGIRLIK}, ensure_ascii=False, indent=1),
+        encoding="utf-8")
+    print(f"Dağıtım modeli {len(y)} satırla eğitildi -> model/karar_modeli.txt")
+    return m
 KAT_SAYISI = 5
 TOHUM = 20261210
 KATSAYI = {"AA": 4.0, "BA": 3.5, "BB": 3.0, "CB": 2.5, "CC": 2.0, "DC": 1.5, "DD": 1.0, "FD": 0.5, "FF": 0.0, "DZ": 0.0}
@@ -205,11 +264,34 @@ def olcutler(tahmin, gercek):
 
 
 def kanit_dosyalari():
-    """Sentetik ana set + varsa aktif öğrenme turları (cikti/aktif_turN_cikarilan_<okuyucu>.json)."""
-    return [kanit_dosyasi()] + sorted(CIKTI.glob(f"aktif_tur*_cikarilan_{OKUYUCU}.json"))
+    """Sentetik ana set + aktif öğrenme turları + gerçekçi sentetik turlar (cikti/<ad>_cikarilan_<okuyucu>.json)."""
+    return ([kanit_dosyasi()] + sorted(CIKTI.glob(f"aktif_tur*_cikarilan_{OKUYUCU}.json"))
+            + sorted(CIKTI.glob(f"gercekci_tur*_cikarilan_{OKUYUCU}.json")))
 
 
-def veri_hazirla():
+# Eğitim ağırlıkları (Faz 9.5, kullanıcı kararı: eski sentetik silinmez, ağırlığı azaltılır; gerçek insan etiketi en değerlisi)
+AGIRLIK = {"eski_sentetik": 0.5, "gercekci_sentetik": 1.0, "insan": 10.0}
+INSAN_ETIKETLERI = OGRENCI_DIZIN / "gercek" / "insan_etiketleri.json"
+GERCEK_KANIT = OGRENCI_DIZIN / "gercek" / "sonuc" / "gercek_ogrenciler_cikarilan_qwen3_8b.json"
+
+
+def satir_agirligi(oid):
+    if oid.startswith("gercek_"):
+        return AGIRLIK["insan"]
+    n = int(oid.split("_")[1]) if oid.startswith("sen_") and oid.split("_")[1].isdigit() else 0
+    return AGIRLIK["gercekci_sentetik"] if n >= 3001 else AGIRLIK["eski_sentetik"]
+
+
+def insan_satirlari():
+    """Gerçek gönüllü öğrencilerin kendi puanları (git dışı). Sadece sayılar okunur; özellikler yerel kanıt dosyasından."""
+    if not (INSAN_ETIKETLERI.exists() and GERCEK_KANIT.exists()):
+        return [], {}
+    et = {(oid, r): v for oid, x in oku(INSAN_ETIKETLERI)["etiketler"].items() for r, v in x["roller"].items()}
+    satir = [s for s in ozellik_tablosu(GERCEK_KANIT) if (s["ogrenci_id"], s["rol"]) in et]
+    return satir, et
+
+
+def veri_hazirla(insan=True):
     satirlar, gorulen = [], set()
     for d in kanit_dosyalari():                     # aynı öğrenci iki dosyada varsa (yeniden puanlatma) bir kez alınır
         for s in ozellik_tablosu(d):
@@ -218,13 +300,18 @@ def veri_hazirla():
                 satirlar.append(s)
     etiket = yargic_etiketleri(GEMINI)
     satirlar = [s for s in satirlar if (s["ogrenci_id"], s["rol"]) in etiket]
+    if insan:
+        h, het = insan_satirlari()
+        etiket.update(het)
+        satirlar += h
     y = np.array([etiket[(s["ogrenci_id"], s["rol"])] for s in satirlar], dtype=float)
-    return satirlar, matris(satirlar), y
+    w = np.array([satir_agirligi(s["ogrenci_id"]) for s in satirlar])
+    return satirlar, matris(satirlar), y, w
 
 
 # ------------------------------------------------------------------ komutlar
 def degerlendir():
-    satirlar, X, y_egitim = veri_hazirla()
+    satirlar, X, y_egitim, w = veri_hazirla()
     y = yuvarla(y_egitim)                           # ölçüm tam sayı puanla; eğitim (çift etiket varsa) ortalamayla
     gruplar = np.array([s["ogrenci_id"] for s in satirlar])
     print(f"Veri: {len(set(gruplar))} öğrenci x 3 rol = {len(y)} satır, {X.shape[1]} özellik. Etiket: Gemini.")
@@ -238,7 +325,7 @@ def degerlendir():
         tahmin["motor (formül)"][test] = [satirlar[i]["motor_puan"] for i in test]
         iso = IsotonicRegression(y_min=0, y_max=4, out_of_bounds="clip").fit(X[egitim, 0], y[egitim])
         tahmin["kalibrasyon (karşılama -> puan)"][test] = yuvarla(iso.predict(X[test, 0]))
-        m = yeni_model().fit(X[egitim], y_egitim[egitim])
+        m = yeni_model().fit(X[egitim], y_egitim[egitim], sample_weight=w[egitim])
         surekli[test] = m.predict(X[test])
         tahmin["LightGBM"][test] = yuvarla(surekli[test])
         onem += m.booster_.feature_importance(importance_type="gain")
@@ -273,6 +360,11 @@ def karisiklik(tahmin, gercek):
 
 
 def sonuc_dosyasi_yaz(satirlar, y, tahmin, surekli):
+    # GİZLİLİK: gerçek öğrenci satırları (insan etiketi) bu cikti/ dosyalarına YAZILMAZ; sadece sentetik öğrenciler
+    secim = [i for i, s in enumerate(satirlar) if not s["ogrenci_id"].startswith("gercek_")]
+    satirlar = [satirlar[i] for i in secim]
+    y, surekli = y[secim], surekli[secim]
+    tahmin = {k: v[secim] for k, v in tahmin.items()}
     """İnsan için: karışıklık tabloları + her öğrencinin 3 rolde Gemini / motor / model puanı (görülmemiş katta)."""
     ogr = {o["ogrenci_id"]: o for d in kanit_dosyalari() for o in oku(d)["ogrenciler"]}
     s = ["ML KARAR MODELİ: ÇAPRAZ DOĞRULAMA SONUÇLARI (her tahmin, modelin o öğrenciyi GÖRMEDİĞİ turda yapıldı)",
@@ -306,20 +398,41 @@ def sonuc_dosyasi_yaz(satirlar, y, tahmin, surekli):
     (CIKTI / "model_capraz_tahmin.json").write_text(json.dumps(yaz, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
+def insan_testi():
+    """Birini-dışarıda-bırak: her gerçek gönüllü için model O ÖĞRENCİ HARİÇ her şeyle eğitilir, sonra o öğrenci puanlanır.
+    Sadece sayısal özet basılır (gizlilik)."""
+    satirlar, X, y, w = veri_hazirla()
+    oidler = sorted({s["ogrenci_id"] for s in satirlar if s["ogrenci_id"].startswith("gercek_")})
+    if not oidler:
+        print("İnsan etiketi yok.")
+        return None
+    tahmin, gercek = [], []
+    for oid in oidler:
+        i = np.array([s["ogrenci_id"] == oid for s in satirlar])
+        m = yeni_model().fit(X[~i], y[~i], sample_weight=w[~i])
+        tahmin += list(np.clip(m.predict(X[i]), 0, 4))
+        gercek += list(y[i])
+    t, g = np.array(tahmin), np.array(gercek)
+    d = t - g
+    print(f"İnsan etiketi testi (birini dışarıda bırak, {len(oidler)} öğrenci, {len(g)} karar): ortalama mutlak fark {np.abs(d).mean():.2f}, "
+          f"en büyük {np.abs(d).max():.2f}, sapma {d.mean():+.2f}, 0,5'ten yakın {int((np.abs(d) <= 0.5).sum())}/{len(g)}")
+    return float(np.abs(d).mean())
+
+
 def egit():
-    satirlar, X, y = veri_hazirla()
-    m = yeni_model().fit(X, y)
+    satirlar, X, y, w = veri_hazirla()
+    m = yeni_model().fit(X, y, sample_weight=w)
     MODEL_DIZIN.mkdir(parents=True, exist_ok=True)
     m.booster_.save_model(str(MODEL_DIZIN / "karar_modeli.txt"))
     (MODEL_DIZIN / "ozellikler.json").write_text(json.dumps({"ozellikler": ADLAR, "monotonluk": OZELLIKLER,
-                                                             "egitim_satiri": len(y), "etiket": "Gemini"}, ensure_ascii=False, indent=1),
+                                                             "egitim_satiri": len(y), "etiket": "Gemini + insan (ağırlıklı)", "agirlik": AGIRLIK}, ensure_ascii=False, indent=1),
                                                 encoding="utf-8")
     print(f"Model {len(y)} satırla eğitildi -> cikti/model/karar_modeli.txt")
 
 
 def altin():
     import lightgbm as lgb
-    booster = lgb.Booster(model_file=str(MODEL_DIZIN / "karar_modeli.txt"))
+    booster = lgb.Booster(model_file=str(model_dosyasi()))
     yol = CIKTI / f"altin_tohum_cikarilan_{OKUYUCU}.json"
     satirlar = ozellik_tablosu(yol)
     t = booster.predict(matris(satirlar))
@@ -345,4 +458,5 @@ if __name__ == "__main__":
     if "--okuyucu" in sys.argv:
         OKUYUCU = sys.argv[sys.argv.index("--okuyucu") + 1]
     print(f"Okuyucu: {OKUYUCU}")
-    {"degerlendir": degerlendir, "egit": egit, "altin": altin}.get(komut, lambda: print(__doc__))()
+    {"degerlendir": degerlendir, "egit": egit, "altin": altin, "insan": insan_testi, "dagitim": dagitim_modeli,
+     "tablo": tablo_disa_aktar, "tablodan_egit": tablodan_egit}.get(komut, lambda: print(__doc__))()

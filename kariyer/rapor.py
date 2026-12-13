@@ -13,7 +13,8 @@ Rapor ad/öğrenci no içermez; öğrenci klasör adıyla anılır.
 
 Kullanım (proje kökünden):
   python -m kariyer.rapor hazirla      1-5 (qwen3 gerekir) -> sonuc/rapor_verisi.json
-  python -m kariyer.rapor yaz          6 -> sonuc/rapor_<öğrenci>.html ve .pdf
+  python -m kariyer.rapor yaz          6 -> sonuc/rapor_<öğrenci>.pdf (HTML ara dosya olarak üretilip silinir)
+  İkisine de --ogrenci <klasör adı> eklenirse sadece o öğrenci işlenir (arayüz bunu kullanır).
 """
 import html
 import json
@@ -68,16 +69,25 @@ def yollari_yonlendir():
 
 def model_yukle():
     import lightgbm as lgb
-    return lgb.Booster(model_file=str(M.MODEL_DIZIN / "karar_modeli.txt"))
+    return lgb.Booster(model_file=str(M.model_dosyasi()))
 
 
 def beceri_adi(b):
     return b.replace("_", " ")
 
 
-def hazirla():
+def hazirla(secili=None):
+    """secili: öğrenci klasör adı (ör. 'ogrenci_3'). Verilirse SADECE o öğrenci puanlanır, diğerlerinin sonucu korunur."""
     yollari_yonlendir()
-    cikarilan = cikarici.calistir(str(GERCEK_DOSYA), "qwen3:8b")
+    kaynak = GERCEK_DOSYA
+    if secili:
+        tum = [o for o in oku(GERCEK_DOSYA)["ogrenciler"] if o.get("klasor") == secili]
+        if not tum:
+            raise SystemExit(f"{secili}: birleştirilmiş dosyada yok (önce belgeleri oku + birleştir)")
+        kaynak = SONUC / f"tek_{secili}.json"
+        kaynak.write_text(json.dumps({"sema_versiyonu": "ogrenci-0.2", "tur": "gercek", "ogrenciler": tum}, ensure_ascii=False),
+                          encoding="utf-8")
+    cikarilan = cikarici.calistir(str(kaynak), "qwen3:8b")
     ogrenciler = {o["ogrenci_id"]: o for o in oku(cikarilan)["ogrenciler"]}
     motor_sonuc = {s["ogrenci_id"]: s for s in motor.main(str(cikarilan), "gercek_motor", sessiz=True)}
     satirlar = M.ozellik_tablosu(cikarilan)
@@ -131,6 +141,10 @@ def hazirla():
         }
     for v in veri.values():
         v["uyarilar"] = alarm(v) + v["uyarilar"]
+    if secili and VERI.exists():                      # tek öğrenci: diğer öğrencilerin kayıtlı sonuçları korunur
+        eski = json.loads(VERI.read_text(encoding="utf-8"))
+        eski.update(veri)
+        veri = eski
     VERI.write_text(json.dumps(veri, ensure_ascii=False, indent=1), encoding="utf-8")
     return veri
 
@@ -181,8 +195,8 @@ def alarm(veri_ogrenci):
 
 
 def uyarilar(o):
-    u = ["Bu, projenin gerçek belgelerle ilk testidir. Model 245 SENTETİK öğrenci ve LLM yargıç (Gemini) puanlarıyla "
-         "eğitildi; gerçek öğrencilerde doğruluğu henüz ölçülmedi."]
+    u = ["Model, kurgusal (sentetik) öğrenciler ve LLM yargıç (Gemini) puanlarıyla, ayrıca az sayıda gönüllü öğrencinin kendi "
+         "puanlarıyla eğitildi. Gerçek öğrencilerdeki doğruluğu hâlâ küçük bir örnekle ölçülüyor; puanları kesin yargı değil, yol gösterici olarak okuyun."]
     b = o["belgeler"]
     if any(s.get("kaynak") == "cv" for s in b["staj"]):
         u.append("Staj bilgisi sadece CV'den geldi (staj defteri yok); bu stajın kanıtları yarım güvenle sayıldı.")
@@ -237,6 +251,7 @@ td.sayi,th.sayi{text-align:right;white-space:nowrap}
 .bar{display:inline-block;height:8px;border-radius:2px;vertical-align:middle}
 .rolblok{border:1px solid var(--line);border-radius:10px;padding:4px 16px 12px;margin:14px 0;page-break-inside:avoid}
 .etiket{display:inline-block;padding:1px 8px;border-radius:10px;background:var(--soft);border:1px solid var(--line);font-size:11px;margin:2px 4px 2px 0}
+.anlatim{background:#f0f5ff;border-left:4px solid var(--acc);border-radius:6px;padding:10px 14px;margin:8px 0 10px;font-size:13.5px;line-height:1.6}
 .not{background:#fff8e6;border:1px solid #f3dfa6;border-radius:8px;padding:10px 14px;font-size:12px}
 .not li{margin:3px 0}
 .ozet{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
@@ -278,7 +293,7 @@ def ogrenci_html(v, ilanlar, tarih):
     oz = v["ozet"]
     s = [f'<div class="sayfa"><h1>Kariyer Hazırlık Raporu</h1>',
          f'<div class="alt">Öğrenci: <b>{e(v["klasor"])}</b> · {oz["sinif"]}. sınıf ({oz["yariyil"]} yarıyıl) · '
-         f'Rapor tarihi {tarih} · Kariyer Analiz Asistanı (Faz 9, ilk gerçek test)</div>']
+         f'Rapor tarihi {tarih} · Kariyer Analiz Asistanı</div>']
     # kartlar
     s.append('<div class="kartlar">')
     for rol in ANA_ROLLER:
@@ -291,9 +306,13 @@ def ogrenci_html(v, ilanlar, tarih):
     s.append("</div>")
     s.append('<p class="alt">Puan ölçeği (0-4, ondalık): 0 iz yok · 1 ders düzeyinde · 2 gelişiyor · 3 başvurabilir · 4 güçlü aday. '
              'Örneğin 2,60 "gelişiyor ile başvurabilir arası, başvurabilire daha yakın" demektir. '
+             '<b>Ölçek staj/junior seviyesine göredir:</b> karşılaştırma staj, junior ve mid ilanlarla yapılır, senior ilanlar katılmaz. '
+             '4 "senior" demek değildir; "junior ilanlarının isteklerini yüksek oranda karşılıyor ve aynı seviyedeki adaylardan öne çıkıyor" demektir. '
              'Puanı eğitilmiş ML modeli (LightGBM) verir; "formül" yalnızca kıyaslama içindir. '
              '"İlan karşılama" sana en uygun 3 ilanın isteklerinin ne kadarını kanıtladığındır.</p>')
 
+    if v.get("anlatim"):
+        s.append(f'<h2>Özet</h2><div class="anlatim">{e(v["anlatim"]["genel"])}</div>')
     # belge özeti
     s.append("<h2>Elimizdeki belgeler</h2><div class=\"ozet\">")
     staj = " + ".join(f'{x["gun"]} gün' if x["kaynak"] != "cv" else "CV" for x in oz["stajlar"]) or "yok"
@@ -316,7 +335,10 @@ def ogrenci_html(v, ilanlar, tarih):
         r = v["roller"][rol]
         ad, aciklama = PUAN_ANLAMI[r["puan"]]
         h = max(0.0, min(4.0, r["ham"]))
-        s.append(f'<div class="rolblok"><h2>{e(ROL_ADI[rol])}: {h:.2f} / 4 · {e(puan_metni(h))}</h2><p>{e(aciklama)}</p>')
+        s.append(f'<div class="rolblok"><h2>{e(ROL_ADI[rol])}: {h:.2f} / 4 · {e(puan_metni(h))}</h2>')
+        if v.get("anlatim"):
+            s.append(f'<div class="anlatim">{e(v["anlatim"][rol])}</div>')
+        s.append(f'<p class="alt">Ölçekteki anlamı: {e(aciklama)}</p>')
         s.append(f'<p class="alt">İlan karşılama %{r["karsilama"] * 100:.0f} · ortak beceriler %{(r["cekirdek"] or 0) * 100:.0f} · '
                  f'teknolojiye özgü %{(r["stack"] or 0) * 100:.0f}</p>')
         # gerekçe
@@ -364,13 +386,24 @@ def tarayici():
     return shutil.which("msedge") or shutil.which("chrome")
 
 
-def yaz():
+def yaz(secili=None):
     from datetime import date
     veri = json.loads(VERI.read_text(encoding="utf-8"))
+    if secili:
+        veri = {k: v for k, v in veri.items() if v.get("klasor") == secili}
     ilanlar = ilan_adlari()
     tarih = date.today().strftime("%d.%m.%Y")
     exe = tarayici()
+    from kariyer import anlatici
+    from kariyer.gercek import YerelLLM
+    import urllib.request
+    try:                                              # yerel model çalışıyorsa anlatıcı qwen3, değilse kural cümleleri
+        urllib.request.urlopen("http://localhost:11434/api/tags", timeout=3)
+        llm = YerelLLM(SONUC / "anlatici_onbellek.json")
+    except OSError:
+        llm = None
     for oid, v in veri.items():
+        v["anlatim"], v["anlatim_kaynagi"] = anlatici.anlat(v, puan_metni, llm)
         govde = ogrenci_html(v, ilanlar, tarih)
         hy = SONUC / f"rapor_{v['klasor']}.html"
         hy.write_text(f'<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Kariyer Hazırlık Raporu · {e(v["klasor"])}</title>'
@@ -379,16 +412,26 @@ def yaz():
         if exe:
             subprocess.run([exe, "--headless", "--disable-gpu", "--no-pdf-header-footer", f"--print-to-pdf={py}", hy.as_uri()],
                            check=False, capture_output=True, timeout=120)
-        print(f"{oid}: {hy.name}" + (f", {py.name}" if py.exists() else " (PDF üretilemedi: Edge/Chrome bulunamadı)"))
+        if py.exists() and py.stat().st_mtime >= hy.stat().st_mtime - 5:
+            hy.unlink()                                  # kullanıcı kararı (2026-12-13): sadece PDF kalır; HTML ara dosyadır
+            print(f"{oid}: {py.name} (anlatım: {v['anlatim_kaynagi']})")
+        else:
+            print(f"{oid}: PDF üretilemedi (Edge/Chrome bulunamadı), HTML bırakıldı: {hy.name}")
 
 
 if __name__ == "__main__":
+    secili = None
+    if "--ogrenci" in sys.argv:                      # python -m kariyer.rapor hazirla --ogrenci ogrenci_3
+        i = sys.argv.index("--ogrenci")
+        secili = sys.argv[i + 1]
+        del sys.argv[i:i + 2]
     komut = sys.argv[1] if len(sys.argv) > 1 else ""
     if komut == "hazirla":
-        v = hazirla()
+        v = hazirla(secili)
         for oid, x in v.items():
-            print(oid, {r: (y["puan"], y["ham"], y["motor_puan"]) for r, y in x["roller"].items()})
+            if not secili or x.get("klasor") == secili:
+                print(oid, {r: (round(y["ham"], 2), y["motor_puan"]) for r, y in x["roller"].items()})
     elif komut == "yaz":
-        yaz()
+        yaz(secili)
     else:
         print(__doc__)

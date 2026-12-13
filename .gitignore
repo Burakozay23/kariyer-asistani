@@ -28,3 +28,13 @@ venv/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Geliştirme günlüğü ve tasarım notları (yerelde kalır; depoyu sade tutmak için yüklenmez)
+FAZLAR.md
+belgeler/uretec_tarifleri.txt
+
+# Yerel çalışma dosyaları
+*.log
+
+# LLM yargıç etiketleme promptu (kullanıcı kararı: depoda yok)
+belgeler/etiketleme_promptu.txt

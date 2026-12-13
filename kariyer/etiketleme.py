@@ -7,7 +7,7 @@ Eklenenler: transkriptte ders adı ve AKTS (kod tek başına anlamsız), not öl
 
 Kullanım (proje kökünden): python -m kariyer.etiketleme [girdi.json] [cikti.json]
 Varsayılan: veri/ogrenci/altin_tohum.json -> veri/ogrenci/etiketleme_paketi.json
-Prompt: belgeler/etiketleme_promptu.txt
+Prompt: belgeler/etiketleme_promptu.txt (yerel dosya; depoda yok)
 """
 import json
 import sys

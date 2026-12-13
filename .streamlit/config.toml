@@ -1,0 +1,12 @@
+# Gizlilik: uygulama sadece bu bilgisayardan erişilebilir, kullanım istatistiği gönderilmez
+[server]
+address = "localhost"
+port = 8501
+headless = true
+
+[browser]
+gatherUsageStats = false
+serverAddress = "localhost"
+
+[client]
+toolbarMode = "viewer"

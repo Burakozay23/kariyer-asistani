@@ -238,6 +238,8 @@ def ogrenci(yol=ALTIN_TOHUM):
         if not set(o["hedef_roller"]) <= ROLLER:
             H(oid, f"bilinmeyen hedef rol {set(o['hedef_roller']) - ROLLER}")
         gercek = o.get("tur") == "gercek"     # Faz 9.0: gerçek öğrencide gizli değişken/arketip YOKTUR
+        # Gerçekçi sentetik (Faz 9.5): gizli alanları var ama belgeleri gerçek AKÜ belgelerine benzer (transkriptte staj satırı yok)
+        gercekci = o.get("tur") == "sentetik_gercekci"
         if not gercek:
             ak = o["arketip_karisimi"]
             if not set(ak) <= ARKETIPLER:
@@ -301,7 +303,7 @@ def ogrenci(yol=ALTIN_TOHUM):
                 if engel:
                     U(oid, f"{kod} alınamamış (ön koşul geçilmemiş: {', '.join(engel[:3])})")
                 else:
-                    if not (gercek and kod in ("200", "300")):   # AKÜ transkriptinde staj satırı yok; staj ayrı belgeden gelir
+                    if not ((gercek or gercekci) and kod in ("200", "300")):   # AKÜ transkriptinde staj satırı yok; staj ayrı belgeden gelir
                         H(oid, f"tamamlanan yarıyıldaki zorunlu ders transkriptte yok: {kod} {d['ad']}")
         kalan = [k for k, g in gecmis.items() if g[-1][1] not in GECER]
         if kalan:
@@ -345,7 +347,7 @@ def ogrenci(yol=ALTIN_TOHUM):
         for s in b["staj"]:
             if s["ders_kodu"] not in gecmis:
                 # AKÜ transkriptinde staj satırı olmayabiliyor (gerçek öğrenci) -> uyarı
-                (U if gercek else H)(oid, f"staj {s['ders_kodu']} transkriptte yok")
+                (U if (gercek or gercekci) else H)(oid, f"staj {s['ders_kodu']} transkriptte yok")
 
         # ---- altın kanıtlar ----
         for k in o.get("altin_kanitlar", []):
