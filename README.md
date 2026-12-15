@@ -1,3 +1,6 @@
+Durmuş Talha İnan · Emirhan Çimen · Burak Şahin Özay
+
+
 # 🎓 Kariyer Analiz Asistanı
 
 Bilgisayar mühendisliği öğrencisinin **transkriptini, GitHub'ını, CV'sini ve staj defterlerini** okuyup gerçek iş ilanlarıyla karşılaştıran, **tamamen kendi bilgisayarında çalışan** bir makine öğrenmesi uygulaması.
